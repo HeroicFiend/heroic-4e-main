@@ -1,0 +1,9 @@
+{
+  "description": "Level 5 Half-Elf Warlord — locks Dilettante (half-elf cross-class at-will) pending selection + level 1-5 slot progression (feats at 1/2/4, powers at 1/2/3/5). Multiclass-adjacent cluster.",
+  "level": 5,
+  "raceId": "ID_FMP_RACE_6",
+  "classId": "ID_FMP_CLASS_8",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

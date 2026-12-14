@@ -1,0 +1,259 @@
+{
+  "identity": {
+    "race": "Deva",
+    "class": "Invoker",
+    "hybridClassName": null,
+    "level": 1
+  },
+  "abilities": {
+    "Str": 10,
+    "Con": 10,
+    "Dex": 10,
+    "Int": 10,
+    "Wis": 12,
+    "Cha": 10
+  },
+  "vitals": {
+    "hpBase": 10,
+    "hpPerLevel": 4,
+    "surges": 6,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 10,
+    "fortitude": 11,
+    "reflex": 11,
+    "will": 12
+  },
+  "pendingSelectionCount": 18,
+  "pendingSelections": [
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Build",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_CLASS_127"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_1156",
+      "count": 1,
+      "source": "ID_FMP_CLASS_FEATURE_1156"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 2,
+      "source": "ID_FMP_RACE_35"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 2,
+      "source": "ID_FMP_CLASS_127"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": "Intelligence|Charisma",
+      "count": 1,
+      "source": "ID_FMP_RACE_35"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_127",
+      "count": 3,
+      "source": "ID_FMP_CLASS_127"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Invoker",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Invoker",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [],
+  "grantedIdsCount": 90,
+  "grantedNames": [
+    "1",
+    "Acrobatics",
+    "Arcana",
+    "Armor Proficiency (Chainmail)",
+    "Armor Proficiency (Cloth)",
+    "Armor Proficiency (Hide)",
+    "Armor Proficiency (Leather)",
+    "Astral Majesty",
+    "Astral Resistance",
+    "Athletics",
+    "Background Benefit",
+    "Bluff",
+    "Bull Rush Attack",
+    "Channel Divinity",
+    "Common",
+    "Controller",
+    "DetailsRules",
+    "Deva",
+    "Diplomacy",
+    "Divine",
+    "Divine Covenant",
+    "Dungeoneering",
+    "Endurance",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Heroic",
+    "History",
+    "History Bonus",
+    "Immortal Origin",
+    "Implement Proficiency (Rod)",
+    "Implement Proficiency (Staff)",
+    "Insight",
+    "Intimidate",
+    "Invoker",
+    "Invoker Implements",
+    "Level1Rules",
+    "Medium",
+    "Melee Basic Attack",
+    "Memory of a Thousand Lifetimes",
+    "Nature",
+    "Normal",
+    "Opportunity Attack",
+    "Perception",
+    "Ranged Basic Attack",
+    "Religion",
+    "Religion Bonus",
+    "Ritual Caster",
+    "Ritual Casting",
+    "Second Wind",
+    "Simple Melee",
+    "Simple Ranged",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Thievery",
+    "Weapon Proficiency (Claw Fighter Claw)",
+    "Weapon Proficiency (Climbing Claw)",
+    "Weapon Proficiency (Club)",
+    "Weapon Proficiency (Crossbow)",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Dejada)",
+    "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+    "Weapon Proficiency (Fighting Shield (heroic tier))",
+    "Weapon Proficiency (Greatclub)",
+    "Weapon Proficiency (Hand Crossbow)",
+    "Weapon Proficiency (Javelin)",
+    "Weapon Proficiency (Light Mace)",
+    "Weapon Proficiency (Mace)",
+    "Weapon Proficiency (Morningstar)",
+    "Weapon Proficiency (Quarterstaff)",
+    "Weapon Proficiency (Repeating crossbow)",
+    "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+    "Weapon Proficiency (Scythe)",
+    "Weapon Proficiency (Shadowblade)",
+    "Weapon Proficiency (Short Spear)",
+    "Weapon Proficiency (Sickle)",
+    "Weapon Proficiency (Sling)",
+    "Weapon Proficiency (Soul Shield (paragon tier))",
+    "Weapon Proficiency (Spear)",
+    "Weapon Proficiency (Spiked gauntlet)",
+    "Weapon Proficiency (Sun Shield (paragon tier))",
+    "Weapon Proficiency (Talid)",
+    "Weapon Proficiency (Widow's Knife)",
+    "Weapon Proficiency (Wrist Razors)",
+    "Wisdom"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_1531",
+   "name": "Healer's Implement",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "ID_FMP_CLASS_2:healing",
+      "value": "+Holy Symbol Enhancement",
+      "condition": "when the target spends a healing surge (Healer's Implement)"
+     }
+    }
+   ]
+  }
+ ]
+}

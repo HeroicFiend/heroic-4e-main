@@ -1,0 +1,1899 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_716",
+   "name": "Slayer",
+   "elementType": "Class",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_SLAYER",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "_CLASSNAME",
+      "value": "ID_FMP_CLASS_3 (ID_FMP_CLASS_716)"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "_LEVEL-ONE-HPS",
+      "value": "+15"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "_PER-LEVEL-HPS",
+      "value": "+6"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Healing Surges",
+      "value": "+9"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Fortitude Defense Class Bonus",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Skill Training",
+      "number": "3",
+      "Category": "ID_FMP_CLASS_716"
+     }
+    }
+   ],
+   "specifics": {
+    "_ParentClass": "ID_FMP_CLASS_3"
+   }
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_SLAYER",
+   "name": "Slayer",
+   "elementType": "Grants",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_ROLE_3",
+      "type": "Role"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_SOURCE_1",
+      "type": "Power Source"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(SCALE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_SIMPLE_MELEE",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_MILITARY_MELEE",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_SIMPLE_RANGED",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_MILITARY_RANGED",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2769",
+      "type": "Class Feature"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2770",
+      "type": "Class Feature"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2851",
+      "type": "Class Feature",
+      "Level": "1"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2854",
+      "type": "Class Feature"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3015",
+      "type": "Class Feature",
+      "Level": "2"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2752",
+      "type": "Class Feature",
+      "Level": "3"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2771",
+      "type": "Class Feature",
+      "Level": "4"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2772",
+      "type": "Class Feature",
+      "Level": "5"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3016",
+      "type": "Class Feature",
+      "Level": "6"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2852",
+      "type": "Class Feature",
+      "Level": "7"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2856",
+      "type": "Class Feature",
+      "Level": "7"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2776",
+      "type": "Class Feature",
+      "Level": "9"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3018",
+      "type": "Class Feature",
+      "Level": "10"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3010",
+      "type": "Class Feature",
+      "Level": "13"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2779",
+      "type": "Class Feature",
+      "Level": "15"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3025",
+      "type": "Class Feature",
+      "Level": "16"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3026",
+      "type": "Class Feature",
+      "Level": "17"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2781",
+      "type": "Class Feature",
+      "Level": "19"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_3027",
+      "type": "Class Feature",
+      "Level": "22"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2783",
+      "type": "Class Feature",
+      "Level": "23"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2784",
+      "type": "Class Feature",
+      "Level": "24"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2785",
+      "type": "Class Feature",
+      "Level": "25"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_2768",
+      "type": "Class Feature",
+      "Level": "29"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_SLAYER_IMPLEMENTS",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_INTERNAL_ESSENTIALS_CLASS",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_COUNTSASCLASS_SLAYER",
+      "type": "CountsAsClass"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_COUNTSASCLASS_FIGHTER",
+      "type": "CountsAsClass"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2752",
+   "name": "Level 3 Improved Power Strike",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Power Strike",
+      "type": "Power",
+      "field": "Special",
+      "value": "You can use power strike twice per encounter, but only once per turn."
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2768",
+   "name": "Spirit of War",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2769",
+   "name": "Heroic Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Slayer Damage Bonus",
+      "value": "+dexterity modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "weapon:damage",
+      "value": "+Slayer Damage Bonus"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2770",
+   "name": "Weapon Talent",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "weapon:attack",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2771",
+   "name": "Quick Swap",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2772",
+   "name": "Mighty Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Slayer Damage Bonus",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2776",
+   "name": "Inexorable Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Saving Throws",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2779",
+   "name": "Paragon Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Slayer Damage Bonus",
+      "value": "+3"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2781",
+   "name": "Armored Mobility",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Armored Mobility Resist",
+      "value": "+10"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Armored Mobility Resist",
+      "value": "+dexterity modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:all",
+      "type": "resist",
+      "value": "+Armored Mobility Resist",
+      "condition": "during opportunity attacks"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2783",
+   "name": "Relentless Slayer",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2784",
+   "name": "Unfettered Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "type": "Armor",
+      "value": "0",
+      "wearing": "armor:heavy"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2785",
+   "name": "Epic Slayer",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Slayer Damage Bonus",
+      "value": "+3"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2851",
+   "name": "Power Strike",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_12668",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2852",
+   "name": "Level 7 Extra Slayer Stance",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "ID_FMP_CLASS_FEATURE_2852"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2854",
+   "name": "Slayer Fighter Stances",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "2",
+      "Category": "ID_FMP_CLASS_FEATURE_2854"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2856",
+   "name": "Slayer Weapon Specialization",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Class Feature",
+      "number": "1",
+      "Category": "ID_FMP_CLASS_FEATURE_2856"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3010",
+   "name": "Level 13 Improved Power Strike",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Power Strike",
+      "type": "Power",
+      "field": "Special",
+      "value": "You can use power strike three times per encounter, but only once per turn."
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3015",
+   "name": "Level 2 Slayer Utility Power",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "$$CLASS,ID_INTERNAL_CATEGORY_UTILITY,2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3016",
+   "name": "Level 6 Slayer Utility Power",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "$$CLASS,ID_INTERNAL_CATEGORY_UTILITY,6"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3018",
+   "name": "Level 10 Slayer Utility Power",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "$$CLASS,ID_INTERNAL_CATEGORY_UTILITY,10"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3025",
+   "name": "Relentless Advance",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_12708",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3026",
+   "name": "Level 17 Extra Slayer Stance",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "ID_FMP_CLASS_FEATURE_3026"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3027",
+   "name": "Slayer's Defiance",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_12709",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_SOURCE_1",
+   "name": "Martial",
+   "elementType": "Power Source",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_ROLE_3",
+   "name": "Striker",
+   "elementType": "Role",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_COUNTSASCLASS_FIGHTER",
+   "name": "Fighter",
+   "elementType": "CountsAsClass",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_COUNTSASCLASS_SLAYER",
+   "name": "Slayer",
+   "elementType": "CountsAsClass",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_SLAYER_IMPLEMENTS",
+   "name": "Slayer Implements",
+   "elementType": "Grants",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_ESSENTIALS_CLASS",
+   "name": "Essentials Class",
+   "elementType": "Internal",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_INTERNAL_NO_DAILY_POWERS",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_INTERNAL_NO_UTILITY_POWERS",
+      "type": "Internal"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)",
+   "name": "Armor Proficiency (Chainmail)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)",
+   "name": "Armor Proficiency (Cloth)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)",
+   "name": "Armor Proficiency (Hide)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)",
+   "name": "Armor Proficiency (Leather)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(SCALE)",
+   "name": "Armor Proficiency (Scale)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_MILITARY_MELEE",
+   "name": "Military Melee",
+   "elementType": "Proficiency",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BATTLEAXE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HANDAXE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FLAIL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(THROWING_HAMMER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WARHAMMER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WAR_PICK)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCIMITAR)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSWORD)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SWORD)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATAXE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_FLAIL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GLAIVE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HALBERD)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MAUL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSPEAR)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATSWORD)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(RAPIER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FALCHION)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BROADSWORD)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(KHOPESH)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_WAR_PICK)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCOURGE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIDENT)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_WAR_PICK)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FERAL_ARMOR_CLAW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ALHULAK)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CARRIKAL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIKAL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LANCE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(PIKE)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_MILITARY_RANGED",
+   "name": "Military Ranged",
+   "elementType": "Proficiency",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORTBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CHATKCHA)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SIMPLE_MELEE",
+   "name": "Simple Melee",
+   "elementType": "Proficiency",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLUB)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(JAVELIN)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MACE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SICKLE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPEAR)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATCLUB)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MORNINGSTAR)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCYTHE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPIKED_GAUNTLET)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLAW_FIGHTER_CLAW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHADOWBLADE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLIMBING_CLAW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DRAGONTOOTH_SHIELD_(HEROIC_TIER))",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FIGHTING_SHIELD_(HEROIC_TIER))",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SOUL_SHIELD_(PARAGON_TIER))",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SUN_SHIELD_(PARAGON_TIER))",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ROD_OF_SEVEN_PARTS_(WEAPON))",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TALID)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WRIST_RAZORS)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WIDOW'S_KNIFE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_MACE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SPEAR)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SIMPLE_RANGED",
+   "name": "Simple Ranged",
+   "elementType": "Proficiency",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HAND_CROSSBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SLING)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CROSSBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(REPEATING_CROSSBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DEJADA)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_12668",
+   "name": "Power Strike",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_12708",
+   "name": "Relentless Advance",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_12709",
+   "name": "Slayer's Defiance",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_DAILY_POWERS",
+   "name": "No Daily Powers",
+   "elementType": "Internal",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV1_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV5_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV9_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV15_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV19_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV25_DAILY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV29_DAILY_POWER",
+      "type": "Internal"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS",
+   "name": "No Encounter Powers",
+   "elementType": "Internal",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV17_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV7_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV3_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV23_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV27_ENCOUNTER_POWER",
+      "type": "Internal"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_UTILITY_POWERS",
+   "name": "No Utility Powers",
+   "elementType": "Internal",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV2_UTILITY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV6_UTILITY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV10_UTILITY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV16_UTILITY_POWER",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_NO_LV22_UTILITY_POWER",
+      "type": "Internal"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ALHULAK)",
+   "name": "Weapon Proficiency (Alhulak)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BATTLEAXE)",
+   "name": "Weapon Proficiency (Battleaxe)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BROADSWORD)",
+   "name": "Weapon Proficiency (Broadsword)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CARRIKAL)",
+   "name": "Weapon Proficiency (Carrikal)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CHATKCHA)",
+   "name": "Weapon Proficiency (Chatkcha)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLAW_FIGHTER_CLAW)",
+   "name": "Weapon Proficiency (Claw Fighter Claw)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLIMBING_CLAW)",
+   "name": "Weapon Proficiency (Climbing Claw)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLUB)",
+   "name": "Weapon Proficiency (Club)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CROSSBOW)",
+   "name": "Weapon Proficiency (Crossbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)",
+   "name": "Weapon Proficiency (Dagger)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DEJADA)",
+   "name": "Weapon Proficiency (Dejada)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DRAGONTOOTH_SHIELD_(HEROIC_TIER))",
+   "name": "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FALCHION)",
+   "name": "Weapon Proficiency (Falchion)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FERAL_ARMOR_CLAW)",
+   "name": "Weapon Proficiency (Feral Armor Claw)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FIGHTING_SHIELD_(HEROIC_TIER))",
+   "name": "Weapon Proficiency (Fighting Shield (heroic tier))",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FLAIL)",
+   "name": "Weapon Proficiency (Flail)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GLAIVE)",
+   "name": "Weapon Proficiency (Glaive)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATAXE)",
+   "name": "Weapon Proficiency (Greataxe)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATCLUB)",
+   "name": "Weapon Proficiency (Greatclub)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATSWORD)",
+   "name": "Weapon Proficiency (Greatsword)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HALBERD)",
+   "name": "Weapon Proficiency (Halberd)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HANDAXE)",
+   "name": "Weapon Proficiency (Handaxe)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HAND_CROSSBOW)",
+   "name": "Weapon Proficiency (Hand Crossbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_FLAIL)",
+   "name": "Weapon Proficiency (Heavy flail)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_WAR_PICK)",
+   "name": "Weapon Proficiency (Heavy war pick)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(JAVELIN)",
+   "name": "Weapon Proficiency (Javelin)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(KHOPESH)",
+   "name": "Weapon Proficiency (Khopesh)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LANCE)",
+   "name": "Weapon Proficiency (Lance)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_MACE)",
+   "name": "Weapon Proficiency (Light Mace)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_WAR_PICK)",
+   "name": "Weapon Proficiency (Light war pick)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGBOW)",
+   "name": "Weapon Proficiency (Longbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSPEAR)",
+   "name": "Weapon Proficiency (Longspear)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSWORD)",
+   "name": "Weapon Proficiency (Longsword)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MACE)",
+   "name": "Weapon Proficiency (Mace)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MAUL)",
+   "name": "Weapon Proficiency (Maul)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MORNINGSTAR)",
+   "name": "Weapon Proficiency (Morningstar)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(PIKE)",
+   "name": "Weapon Proficiency (Pike)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)",
+   "name": "Weapon Proficiency (Quarterstaff)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(RAPIER)",
+   "name": "Weapon Proficiency (Rapier)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(REPEATING_CROSSBOW)",
+   "name": "Weapon Proficiency (Repeating crossbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ROD_OF_SEVEN_PARTS_(WEAPON))",
+   "name": "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCIMITAR)",
+   "name": "Weapon Proficiency (Scimitar)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCOURGE)",
+   "name": "Weapon Proficiency (Scourge)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCYTHE)",
+   "name": "Weapon Proficiency (Scythe)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHADOWBLADE)",
+   "name": "Weapon Proficiency (Shadowblade)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORTBOW)",
+   "name": "Weapon Proficiency (Shortbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SPEAR)",
+   "name": "Weapon Proficiency (Short Spear)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SWORD)",
+   "name": "Weapon Proficiency (Short sword)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SICKLE)",
+   "name": "Weapon Proficiency (Sickle)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SLING)",
+   "name": "Weapon Proficiency (Sling)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SOUL_SHIELD_(PARAGON_TIER))",
+   "name": "Weapon Proficiency (Soul Shield (paragon tier))",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPEAR)",
+   "name": "Weapon Proficiency (Spear)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPIKED_GAUNTLET)",
+   "name": "Weapon Proficiency (Spiked gauntlet)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SUN_SHIELD_(PARAGON_TIER))",
+   "name": "Weapon Proficiency (Sun Shield (paragon tier))",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TALID)",
+   "name": "Weapon Proficiency (Talid)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(THROWING_HAMMER)",
+   "name": "Weapon Proficiency (Throwing hammer)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIDENT)",
+   "name": "Weapon Proficiency (Trident)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIKAL)",
+   "name": "Weapon Proficiency (Trikal)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WARHAMMER)",
+   "name": "Weapon Proficiency (Warhammer)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WAR_PICK)",
+   "name": "Weapon Proficiency (War Pick)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WIDOW'S_KNIFE)",
+   "name": "Weapon Proficiency (Widow's Knife)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WRIST_RAZORS)",
+   "name": "Weapon Proficiency (Wrist Razors)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV10_UTILITY_POWER",
+   "name": "No Level 10 Utility Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER",
+   "name": "No Level 13 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV15_DAILY_POWER",
+   "name": "No Level 15 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV16_UTILITY_POWER",
+   "name": "No Level 16 Utility Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV17_ENCOUNTER_POWER",
+   "name": "No Level 17 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV19_DAILY_POWER",
+   "name": "No Level 19 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV1_DAILY_POWER",
+   "name": "No Level 1 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER",
+   "name": "No Level 1 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV22_UTILITY_POWER",
+   "name": "No Level 22 Utility Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV23_ENCOUNTER_POWER",
+   "name": "No Level 23 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV25_DAILY_POWER",
+   "name": "No Level 25 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV27_ENCOUNTER_POWER",
+   "name": "No Level 27 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV29_DAILY_POWER",
+   "name": "No Level 29 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV2_UTILITY_POWER",
+   "name": "No Level 2 Utility Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV3_ENCOUNTER_POWER",
+   "name": "No Level 3 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV5_DAILY_POWER",
+   "name": "No Level 5 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV6_UTILITY_POWER",
+   "name": "No Level 6 Utility Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV7_ENCOUNTER_POWER",
+   "name": "No Level 7 Encounter Power",
+   "elementType": "Internal",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV9_DAILY_POWER",
+   "name": "No Level 9 Daily Power",
+   "elementType": "Internal",
+   "rules": []
+  }
+ ]
+}

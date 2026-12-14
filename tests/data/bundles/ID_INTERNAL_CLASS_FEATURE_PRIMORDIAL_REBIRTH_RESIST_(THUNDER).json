@@ -1,0 +1,36 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_CLASS_FEATURE_PRIMORDIAL_REBIRTH_RESIST_(THUNDER)",
+   "name": "Primordial Rebirth Resist (Thunder)",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:thunder",
+      "type": "resist",
+      "value": "+15",
+      "non-zero": "true"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:thunder",
+      "type": "resist",
+      "zero": "true",
+      "value": "+15"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "damage:thunder",
+      "value": "+3"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_196",
+   "name": "Dwarven Durability",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Healing Surges",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Healing Surge Value",
+      "value": "+Constitution modifier"
+     }
+    }
+   ]
+  }
+ ]
+}

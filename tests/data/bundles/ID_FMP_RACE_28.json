@@ -1,0 +1,293 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_RACE_28",
+   "name": "Warforged",
+   "elementType": "Race",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_WARFORGED",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "value": "+6"
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Height",
+      "value": "6'0\"-6'6\""
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Weight",
+      "value": "270-300 lb."
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Size",
+      "value": "Medium"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Race Ability Bonus",
+      "number": "1",
+      "Category": "Strength|Intelligence"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_WARFORGED",
+   "name": "Warforged",
+   "elementType": "Grants",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_SIZE_MEDIUM",
+      "type": "Size"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_VISION_NORMAL",
+      "type": "Vision"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_406",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_721",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_800",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_1815",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_1814",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACE_ABILITY_BONUS_CONSTITUTION",
+      "type": "Race Ability Bonus"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_1",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_ENDURANCE_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_INTIMIDATE_BONUS",
+      "type": "Racial Trait"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_1",
+   "name": "Common",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_1814",
+   "name": "Unsleeping Watcher",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_1815",
+   "name": "Warforged Resilience",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Saving Throws",
+      "type": "Racial",
+      "value": "+2",
+      "condition": "against ongoing damage"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_406",
+   "name": "Living Construct",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_INTERNAL_CAN_USE_COMPONENTS",
+      "type": "Internal"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "AC",
+      "type": "Racial",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_721",
+   "name": "Warforged Resolve",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_2485",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_800",
+   "name": "Warforged Mind",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Will Defense",
+      "type": "Racial",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACE_ABILITY_BONUS_CONSTITUTION",
+   "name": "Constitution",
+   "elementType": "Race Ability Bonus",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Constitution",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_ENDURANCE_BONUS",
+   "name": "Endurance Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Endurance Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_INTIMIDATE_BONUS",
+   "name": "Intimidate Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Intimidate Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_SIZE_MEDIUM",
+   "name": "Medium",
+   "elementType": "Size",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_VISION_NORMAL",
+   "name": "Normal",
+   "elementType": "Vision",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_2485",
+   "name": "Warforged Resolve",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_CAN_USE_COMPONENTS",
+   "name": "Can Use Components",
+   "elementType": "Internal",
+   "rules": []
+  }
+ ]
+}

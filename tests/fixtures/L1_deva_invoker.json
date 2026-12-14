@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Deva Invoker — divine class + Deva racial grants (Astral Majesty, Immortal Origin). Covenant class-feature choice must surface in pendingSelections.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_35",
+  "classId": "ID_FMP_CLASS_127",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

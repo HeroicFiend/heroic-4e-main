@@ -1,0 +1,282 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_RACE_4",
+   "name": "Elf",
+   "elementType": "Race",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_ELF",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "value": "+7"
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Height",
+      "value": "5' 4\"-6'0\""
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Weight",
+      "value": "130-170 lb."
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Size",
+      "value": "Medium"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Race Ability Bonus",
+      "number": "1",
+      "Category": "Intelligence|Wisdom"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_ELF",
+   "name": "Elf",
+   "elementType": "Grants",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_SIZE_MEDIUM",
+      "type": "Size"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_VISION_LOW-LIGHT",
+      "type": "Vision"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_20",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_641",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_642",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_DRU_RACIAL_TRAIT_004",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACE_ABILITY_BONUS_DEXTERITY",
+      "type": "Race Ability Bonus"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_1",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_4",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_NATURE_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_PERCEPTION_BONUS",
+      "type": "Racial Trait"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_DRU_RACIAL_TRAIT_004",
+   "name": "Elf Subrace",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "Elf Subrace"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_1",
+   "name": "Common",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_4",
+   "name": "Elven",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_20",
+   "name": "Elven Weapon Proficiency",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGBOW)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORTBOW)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_641",
+   "name": "Fey Origin",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_642",
+   "name": "Wild Step",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_RACE_ABILITY_BONUS_DEXTERITY",
+   "name": "Dexterity",
+   "elementType": "Race Ability Bonus",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Dexterity",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_NATURE_BONUS",
+   "name": "Nature Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Nature Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_PERCEPTION_BONUS",
+   "name": "Perception Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Perception Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_SIZE_MEDIUM",
+   "name": "Medium",
+   "elementType": "Size",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_VISION_LOW-LIGHT",
+   "name": "Low-light",
+   "elementType": "Vision",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGBOW)",
+   "name": "Weapon Proficiency (Longbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORTBOW)",
+   "name": "Weapon Proficiency (Shortbow)",
+   "elementType": "Proficiency",
+   "rules": []
+  }
+ ]
+}

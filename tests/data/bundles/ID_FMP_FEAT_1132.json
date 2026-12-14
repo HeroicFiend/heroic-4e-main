@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_1132",
+   "name": "Elemental Empowerment",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "acid,ID_FMP_CLASS_9:damage",
+      "type": "Elemental Empowerment",
+      "value": "+Strength modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "cold,ID_FMP_CLASS_9:damage",
+      "type": "Elemental Empowerment",
+      "value": "+Strength modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "fire,ID_FMP_CLASS_9:damage",
+      "type": "Elemental Empowerment",
+      "value": "+Strength modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "lightning,ID_FMP_CLASS_9:damage",
+      "type": "Elemental Empowerment",
+      "value": "+Strength modifier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "thunder,ID_FMP_CLASS_9:damage",
+      "type": "Elemental Empowerment",
+      "value": "+Strength modifier"
+     }
+    }
+   ]
+  }
+ ]
+}

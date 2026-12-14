@@ -1,0 +1,32 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_770",
+   "name": "Staff of Defense",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "AC",
+      "value": "+1",
+      "wearing": "implement:staff"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_5595",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_5595",
+   "name": "Staff of Defense",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Level 21 Human Fighter with odd starting scores — locks the 11/21 +1-to-alls reaching the DEFENSE ability components (tracker m0E7kju47FFxet8uZkc6: Level 1's eager ABILITYMOD reads froze every epic character's NADs at the pre-paragon mods). Odd scores are the point: each +1-to-all crosses an even boundary, so a stale capture is visible in every defense. Parity can never catch this class of bug — it pins ctx.abilities to CB's final scores before evaluation — and the L11 golden uses all-default 10s, which the 11/21 bumps move to 11s without changing a single modifier.",
+  "level": 21,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_3",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": { "Str": 17, "Con": 14, "Dex": 13, "Int": 10, "Wis": 12, "Cha": 8 }
+}

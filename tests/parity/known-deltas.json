@@ -1,0 +1,10 @@
+{
+  "_comment": "Expected per-file deltas (ours - CB) with root causes. A delta matching this file reports as KNOWN and does not fail the run; any NEW or CHANGED delta fails. Remove entries as fixes close them. 2026-08-14: FA21 carries the Silent Hunter background (Dragon #366) — CB never implemented Dragon AP background benefits (they were text-only in its data), migration 050 makes ours apply the printed +1 Perception/Stealth. Book-correct deviation, kept deliberately (a user's report).",
+  "Fighter_Assassin_21.dnd4e": {
+    "Perception Misc": { "delta": 1, "reason": "Silent Hunter background +1 (migration 050) — CB left Dragon AP backgrounds unimplemented" },
+    "Stealth Misc": { "delta": 1, "reason": "Silent Hunter background +1 (migration 050) — CB left Dragon AP backgrounds unimplemented" },
+    "Perception": { "delta": 1, "reason": "Silent Hunter background +1 (migration 050) — CB left Dragon AP backgrounds unimplemented" },
+    "Stealth": { "delta": 1, "reason": "Silent Hunter background +1 (migration 050) — CB left Dragon AP backgrounds unimplemented" },
+    "Passive Perception": { "delta": 1, "reason": "Silent Hunter background +1 (migration 050) — CB left Dragon AP backgrounds unimplemented" }
+  }
+}

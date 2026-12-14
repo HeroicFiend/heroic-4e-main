@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_897","name":"Rattling Exploit","elementType":"Feat","rules":[{"tag":"select","attrs":{"type":"Power","number":"1","Category":"martial,encounter","existing":"true"}},{"tag":"modify","attrs":{"Field":"Keywords","list-addition":"Rattling"}}]}]}

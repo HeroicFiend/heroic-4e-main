@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_BACKGROUND_164",
+   "name": "Adventurer's Scion",
+   "elementType": "Background",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_BACKGROUND_ASSOCIATION_ARCANA",
+      "type": "Background Association"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_BACKGROUND_ASSOCIATION_HISTORY",
+      "type": "Background Association"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_BACKGROUND_ASSOCIATION_RELIGION",
+      "type": "Background Association"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_ASSOCIATION_ARCANA",
+   "name": "Arcana",
+   "elementType": "Background Association",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_ASSOCIATION_HISTORY",
+   "name": "History",
+   "elementType": "Background Association",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_ASSOCIATION_RELIGION",
+   "name": "Religion",
+   "elementType": "Background Association",
+   "rules": []
+  }
+ ]
+}

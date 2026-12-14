@@ -1,0 +1,41 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_6",
+   "name": "Dragon Breath",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1448",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_1448",
+   "name": "Dragon Breath",
+   "elementType": "Power",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "Dragon Breath,Ability Choice"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "Dragon Breath,Element Choice"
+     }
+    }
+   ]
+  }
+ ]
+}

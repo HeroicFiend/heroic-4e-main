@@ -1,0 +1,8 @@
+{
+  "name": "Sample Hero",
+  "type": "Player Character",
+  "system": {
+    "details": { "level": 1 }
+  },
+  "items": []
+}

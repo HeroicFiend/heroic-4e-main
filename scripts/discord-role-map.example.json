@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to scripts/discord-role-map.json (gitignored) and fill in real ids. guildId = your server id; each entry maps a badge id (grant-badge.mjs --ids) to a Discord role id. Right-click server/role with Developer Mode on to copy ids. Unmapped badges just skip role sync.",
+  "guildId": "YOUR_SERVER_ID",
+  "roles": {
+    "session-zero": "ROLE_ID",
+    "trap-spotter": "ROLE_ID",
+    "quest-giver": "ROLE_ID"
+  }
+}

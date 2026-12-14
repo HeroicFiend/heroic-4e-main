@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_RACIAL_TRAIT_643","name":"Dilettante","elementType":"Racial Trait","rules":[{"tag":"select","attrs":{"name":"Dilettante","type":"Power","number":"1","Category":"$$NOT_CLASS,at-will,1"}},{"tag":"modify","attrs":{"Field":"Power Usage","value":"Encounter","select":"Dilettante"}}]}]}

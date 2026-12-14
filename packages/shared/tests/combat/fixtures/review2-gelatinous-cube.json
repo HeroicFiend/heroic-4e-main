@@ -1,0 +1,22 @@
+{
+ "id": "496efbd8-6b3d-4245-8dd8-4de02c19b1d7",
+ "internalId": "sheepy_monster_monster217",
+ "category": "monster",
+ "name": "Gelatinous Cube",
+ "level": 5,
+ "keywords": [
+  "blind",
+  "ooze"
+ ],
+ "fields": {
+  "ID": "monster217",
+  "Name": "Gelatinous Cube",
+  "Size": "Large",
+  "Level": "5",
+  "GroupRole": "Elite",
+  "CombatRole": "Brute",
+  "SourceBook": "MM, Dun169, H1, MV, Dun193",
+  "CreatureType": "Beast, Blind, Natural, Ooze"
+ },
+ "description": "<h1 class=monster>Gelatinous Cube<br><span class=type>Large natural beast (blind, ooze)</span><br><span class=level>Level 5 Elite Brute<span class=xp> XP 400</span></span></h1><table class=bodytable><tr><td><b>HP</b> 156; <b>Bloodied</b> 78<td class=rightalign><b>Initiative</b> +4<tr><td><b>AC</b> 17, <b>Fortitude</b> 18, <b>Reflex</b> 16, <b>Will</b> 15<td class=rightalign><b>Perception</b>+3<tr><td><b>Speed</b> 3, climb 3<td class=rightalign>Blindsight 5<tr><td colspan=2><b>Immune</b> blinded, gaze effects; <b>Resist</b> 5 acid<tr><td colspan=2><b>Saving Throws</b> +2; <b>Action Points</b> 1</table><h2>Traits</h2><p class='flavor alt'> <b>Ooze</b> </p><p class=flavorIndent>While squeezing, the ooze moves at full speed rather than half speed, it doesn't take the -5 penalty to attack rolls, and it doesn't grant combat advantage for squeezing.</p><p class='flavor alt'> <b>Translucent</b> </p><p class=flavorIndent>The cube is invisible until seen (Perception DC 25) or until it attacks. A creature that fails to notice the cube might walk into it, automatically being hit with engulf.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Slam</b> (acid) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +8 vs. Fortitude</p><p class=flavorIndent><i>Hit:</i> 2d6 + 9 acid damage, and the target is immobilized (save ends).</p><p class='flavor alt'>⚔ <b>Engulf</b> (acid) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Requirement:</i> The cube must have no more than two creatures grabbed</p><p class=flavorIndent><i>Attack:</i> Melee 1 (one or two creatures); +8 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> The cube grabs the target (escape DC 15) and pulls the target into its space. Until the grab ends, the target takes ongoing 10 acid damage and is dazed. When the cube moves, it pulls with it any creature grabbed by it, and the creature remains grabbed and within the cube's space. This movement does not provoke an opportunity attack from the grabbed creature.</p><p class='flavor alt'><b>Str</b> 14 (+4)                <b>Dex</b> 14 (+4)                <b>Wis</b> 13 (+3)<br><b>Con</b> 18 (+6)                <b>Int</b> 1 (-3)                <b>Cha</b> 1 (-3)</p><p class=flavor><b>Alignment</b> unaligned       <b> Languages</b> -<br>Update (8/19/2011)<br><br></p><p class=publishedIn>Published in Monster Manual, page(s) 202, Dungeon Magazine 169, page(s) 13, H1 Keep on the Shadowfell, page(s) 70, Monster Vault, page(s) 222, Dungeon Magazine 193.</p>"
+}

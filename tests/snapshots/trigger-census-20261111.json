@@ -1,0 +1,493 @@
+{
+  "identity": {
+    "race": null,
+    "class": null,
+    "hybridClassName": null,
+    "level": null
+  },
+  "abilities": {
+    "Str": 12,
+    "Con": 12,
+    "Dex": 12,
+    "Int": 12,
+    "Wis": 12,
+    "Cha": 12
+  },
+  "vitals": {
+    "hpBase": 0,
+    "hpPerLevel": 0,
+    "surges": 1,
+    "speed": 0
+  },
+  "defenses": {
+    "ac": null,
+    "fortitude": null,
+    "reflex": null,
+    "will": null
+  },
+  "pendingSelectionCount": 46,
+  "pendingSelections": [
+    {
+      "type": "Ability Increase (Level 14)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_14"
+    },
+    {
+      "type": "Ability Increase (Level 18)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_18"
+    },
+    {
+      "type": "Ability Increase (Level 24)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_24"
+    },
+    {
+      "type": "Ability Increase (Level 28)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_28"
+    },
+    {
+      "type": "Ability Increase (Level 4)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_4"
+    },
+    {
+      "type": "Ability Increase (Level 8)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_8"
+    },
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Epic Destiny",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_21"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_10"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_11"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_12"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_14"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_16"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_18"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_20"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_21"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_22"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_24"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_26"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_28"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_30"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_4"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_6"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_8"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Paragon Path",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_11"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,10",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_10"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,16",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_16"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,2",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,22",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_22"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,3",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_3"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,5",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_5"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,6",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_6"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,7",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_7"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,9",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_9"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 5,
+      "source": "5",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 9,
+      "source": "9",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 3,
+      "source": "3",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 7,
+      "source": "7",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 2,
+      "source": "2",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 6,
+      "source": "6",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 10,
+      "source": "10",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 16,
+      "source": "16",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 22,
+      "source": "22",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [
+    {
+      "usage": "daily",
+      "offered": 15,
+      "level": null,
+      "name": "Power Daily 15"
+    },
+    {
+      "usage": "daily",
+      "offered": 19,
+      "level": null,
+      "name": "Power Daily 19"
+    },
+    {
+      "usage": "daily",
+      "offered": 25,
+      "level": null,
+      "name": "Power Daily 25"
+    },
+    {
+      "usage": "daily",
+      "offered": 29,
+      "level": null,
+      "name": "Power Daily 29"
+    },
+    {
+      "usage": "encounter",
+      "offered": 13,
+      "level": null,
+      "name": "Power Encounter 13"
+    },
+    {
+      "usage": "encounter",
+      "offered": 17,
+      "level": null,
+      "name": "Power Encounter 17"
+    },
+    {
+      "usage": "encounter",
+      "offered": 23,
+      "level": null,
+      "name": "Power Encounter 23"
+    },
+    {
+      "usage": "encounter",
+      "offered": 27,
+      "level": null,
+      "name": "Power Encounter 27"
+    }
+  ],
+  "grantedIdsCount": 35,
+  "grantedNames": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "3",
+    "30",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "Acrobatics",
+    "Arcana",
+    "Athletics",
+    "Background Benefit",
+    "Bluff",
+    "Bull Rush Attack",
+    "DetailsRules",
+    "Diplomacy",
+    "Dungeoneering",
+    "Endurance",
+    "Epic",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Heroic",
+    "History",
+    "Insight",
+    "Intimidate",
+    "Level1Rules",
+    "Melee Basic Attack",
+    "Nature",
+    "Opportunity Attack",
+    "Paragon",
+    "Perception",
+    "Ranged Basic Attack",
+    "Religion",
+    "Second Wind",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Thievery"
+  ]
+}

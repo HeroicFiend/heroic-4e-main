@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Druid — locks the three at-will Power slots parsed from keyword-filtered select categories ('$$CLASS,beast form,at-will,1' / '!beast form' / plain). Regression fixture for the one-at-will bug (v0.6.066): the positional parser dropped both filtered selects.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_126",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  0.8.351 test pack (B-HBW2; p3tmNC7vh9SnjbH2VKCO follow-up): the shapes the 0.8.349 reply said were still open.
+  - Quillwood Longbow: a type="Weapon" element with NO Weapon Category and no Proficiency Bonus — tied to the official
+    Longbow by its name.
+  - Sylvan Warbow: NO Weapon Category, its <Category> names the official Longbow's own id (ID_FMP_WEAPON_40) — the
+    Character Builder's way of saying "this is a longbow".
+  - Stormstring Longbow +2: a magic weapon whose Weapon line names only "Longbow".
+  - Wyrmhide Jerkin: a type="Armor" element (light, hide, +3) — custom plain armor.
+-->
+<D20Rules game-system="D&amp;D4E">
+  <RulesElement name="Quillwood Longbow" type="Weapon" internal-id="ID_TEST_B_HBW2_WEAPON_QUILLWOOD" source="Sample Weapons">
+    <Category> ID_INTERNAL_CATEGORY_TWO-HANDS,ID_FMP_WEAPON_GROUP_32,ID_INTERNAL_CATEGORY_TWO-HANDED </Category>
+    <specific name="Gold"> 30 </specific>
+    <specific name="Range"> 20/40 </specific>
+    <specific name="Damage"> 1d10 </specific>
+    <specific name="Hands Required"> Two-Handed </specific>
+    <specific name="Item Slot"> Two-Hands </specific>
+    <specific name="Group"> Bow </specific>
+    <specific name="Properties"> Load Free, Small </specific>
+    A light longbow cut short for a smaller archer.
+  </RulesElement>
+  <RulesElement name="Sylvan Warbow" type="Weapon" internal-id="ID_TEST_B_HBW2_WEAPON_SYLVAN" source="Sample Weapons">
+    <Category> ID_FMP_WEAPON_40,ID_FMP_WEAPON_GROUP_32,ID_INTERNAL_CATEGORY_TWO-HANDED </Category>
+    <specific name="Gold"> 40 </specific>
+    <specific name="Range"> 20/40 </specific>
+    <specific name="Damage"> 1d10 </specific>
+    <specific name="Hands Required"> Two-Handed </specific>
+    <specific name="Group"> Bow </specific>
+    <specific name="Properties"> Load Free </specific>
+    A warbow the Character Builder counts as a longbow.
+  </RulesElement>
+  <RulesElement name="Stormstring Longbow +2" type="Magic Item" internal-id="ID_TEST_B_HBW2_MAGIC_ITEM_STORMSTRING" source="Sample Weapons">
+    <Category> ID_INTERNAL_CATEGORY_WEAPON </Category>
+    <specific name="Magic Item Type"> Weapon </specific>
+    <specific name="Level"> 7 </specific>
+    <specific name="Gold"> 2600 </specific>
+    <specific name="Weapon"> Longbow </specific>
+    <specific name="Enhancement"> +2 attack rolls and damage rolls </specific>
+    A bowstring that hums like a coming storm.
+  </RulesElement>
+  <RulesElement name="Wyrmhide Jerkin" type="Armor" internal-id="ID_TEST_B_HBW2_ARMOR_WYRMHIDE" source="Sample Weapons">
+    <Category> ID_INTERNAL_CATEGORY_LIGHT </Category>
+    <specific name="Gold"> 45 </specific>
+    <specific name="Armor Type"> Light </specific>
+    <specific name="Armor Category"> Hide </specific>
+    <specific name="Armor Bonus"> 3 </specific>
+    <specific name="Check"> -1 </specific>
+    <specific name="Speed"> - </specific>
+    <specific name="Weight"> 25 </specific>
+    <specific name="Item Slot"> Body </specific>
+    Hide cured from a young dragon's moult.
+  </RulesElement>
+</D20Rules>

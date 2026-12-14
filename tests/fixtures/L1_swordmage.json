@@ -1,0 +1,41 @@
+{
+  "description": "Level 1 Swordmage — locks Swordmage Warding + Swordbond presence in grantedNames (issue 2026-04-12 'Class Features'). featEligibility locks the server prereq matcher: Grasping Ensnarement gated on the actual Aegis of Ensnarement power (issue 2026-05-05), and the dead parametric shells (Armor/Weapon Proficiency) stay hidden while their variants are served (issue 2026-04-12 'Focus Feats').",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_3",
+  "classId": "ID_FMP_CLASS_53",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {},
+  "featEligibility": [
+    {
+      "search": "Grasping Ensnarement",
+      "params": { "className": "Swordmage", "grantedPowerNames": "Swordmage Aegis" },
+      "feat": "Grasping Ensnarement",
+      "expectEligible": false
+    },
+    {
+      "search": "Grasping Ensnarement",
+      "params": { "className": "Swordmage", "grantedPowerNames": "Aegis of Ensnarement" },
+      "feat": "Grasping Ensnarement",
+      "expectEligible": true
+    },
+    {
+      "search": "Armor Proficiency",
+      "params": { "className": "Swordmage" },
+      "feat": "Armor Proficiency",
+      "expectAbsent": true
+    },
+    {
+      "search": "Armor Proficiency",
+      "params": { "className": "Swordmage" },
+      "feat": "Armor Proficiency: Hide",
+      "expectEligible": true
+    },
+    {
+      "search": "Weapon Proficiency",
+      "params": { "className": "Swordmage" },
+      "feat": "Weapon Proficiency",
+      "expectAbsent": true
+    }
+  ]
+}

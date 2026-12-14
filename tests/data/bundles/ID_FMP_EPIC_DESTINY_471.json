@@ -1,0 +1,89 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_EPIC_DESTINY_471",
+   "name": "Perfect Slayer",
+   "elementType": "Epic Destiny",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_1939",
+      "type": "Class Feature",
+      "Level": "21"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_1940",
+      "type": "Class Feature",
+      "Level": "21"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_1941",
+      "type": "Class Feature",
+      "Level": "24"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_1942",
+      "type": "Class Feature",
+      "Level": "30"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_9499",
+      "type": "Power",
+      "Level": "26"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1939",
+   "name": "Lord of Battle",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1940",
+   "name": "Perfect Form",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Dexterity",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1941",
+   "name": "Blooded but Unbowed",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1942",
+   "name": "Perfect Killer",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_9499",
+   "name": "Killer's Judgment",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+  "identity": {
+    "race": "Human",
+    "class": "Psion",
+    "hybridClassName": null,
+    "level": 30
+  },
+  "abilities": {
+    "Str": 12,
+    "Con": 12,
+    "Dex": 12,
+    "Int": 12,
+    "Wis": 12,
+    "Cha": 12
+  },
+  "vitals": {
+    "hpBase": 12,
+    "hpPerLevel": 4,
+    "surges": 7,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 26,
+    "fortitude": 27,
+    "reflex": 27,
+    "will": 29
+  },
+  "pendingSelectionCount": 54,
+  "pendingSelections": [
+    {
+      "type": "Ability Increase (Level 14)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_14"
+    },
+    {
+      "type": "Ability Increase (Level 18)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_18"
+    },
+    {
+      "type": "Ability Increase (Level 24)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_24"
+    },
+    {
+      "type": "Ability Increase (Level 28)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_28"
+    },
+    {
+      "type": "Ability Increase (Level 4)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_4"
+    },
+    {
+      "type": "Ability Increase (Level 8)",
+      "category": null,
+      "count": 2,
+      "source": "ID_INTERNAL_LEVEL_8"
+    },
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Build",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_CLASS_437"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_1810",
+      "count": 1,
+      "source": "ID_FMP_CLASS_FEATURE_1810"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Epic Destiny",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_21"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_29"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_10"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_11"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_12"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_14"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_16"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_18"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_20"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_21"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_22"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_24"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_26"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_28"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_30"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_4"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_6"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_8"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Paragon Path",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_11"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 1,
+      "source": "ID_FMP_CLASS_437"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 1,
+      "source": "ID_FMP_CLASS_437"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,3",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_AUGMENT_POWERS"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,10",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_10"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,16",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_16"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,2",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,22",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_22"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,5",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_5"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,6",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_6"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,9",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_9"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Racial Trait",
+      "category": "Human Power Selection",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_2966"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_437",
+      "count": 4,
+      "source": "ID_FMP_CLASS_437"
+    },
+    {
+      "type": "Skill Training",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_34"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Psion",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Psion",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 3,
+      "source": "Augment Powers",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 5,
+      "source": "5",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 9,
+      "source": "9",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 2,
+      "source": "2",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 6,
+      "source": "6",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 10,
+      "source": "10",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 16,
+      "source": "16",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 22,
+      "source": "22",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [
+    {
+      "usage": "at-will",
+      "offered": 7,
+      "level": 7,
+      "name": "Power At-Will 7"
+    },
+    {
+      "usage": "at-will",
+      "offered": 13,
+      "level": 13,
+      "name": "Power At-Will 13"
+    },
+    {
+      "usage": "at-will",
+      "offered": 17,
+      "level": 17,
+      "name": "Power At-Will 17"
+    },
+    {
+      "usage": "at-will",
+      "offered": 23,
+      "level": 23,
+      "name": "Power At-Will 23"
+    },
+    {
+      "usage": "at-will",
+      "offered": 27,
+      "level": 27,
+      "name": "Power At-Will 27"
+    },
+    {
+      "usage": "daily",
+      "offered": 15,
+      "level": null,
+      "name": "Power Daily 15"
+    },
+    {
+      "usage": "daily",
+      "offered": 19,
+      "level": null,
+      "name": "Power Daily 19"
+    },
+    {
+      "usage": "daily",
+      "offered": 25,
+      "level": null,
+      "name": "Power Daily 25"
+    },
+    {
+      "usage": "daily",
+      "offered": 29,
+      "level": null,
+      "name": "Power Daily 29"
+    }
+  ],
+  "grantedIdsCount": 94,
+  "grantedNames": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "3",
+    "30",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "Acrobatics",
+    "Arcana",
+    "Armor Proficiency (Cloth)",
+    "Athletics",
+    "Augment Powers",
+    "Background Benefit",
+    "Bluff",
+    "Bonus Feat",
+    "Bonus Skill",
+    "Bull Rush Attack",
+    "Common",
+    "Controller",
+    "DetailsRules",
+    "Diplomacy",
+    "Discipline Focus",
+    "Dungeoneering",
+    "Endurance",
+    "Epic",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Heroic",
+    "History",
+    "Human",
+    "Human Defense Bonuses",
+    "Human Power Selection",
+    "Implement Proficiency (Orb)",
+    "Implement Proficiency (Staff)",
+    "Insight",
+    "Intimidate",
+    "Level1Rules",
+    "Medium",
+    "Melee Basic Attack",
+    "Nature",
+    "No Encounter Powers",
+    "No Level 1 Encounter Power",
+    "No Level 13 Encounter Power",
+    "No Level 17 Encounter Power",
+    "No Level 23 Encounter Power",
+    "No Level 27 Encounter Power",
+    "No Level 3 Encounter Power",
+    "No Level 7 Encounter Power",
+    "Normal",
+    "Opportunity Attack",
+    "Paragon",
+    "Perception",
+    "Psion",
+    "Psion Implements",
+    "Psionic",
+    "Psionic Augmentation",
+    "Psionic First Class",
+    "Ranged Basic Attack",
+    "Religion",
+    "Ritual Caster",
+    "Ritual Casting",
+    "Second Wind",
+    "Simple Melee",
+    "Simple Ranged",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Thievery",
+    "Weapon Proficiency (Claw Fighter Claw)",
+    "Weapon Proficiency (Climbing Claw)",
+    "Weapon Proficiency (Club)",
+    "Weapon Proficiency (Crossbow)",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Dejada)",
+    "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+    "Weapon Proficiency (Fighting Shield (heroic tier))",
+    "Weapon Proficiency (Greatclub)",
+    "Weapon Proficiency (Hand Crossbow)",
+    "Weapon Proficiency (Javelin)",
+    "Weapon Proficiency (Light Mace)",
+    "Weapon Proficiency (Mace)",
+    "Weapon Proficiency (Morningstar)",
+    "Weapon Proficiency (Quarterstaff)",
+    "Weapon Proficiency (Repeating crossbow)",
+    "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+    "Weapon Proficiency (Scythe)",
+    "Weapon Proficiency (Shadowblade)",
+    "Weapon Proficiency (Short Spear)",
+    "Weapon Proficiency (Sickle)",
+    "Weapon Proficiency (Sling)",
+    "Weapon Proficiency (Soul Shield (paragon tier))",
+    "Weapon Proficiency (Spear)",
+    "Weapon Proficiency (Spiked gauntlet)",
+    "Weapon Proficiency (Sun Shield (paragon tier))",
+    "Weapon Proficiency (Talid)",
+    "Weapon Proficiency (Widow's Knife)",
+    "Weapon Proficiency (Wrist Razors)"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "source": "POST https://heroic4e.com/api/interpreter/entry-bundles {ids:[ID_FMP_CLASS_788]} 2026-11-03, filtered to the elements Hunter_1.dnd4e names under official ids",
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_788",
+   "name": "Hunter",
+   "elementType": "Class"
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_HUNTER",
+   "name": "Hunter",
+   "elementType": "Grants"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_10000030",
+   "name": "Level 17 Aspect of the Wild (Hunter)",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100010",
+   "name": "Archery Style",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100011",
+   "name": "Expert Archer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100012",
+   "name": "Disruptive Shot",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100014",
+   "name": "Aspects of the Wild (Hunter)",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100015",
+   "name": "Ranger Wilderness Knacks",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100020",
+   "name": "Level 7 Aspect of the Wild (Hunter)",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_DBB_CLASS_FEATURE_100060",
+   "name": "Level 2 Hunter Utility Power",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_INTERNAL_COUNTSASCLASS_HUNTER",
+   "name": "Hunter",
+   "elementType": "CountsAsClass"
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_HUNTER_IMPLEMENTS",
+   "name": "Hunter Implements",
+   "elementType": "Grants"
+  },
+  {
+   "internalId": "ID_FMP_POWER_13588",
+   "name": "Disruptive Shot",
+   "elementType": "Power"
+  }
+ ]
+}

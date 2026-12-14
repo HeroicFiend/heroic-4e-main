@@ -1,0 +1,226 @@
+{
+  "fetchedAt": "2026-09-11",
+  "api": "http://127.0.0.1:3015/api/builder/entry-details",
+  "note": "Printed text retained from the read-only production snapshot mirror (pass62). Read-only; no production write.",
+  "entries": {
+    "ID_FMP_POWER_1455": {
+      "id": "1ae8df52-eea5-4a81-a058-894711de2ef2",
+      "internalId": "ID_FMP_POWER_1455",
+      "name": "Healing Word",
+      "category": "power",
+      "level": null,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Healing"
+      ],
+      "fields": {
+        "Class": "ID_FMP_CLASS_2",
+        "Effect": "The target can spend a healing surge and regain 1d6 additional hit points.\rLevel 6: 2d6 additional hit points.\rLevel 11: 3d6 additional hit points.\rLevel 16: 4d6 additional hit points.\rLevel 21: 5d6 additional hit points.\rLevel 26: 6d6 additional hit points.",
+        "Target": "You or one ally in the burst",
+        "Display": "Cleric / Druid Utility",
+        "Special": "You can use this power twice per encounter, but only once per round. At 16th level, you can use this power three times per encounter.",
+        "Keywords": "Healing",
+        "Power Type": "Feature",
+        "Action Type": "Minor Action",
+        "Attack Type": "Close burst 5 (10 at 11th level, 15 at 21st level)",
+        "Power Usage": "Encounter"
+      },
+      "sha256": "03aad8a55260f2958b8046fdfe61c42a250c04992f096d36c340a0cfd7a9b18e"
+    },
+    "ID_FMP_POWER_4142": {
+      "id": "75dd4ca4-0714-4f13-b7b6-245cdfa5d71e",
+      "internalId": "ID_FMP_POWER_4142",
+      "name": "Regeneration Infusion",
+      "category": "power",
+      "level": 6,
+      "sourceBook": "Eberron Player's Guide",
+      "keywords": [
+        "Arcane",
+        "Healing"
+      ],
+      "fields": {
+        "Class": "ID_FMP_CLASS_125",
+        "Level": "6",
+        "Effect": "The target gains regeneration equal to your Constitution modifier until the end of the encounter. As a minor action, the target can end the effect to spend a healing surge.",
+        "Target": "You or one ally in burst; target must be bloodied",
+        "Display": "Artificer Utility 6",
+        "Keywords": "Arcane, Healing",
+        "Power Type": "Utility",
+        "Action Type": "Minor Action",
+        "Attack Type": "Close burst 10",
+        "Power Usage": "Daily"
+      },
+      "sha256": "91df49128c28d51caa681efde19edf3562d72d8033468ef89a64abfb2313f39d"
+    },
+    "ID_FMP_POWER_913": {
+      "id": "9cba24c8-00f9-43ef-b5e2-3b251394c8b2",
+      "internalId": "ID_FMP_POWER_913",
+      "name": "Beacon of Hope",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Divine",
+        "Healing",
+        "Implement"
+      ],
+      "fields": {
+        "Hit": "The target is weakened until the end of its next turn.",
+        "Class": "ID_FMP_CLASS_2",
+        "Level": "1",
+        "Attack": "Wisdom vs. Will",
+        "Effect": "You and each ally in the burst regain 5 hit points. Until the end of the encounter, whenever you restore hit points with a healing power, the recipient regains +5 additional hit points.",
+        "Target": "Each enemy in the burst",
+        "Display": "Cleric Attack 1",
+        "Keywords": "Divine, Healing, Implement",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Close burst 3",
+        "Power Usage": "Daily"
+      },
+      "sha256": "00a95faa23f0526250ca2a089b8e651e21f485e03df8aef05c117d619337fae2"
+    },
+    "ID_FMP_POWER_1553": {
+      "id": "9e429626-db00-4e14-af1d-747e397d5ac2",
+      "internalId": "ID_FMP_POWER_1553",
+      "name": "Fireball",
+      "category": "power",
+      "level": 5,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Arcane",
+        "Evocation",
+        "Fire",
+        "Implement"
+      ],
+      "fields": {
+        "Hit": "4d6 + Intelligence modifier fire damage.",
+        "Miss": "Half damage.",
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "5",
+        "Attack": "Intelligence vs. Reflex",
+        "Target": "Each creature in the burst",
+        "Display": "Wizard Attack 5",
+        "Keywords": "Arcane, Evocation, Fire, Implement",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Area burst 3 within 20 squares",
+        "Power Usage": "Daily"
+      },
+      "sha256": "b6d10fbd5890224aa9b18c4aca336fd8b07d129d286238b97025cb752309bb9f"
+    },
+    "ID_FMP_POWER_1590": {
+      "id": "bd222769-cfa8-43af-966e-389742f32c76",
+      "internalId": "ID_FMP_POWER_1590",
+      "name": "Inspiring Word",
+      "category": "power",
+      "level": null,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Healing",
+        "Martial"
+      ],
+      "fields": {
+        "Class": "ID_FMP_CLASS_8",
+        "Effect": "The target can spend a healing surge and regain 1d6 additional hit points.\rLevel 6: 2d6 additional hit points.\rLevel 11: 3d6 additional hit points.\rLevel 16: 4d6 additional hit points.\rLevel 21: 5d6 additional hit points.\rLevel 26: 6d6 additional hit points.",
+        "Target": "You or one ally in burst",
+        "Display": "Warlord Feature",
+        "Special": "You can use this power twice per encounter, but only once per round. At 16th level, you can use inspiring word three times per encounter.",
+        "Keywords": "Healing, Martial",
+        "Power Type": "Feature",
+        "Action Type": "Minor Action",
+        "Attack Type": "Close burst 5 (10 at 11th level, 15 at 21st level)",
+        "Power Usage": "Encounter"
+      },
+      "sha256": "26b0f746d78fa182b05d2b57a58a229e906aed62e1f77e71cd6b4762f014023e"
+    },
+    "ID_FMP_MAGIC_ITEM_1138": {
+      "id": "c5fbd46b-31bb-4232-ab4c-973d86b1e2c3",
+      "internalId": "ID_FMP_MAGIC_ITEM_1138",
+      "name": "Potion of Healing (heroic tier)",
+      "category": "item",
+      "level": 5,
+      "sourceBook": "Player's Handbook",
+      "keywords": [],
+      "fields": {
+        "Gold": "50",
+        "Level": "5",
+        "Power": "Power (Consumable • Healing): Minor Action. Drink this potion and spend a healing surge. Instead of the hit points you would normally regain, you regain 10 hit points.",
+        "Rarity": "Common",
+        "Magic Item Type": "Potion"
+      },
+      "sha256": "0b6e05e433e497c16c23405b86f9c515078717388bff8eb1195831ad0676f93d"
+    },
+    "ID_FMP_POWER_146": {
+      "id": "54f5350d-c772-44fc-a732-1a2e300a3902",
+      "internalId": "ID_FMP_POWER_146",
+      "name": "Turn Undead",
+      "category": "power",
+      "level": null,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Channel Divinity",
+        "Divine",
+        "Implement",
+        "Radiant"
+      ],
+      "fields": {
+        "Hit": "1d10 + Wisdom modifier radiant damage, and you push the target a number of squares up to 3 + your Charisma modifier. The target is immobilized until the end of your next turn.\rLevel 11: 2d10 + Wisdom modifier radiant damage.\rLevel 21: 3d10 + Wisdom Modifier radiant damage.",
+        "Miss": "Half damage.",
+        "Class": "ID_FMP_CLASS_2",
+        "Attack": "Wisdom vs. Will",
+        "Target": "Each undead creature in burst",
+        "Display": "Cleric Attack",
+        "Special": "You can use only one channel divinity power per encounter",
+        "Keywords": "Channel Divinity, Divine, Implement, Radiant",
+        "Power Type": "Feature",
+        "Action Type": "Standard Action",
+        "Attack Type": "Close burst 2 (3 at 11th level, 5 at 21st level)",
+        "Power Usage": "Encounter"
+      },
+      "sha256": "d9693d50f3838cc0e04fcad2d7325dd812bfd53c7c29bbbc1dc383297490695f"
+    }
+  },
+  "rules": {
+    "sheepy_glossary_glossary160": {
+      "name": "Healing Surges",
+      "text": "Healing SurgesMost healing requires a character to spend a healing surge. When a character spends a healing surge, he or she regains lost hit points and adds them to his or her current hit point total.\n    Once per encounter, a character can use the second wind action to spend a healing surge and regain hit points.\n    A character can spend a limited number of healing surges per day. When the character takes an extended rest, his or her number of healing surges is replenished.\n    After a short rest, the character can spend as many healing surges as desired outside combat.\n    Some powers allow a character to regain hit points as if he or she had spent a healing surge. When a character receives such healing, he or she doesn't actually spend a healing surge.\n\nNumber of Healing Surges: An adventurer's class and Constitution modifier determine how many healing surges he or she can use in a day.\n\nHealing Surge Value: When an adventurer spends a healing surge, he or she regains hit points equal to his or her healing surge value, normally one-quarter of his or her maximum hit points (rounded down).\n\nMonsters and Other Characters: As a general rule, monsters and DM-controlled characters have a number of healing surges based on their tier: one at the heroic tier (1st–10th levels), two at the paragon tier (11th–20th levels), and three at the epic tier (21st–30th levels). However, these individuals rarely have powers that allow them to use these healing surges.Published in Player's Handbook, page(s) 293, Rules Compendium, page(s) 258.",
+      "sha256": "4eccc93002ab0ae9b23a9f61b5868c8aa4a2afe62a5c4455943ccf7c27d8e7db"
+    },
+    "sheepy_glossary_glossary340": {
+      "name": "Temporary Hit Points",
+      "text": "Temporary Hit PointsA variety of sources can grant temporary hit points—small reservoirs of stamina that insulate a creature from losing actual hit points.\n\nNot Real Hit Points: Temporary hit points aren't healing, but rather a layer of “insulation” that attacks have to get through before they start dealing real damage to a target. Don't add temporary hit points to a creature's current hit points (if an adventurer has 0 hit points or fewer, he or she still has 0 or fewer after receiving temporary hit points). Keep track of them as a separate pool of hit points.\n\nDon't Count toward Maximum: Temporary hit points don't count when comparing a creature's current hit points to its maximum hit points, when determining whether the creature is bloodied, or for other effects that depend on its current hit points.\n\nLose Temporary Hit Points First: When a creature takes damage, first subtract its temporary hit points from the damage. Any remaining damage reduces its current hit points.\n\nNot Cumulative: If a creature receives temporary hit points multiple times, use the highest value as its temporary hit point total. Do not add the values together. For example, a creature receives 5 temporary hit points and later receives 5 temporary hit points again before the first 5 were used. It now has 5 temporary hit points, not 10.\n    Likewise, if a creature's temporary hit points have been reduced and the creature receives temporary hit points again, it benefits from the higher number. For example, a creature gains 10 temporary hit points and takes 8 damage, reducing its temporary hit points to 2, then receives 5 temporary hit points. It now has 5 temporary hit points, not 7.\n\nUntil a Rest: A creature's temporary hit points last until they're reduced to 0 or until the creature takes a short rest or an extended rest.Published in Player's Handbook, page(s) 293, Rules Compendium, page(s) 258.",
+      "sha256": "d34329e7be4bca3ec0d57523482f6cfd2484f3b59e18b742ece972063cf591cb"
+    },
+    "sheepy_glossary_glossary334": {
+      "name": "Second wind",
+      "text": "Second windAdventurers can dig into their resolve and endurance to find an extra burst of vitality. In game terms, an adventurer focuses momentarily on self-defense and spends a healing surge to regain lost hit points. Using one's second wind is the one way that all adventurers have of healing themselves during an encounter. They must otherwise rely on other sources of healing.\n    Unless otherwise noted in the stat block of a monster or DM-controlled character, this action is available only to adventurers.\n\nUse Second Wind\n    ✦     Action: Standard action. A character can take this action only once per encounter, so he or she can take it again after a short or an extended rest. A character can use his or her second wind without taking an action if another character administers first aid to him or her using the Heal skill.\n    ✦     Spend a Healing Surge: The character spends a healing surge to regain hit points.\n    ✦     +2 Bonus to All Defenses: The character gains a +2 bonus to all defenses until the start of his or her next turn. However, the character does not gain this bonus if he or she uses second wind as a result of someone administering first aid.Published in Player's Handbook, page(s) 291, Rules Compendium, page(s) 248.",
+      "sha256": "1a80c871b7cbbf26da8c18ae633e610313871a99075e23dcc1aea006dfeb5a07"
+    },
+    "sheepy_glossary_glossary136": {
+      "name": "Dying",
+      "text": "Dying✦     The creature is unconscious.\n✦     The creature must make death saving throws.\n✦     This condition ends immediately on the creature when it regains hit points.\n\nDropping to 0 hit points or fewer subjects an adventurer to this condition. Monsters normally die when they drop to 0 hit points, so this condition applies to them only in exceptional situations. See “Dying and Death\".Published in Player's Handbook, page(s) 277, Player's Handbook 3, page(s) 220, Rules Compendium, page(s) 231, Monster Vault: Threats to the Nentir Vale, page(s) 123.",
+      "sha256": "c476bfee03fe23a5dfdf28f7fe5e433458cdfecdf07121cb59ce495613d29fd6"
+    },
+    "sheepy_glossary_glossary341": {
+      "name": "Dying and Death",
+      "text": "Dying and DeathIn the unending exploration of the unknown and the fight against monsters, death looms as a constant danger. Even so, death is not necessarily the end in the Dungeons &amp; Dragons game. Some powers and magical rituals can return a dead adventurer to life.\n\nDying: When an adventurer's hit points drop to 0 or fewer, he or she falls unconscious and is dying. Any additional damage he or she takes continues to reduce that current hit point total until the adventurer dies.\n\nDeath Saving Throw: When an adventurer is dying, make a saving throw at the end of that character's turn each round. A death saving throw works just like any other saving throw, but the result determines how close the adventurer is to death.\n    ✦     9 or Lower: The adventurer slips one step closer to death. If this result comes up three times before the adventurer takes a short or an extended rest, he or she dies.\n    ✦     10–19: No change.\n    ✦     20 or Higher: The adventurer taps into his or her will to live, represented by being able to spend a healing surge. If the adventurer has at least one surge left and now spends it, he or she is considered to have 0 hit points, and then the healing surge restores hit points as normal. The adventurer is no longer dying, and he or she is conscious but still prone.\n\nDeath: When an adventurer takes damage that reduces his or her current hit points to his or her bloodied value expressed as a negative number, the adventurer dies. Example: Fargrim is a 6th-level dwarf fighter and has a maximum hit point total of 61. He's bloodied at 30 hit points, so he dies if his hit point total drops to -30. In a fight with an umber hulk, Fargrim has been reduced to 28 hit points and is grabbed by the monster; he is now bloodied. The umber hulk then hits him with rending claws, dealing 40 damage and reducing Fargrim's current hit points to -12. He's now unconscious and dying, and 18 more damage will kill him.\n\nMonsters and Fallen Adventurers\nMost monsters don't attack enemies who are dying; they focus on any adventurers still on their feet and posing a threat. But some particularly wicked monsters might attack a dying adventurer on purpose, even using a coup de grace, and monsters make no effort to avoid including dying adventurers in an area attack or a close attack aimed at others who are still fighting.Published in Player's Handbook, page(s) 295, Rules Compendium, page(s) 260.",
+      "sha256": "9fac6a10593ffb2d0e73a60206dee7ee0f2d26dd754509ea6fb77eec3398e79b"
+    },
+    "sheepy_glossary_glossary161": {
+      "name": "Regeneration",
+      "text": "RegenerationRegeneration is a special form of healing that restores a fixed number of hit points every round. Regeneration doesn't rely on healing surges.\n\nHeal Each Turn: If a creature has regeneration and at least 1 hit point, it regains a specified number of hit points at the start of its turn. However, if its current hit point total is 0 or lower, it does not regain hit points through regeneration.\n\nNot Cumulative: If a creature gains regeneration more than once, only the largest amount of regeneration applies. For example, a wererat regenerates 5 hit points each round. If another effect grants it regeneration of 2 hit points per round, it still regenerates 5 hit points, not 7.Published in Player's Handbook, page(s) 293, Monster Manual, page(s) 282, Player's Handbook 3, page(s) 222, Rules Compendium, page(s) 260.",
+      "sha256": "2365c83a486b41b5dd732bd7f7ce3ebf51b4187eb2f47ab414fd201b22a80296"
+    },
+    "sheepy_glossary_glossary427": {
+      "name": "Healing in combat",
+      "text": "Healing in combatEven in a heated battle, adventurers can heal. They heal themselves by using second wind, and allies can administer first aid with the Heal skill or use healing powers on them.\n    When a power heals your character, he or she doesn't have to take an action to spend a healing surge. Even if he or she is unconscious, the power uses a healing surge and restores hit points. Some healing powers restore hit points without requiring your character to spend a healing surge.Published in Player's Handbook, page(s) 293, Rules Compendium, page(s) 257.",
+      "sha256": "036ffa7965229e3693d4b4591d6c81540dec4c3845571a64538b3a97f8ce89ce"
+    },
+    "ID_FMP_SKILL_USAGE_63": {
+      "name": "First Aid 63",
+      "text": "Make a Heal check to administer first aid.First Aid: Standard action.♦\tDC: Varies depending on the task you're attempting.♦\tUse Second Wind: Make a DC 10 Heal check to allow an adjacent character to use his or her second wind without the character having to take an action to do so. The character doesn't gain the defense bonuses normally granted by second wind.♦\tStabilize the Dying: Make a DC 15 Heal check to stabilize an adjacent dying character. If you succeed, the character can stop making death saving throws until he or she takes damage. The character's current hit point total doesn't change as a result of being stabilized.♦\tGrant a Saving Throw: Make a DC 15 Heal check. If you succeed, an adjacent ally can immediately make a saving throw, or the ally gets a +2 bonus to a saving throw at the end of his or her next turn.",
+      "sha256": "f1dbb3d1ac18c7276eb0a0f7ebcda4ecbbd229cdc78ce3b60fd453ff3f850bf9"
+    }
+  }
+}

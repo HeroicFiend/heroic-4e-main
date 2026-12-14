@@ -1,0 +1,18 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_BACKGROUND_10",
+   "name": "Dragon Coast",
+   "elementType": "Background",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Language",
+      "number": "1"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "heroic4e",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "local": "node scripts/local-run.mjs",
+    "check:first-run": "node scripts/check-first-run.mjs",
+    "textures": "node packages/client/scripts/download-textures.js --from-manifest",
+    "db:start": "node scripts/dev-db.js start",
+    "db:stop": "node scripts/dev-db.js stop",
+    "db:reset": "node scripts/dev-db.js reset",
+    "db:migrate": "node packages/db/migrate.js",
+    "db:pack:dump": "node scripts/data-pack/dump.mjs",
+    "db:pack:restore": "node scripts/data-pack/restore.mjs",
+    "db:pack:verify": "node scripts/data-pack/verify.mjs",
+    "check:data-pack": "node scripts/check-data-pack.mjs",
+    "check:site-content": "node --import tsx scripts/check-site-content.mjs",
+    "import": "node --import tsx packages/importer/src/cli.ts",
+    "import:dry-run": "node --import tsx packages/importer/src/cli.ts --dry-run",
+    "enrich": "node --import tsx packages/importer/src/enrich.ts",
+    "curate": "node --import tsx packages/importer/src/curate.ts",
+    "import:sheepy": "node --import tsx packages/importer/src/import-sheepy.ts",
+    "import:dm": "node --import tsx packages/importer/src/import-dm.ts",
+    "export:static-data": "node scripts/export-static-data.js",
+    "test:smoke": "node scripts/smoke-test.js",
+    "test:regression": "node scripts/regression-check.js",
+    "test:prod": "node scripts/prod-check.js",
+    "test:golden": "node tests/run-golden.mjs",
+    "test:golden:update": "node tests/run-golden.mjs --update",
+    "test:golden:record": "node tests/run-golden.mjs --record",
+    "test:golden:offline": "node tests/run-golden.mjs --offline",
+    "test:unit": "node --import tsx --test tests/unit/*.test.ts packages/shared/src/rules/__tests__/*.test.ts",
+    "test:store": "node --import tsx --import ./tests/store-harness/shim.mjs --test tests/store/*.test.mts",
+    "typecheck:ratchet": "node scripts/typecheck-ratchet.mjs",
+    "typecheck:ratchet:update": "node scripts/typecheck-ratchet.mjs --update",
+    "test:e2e:prod": "playwright test --config playwright.config.ts",
+    "dev": "node --import tsx packages/server/src/server.ts",
+    "dev:client": "npm run dev --prefix packages/client",
+    "start": "node --import tsx packages/server/src/server.ts",
+    "publish:residual": "node scripts/publish-residual.mjs",
+    "prebuild:client": "node scripts/publish-residual.mjs",
+    "build:client": "npm run build --prefix packages/client",
+    "verify:all": "node scripts/verify-all.mjs",
+    "verify:fast": "node scripts/verify-all.mjs --fast",
+    "predeploy:hosting": "node scripts/verify-all.mjs --fast",
+    "deploy:hosting": "node scripts/check-api-engine-schema.mjs && node scripts/export-static-data.js --check && npm run build:client && node scripts/check-no-lookbehind.mjs && node scripts/check-site-config.mjs --client && node scripts/merge-asset-archive.mjs && firebase deploy --only hosting && npm run smoke:prod && node scripts/stamp-release.mjs",
+    "deploy:api": "node scripts/check-site-config.mjs --api --run && node scripts/deploy-api.mjs",
+    "shots": "node scripts/responsive-shots.mjs",
+    "shots:prod": "node scripts/responsive-shots.mjs --site",
+    "test:parity": "node tests/parity/run-parity.mjs",
+    "smoke:prod": "node scripts/smoke-prod.mjs",
+    "check:site": "node scripts/check-site-config.mjs",
+    "test:combat": "node --import tsx --test packages/shared/tests/combat/*.test.ts",
+    "test:replay-parity": "node scripts/replay-parity.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "firebase-admin": "^13.7.0",
+    "playwright": "^1.59.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "embedded-postgres": "^18.3.0-beta.16"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

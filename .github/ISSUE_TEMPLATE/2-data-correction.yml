@@ -1,0 +1,42 @@
+name: A correction to the game data
+description: An entry in the compendium differs from the printed book or its errata.
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An entry that differs from the printed book or its errata is a bug, and a correction is welcome.
+
+        - **Check the entry on the hosted site first.** The published data has fixes that a local copy may lack.
+        - **Can you write the fix yourself?** A pull request is quicker. `CONTRIBUTING.md` ("Data fixes") and `docs/DATA.md` ("Sending in a correction") say how.
+        - **Quote only the line you are correcting.** A whole entry, a passage of a book or a list of entries cannot stay in a public issue and will be edited out.
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry
+      description: Its name and kind (power, feat, item, monster and so on), and its address on the hosted site if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: What the entry says now, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The book and page, or the errata document and its date. A correction without a source cannot be checked.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I checked the entry on the hosted site, not only in my own copy.
+          required: true
+        - label: I quoted no more of the book than the line I am correcting.
+          required: true

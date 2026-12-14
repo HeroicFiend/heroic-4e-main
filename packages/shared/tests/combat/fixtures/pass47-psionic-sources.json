@@ -1,0 +1,1322 @@
+{
+  "raw": [
+    {
+      "id": "073a4b88-85be-4581-b22d-b420ccfe83c1",
+      "name": "Hybrid Wizard",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_GRANTS_HYBRID_WIZARD",
+            "type": "Grants"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Power At-Will 1",
+            "type": "Power",
+            "number": "1",
+            "Category": "$$CLASS,at-will,1"
+          }
+        },
+        {
+          "tag": "textstring",
+          "attrs": {
+            "name": "_CLASSNAME",
+            "value": "ID_FMP_HYBRID_CLASS_360"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_LEVEL-ONE-HPS",
+            "value": "+5"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_PER-LEVEL-HPS",
+            "value": "+2"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Healing Surges",
+            "value": "+3"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Will Defense Class Bonus",
+            "value": "+1"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid Wizard\" type=\"Hybrid Class\" internal-id=\"ID_FMP_HYBRID_CLASS_360\" source=\"Player's Handbook 3\" revision-date=\"8/27/2010 12:42:25 PM\">\r      <specific name=\"Key Abilities\"> Intelligence, Wisdom, Dexterity </specific>\r      <specific name=\"Implements\"> Orbs, staffs, wands, tomes </specific>\r      <specific name=\"Armor Proficiencies\"> Cloth </specific>\r      <specific name=\"Weapon Proficiencies\"> Dagger, quarterstaff </specific>\r      <specific name=\"Bonus to Defense\"> +1 Will </specific>\r      <specific name=\"Hit Points at 1st Level\"> 5+ Constitution Score </specific>\r      <specific name=\"Hit Points per Level Gained\"> 2 </specific>\r      <specific name=\"Healing Surges\"> 3 </specific>\r      <specific name=\"Trained Skills\" /></specific>\r      <specific name=\"Class Skills\"> Arcana (Int), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Nature (Wis), Religion (Int) </specific>\r      <specific name=\"Build Options\" /></specific>\r      <specific name=\"_PARSED_CLASS_FEATURE\"> Cantrips </specific>\r      <specific name=\"Role\"> Controller. </specific>\r      <specific name=\"Power Source\"> Arcane. </specific>\r      <specific name=\"Creating\" /></specific>\r      <specific name=\"Class Features\" /></specific>\r      <specific name=\"Supplemental\"> Suggested Combinations\r\rAs a hybrid wizard, you're not particularly durable, so you must choose your second hybrid class, as well as your powers, with care.\r\rThe swordmage shares the same key ability, but that class's predilection for melee combat is at odds with the typical wizard's preference for staying out of the fray. To keep up in melee, select a good mix of close attack powers and some feats that improve your survivability. Alternatively, focus your swordmage power selection on ranged powers and area powers and enter melee only as a last resort.\r\rA cleric/wizard who has good Intelligence and Wisdom scores can safely and effectively remain in the back ranks while supporting allies with battlefield control and healing.\r\rAdding the avenger class to your hybrid wizard allows you to surprise your enemies with the occasional deadly melee attack. Taking Armor of Faith through the Hybrid Talent feat gives you the boost to AC you need to stay close enough to deliver such an attack. </specific>\r      <specific name=\"Implement\" /></specific>\r      <specific name=\"Powers\" /></specific>\r      <specific name=\"Power Name\" /></specific>\r      <specific name=\"_RoleElement\"> ID_FMP_ROLE_1 </specific>\r      <specific name=\"_PowerSourceElement\"> ID_FMP_POWER_SOURCE_2 </specific>\r      <specific name=\"_SecondaryPowerSourceElement\" /></specific>\r      <specific name=\"Secondary Abilities\" /></specific>\r      <specific name=\"Hybrid Talent Options\"> Arcane Implement Mastery. </specific>\r      <specific name=\"Short Description\"> You tap the raw arcane power of the cosmos, bending reality to your will with your focus. </specific>\r      <specific name=\"_ParentClass\" /></specific>\r      <specific name=\"Trait Package\" /></specific>\r      <specific name=\"_BaseClass\"> ID_FMP_CLASS_9 </specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_GRANTS_HYBRID_WIZARD\" type=\"Grants\" /></grant>\r         <select type=\"Power\" name=\"Power At-Will 1\" number=\"1\" Category=\"$$CLASS,at-will,1\" /></select>\r         <textstring name=\"_CLASSNAME\" value=\"ID_FMP_HYBRID_CLASS_360\" /></textstring>\r         <statadd name=\"_LEVEL-ONE-HPS\" value=\"+5\" /></statadd>\r         <statadd name=\"_PER-LEVEL-HPS\" value=\"+2\" /></statadd>\r         <statadd name=\"Healing Surges\" value=\"+3\" /></statadd>\r         <statadd name=\"Will Defense Class Bonus\" value=\"+1\" /></statadd>\r      </rules>\rThe path of wizardry demands focus and study, yet you have mastered several elements of arcane magic while still having time for other learning.\r\rDid you give up a promising academic life to pursue a less sheltered existence? Did your mentor abandon you before sharing the final secrets of arcane lore? Or have you only recently begun the long task of master-ing the arcane power that permeates the cosmos?\r\rAs a hybrid wizard, you have much of a wizard's versatility in power selection, but you give up the flexibility provided by the Ritual Casting and Spellbook class features, as well as the Arcane Implement Mastery class feature.\r   </RulesElement>",
+      "category": "class",
+      "specifics": {
+        "Role": "Controller.",
+        "Powers": "",
+        "Creating": "",
+        "Implement": "",
+        "Implements": "Orbs, staffs, wands, tomes",
+        "Power Name": "",
+        "_BaseClass": "ID_FMP_CLASS_9",
+        "Class Skills": "Arcana (Int), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Nature (Wis), Religion (Int)",
+        "Power Source": "Arcane.",
+        "Supplemental": "Suggested Combinations\r\rAs a hybrid wizard, you're not particularly durable, so you must choose your second hybrid class, as well as your powers, with care.\r\rThe swordmage shares the same key ability, but that class's predilection for melee combat is at odds with the typical wizard's preference for staying out of the fray. To keep up in melee, select a good mix of close attack powers and some feats that improve your survivability. Alternatively, focus your swordmage power selection on ranged powers and area powers and enter melee only as a last resort.\r\rA cleric/wizard who has good Intelligence and Wisdom scores can safely and effectively remain in the back ranks while supporting allies with battlefield control and healing.\r\rAdding the avenger class to your hybrid wizard allows you to surprise your enemies with the occasional deadly melee attack. Taking Armor of Faith through the Hybrid Talent feat gives you the boost to AC you need to stay close enough to deliver such an attack.",
+        "_ParentClass": "",
+        "_RoleElement": "ID_FMP_ROLE_1",
+        "Build Options": "",
+        "Key Abilities": "Intelligence, Wisdom, Dexterity",
+        "Trait Package": "",
+        "Class Features": "",
+        "Healing Surges": "3",
+        "Trained Skills": "",
+        "Bonus to Defense": "+1 Will",
+        "Short Description": "You tap the raw arcane power of the cosmos, bending reality to your will with your focus.",
+        "Armor Proficiencies": "Cloth",
+        "Secondary Abilities": "",
+        "_PowerSourceElement": "ID_FMP_POWER_SOURCE_2",
+        "Weapon Proficiencies": "Dagger, quarterstaff",
+        "Hybrid Talent Options": "Arcane Implement Mastery.",
+        "_PARSED_CLASS_FEATURE": "Cantrips",
+        "Hit Points at 1st Level": "5+ Constitution Score",
+        "Hit Points per Level Gained": "2",
+        "_SecondaryPowerSourceElement": ""
+      },
+      "internal_id": "ID_FMP_HYBRID_CLASS_360",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Hybrid Class",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "8/27/2010 12:42:25 PM",
+      "narrative_text": "The path of wizardry demands focus and study, yet you have mastered several elements of arcane magic while still having time for other learning.\r\rDid you give up a promising academic life to pursue a less sheltered existence? Did your mentor abandon you before sharing the final secrets of arcane lore? Or have you only recently begun the long task of master-ing the arcane power that permeates the cosmos?\r\rAs a hybrid wizard, you have much of a wizard's versatility in power selection, but you give up the flexibility provided by the Ritual Casting and Spellbook class features, as well as the Arcane Implement Mastery class feature."
+    },
+    {
+      "id": "710977cc-3bfd-418d-9dde-6f5d4507bc3d",
+      "name": "Psion",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_GRANTS_PSION",
+            "type": "Grants"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "First Augmented At-Will",
+            "type": "Power",
+            "number": "1",
+            "Category": "$$CLASS,at-will,1"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Second Augmented At-Will",
+            "type": "Power",
+            "number": "1",
+            "Category": "$$CLASS,at-will,1"
+          }
+        },
+        {
+          "tag": "textstring",
+          "attrs": {
+            "name": "_CLASSNAME",
+            "value": "ID_FMP_CLASS_437"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_LEVEL-ONE-HPS",
+            "value": "+12"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_PER-LEVEL-HPS",
+            "value": "+4"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Healing Surges",
+            "value": "+6"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Build",
+            "number": "1",
+            "Category": "$$CLASS",
+            "optional": "true"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Will Defense Class Bonus",
+            "value": "+2"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Skill Training",
+            "number": "4",
+            "Category": "ID_FMP_CLASS_437"
+          }
+        }
+      ],
+      "flavor": "\"I can bend the desires of mortals and immortals to my will.\"",
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Psion\" type=\"Class\" internal-id=\"ID_FMP_CLASS_437\" source=\"Player's Handbook 3\" revision-date=\"8/27/2010 12:42:59 PM\">\r      <Flavor> &quot;I can bend the desires of mortals and immortals to my will.&quot; </Flavor>\r      <specific name=\"Key Abilities\"> Intelligence, Charisma, Wisdom </specific>\r      <specific name=\"Implements\"> Orbs, Staffs </specific>\r      <specific name=\"Armor Proficiencies\"> Cloth </specific>\r      <specific name=\"Weapon Proficiencies\"> Simple melee, simple ranged </specific>\r      <specific name=\"Bonus to Defense\"> +2 Will </specific>\r      <specific name=\"Hit Points at 1st Level\"> 12+ Constitution Score </specific>\r      <specific name=\"Hit Points per Level Gained\"> 4 </specific>\r      <specific name=\"Healing Surges\"> 6+ Constitution Modifier </specific>\r      <specific name=\"Trained Skills\"> From the class skills list below, choose 4 trained skills at 1st level. </specific>\r      <specific name=\"Class Skills\"> Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis) </specific>\r      <specific name=\"Build Options\"> Shaper Psion, Telekinetic Psion, Telepathic Psion </specific>\r      <specific name=\"_PARSED_CLASS_FEATURE\"> Discipline Focus, Psionic Augmentation, Ritual Casting </specific>\r      <specific name=\"Role\"> Controller. You can mentally influence the actions of your foes, and you can toss your enemies around the battlefield with psionic force. </specific>\r      <specific name=\"Power Source\"> Psionic. You direct psionic energy from within your own mind, focusing that power through meditation and contemplation. Your magic works on the minds of others or manifests your will as a physical force in the world. </specific>\r      <specific name=\"Creating\"> All psions rely on Intelligence. Psions also benefit from a high Charisma or Wisdom, depending on which expression of the class they favor. Psions often choose feats, skills, and powers to complement the ability score related to their choice of focus. </specific>\r      <specific name=\"Class Features\"> Psions have the following class features. </specific>\r      <specific name=\"Supplemental\"> RITUALS\rYou gain the Ritual Caster feat as a bonus feat, allowing you to use magical rituals (see Chapter 10 of the Player's Handbook). You own a ritual book, and it contains a 1st-level ritual of your choice.\r\rChoose either Sending or Tenser's Floating Disk. Your book also contains that ritual, which you can use without expending components once per day. </specific>\r      <specific name=\"Implement\"> Psions employ orbs and staffs to focus their psionic energy into their powers. When you wield a magic orb or staff, you can add its enhancement bonus to the attack rolls and the damage rolls of psion powers and psion paragon path powers that have the implement keyword. Without an implement, you can still use these powers. </specific>\r      <specific name=\"Powers\"> Your psionic powers are called disciplines. You tap into your mental reservoir to affect the world around you and your enemies' perception of it. </specific>\r      <specific name=\"Power Name\"> Disciplines </specific>\r      <specific name=\"_RoleElement\"> ID_FMP_ROLE_1 </specific>\r      <specific name=\"_PowerSourceElement\"> ID_FMP_POWER_SOURCE_5 </specific>\r      <specific name=\"_SecondaryPowerSourceElement\" /></specific>\r      <specific name=\"Secondary Abilities\" /></specific>\r      <specific name=\"Hybrid Talent Options\" /></specific>\r      <specific name=\"Short Description\"> You unleash the potential of your mind, manipulating objects and enemies with a thought. </specific>\r      <specific name=\"_ParentClass\" /></specific>\r      <specific name=\"Trait Package\" /></specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_GRANTS_PSION\" type=\"Grants\" /></grant>\r         <select type=\"Power\" name=\"First Augmented At-Will\" number=\"1\" Category=\"$$CLASS,at-will,1\" /></select>\r         <select type=\"Power\" name=\"Second Augmented At-Will\" number=\"1\" Category=\"$$CLASS,at-will,1\" /></select>\r         <textstring name=\"_CLASSNAME\" value=\"ID_FMP_CLASS_437\" /></textstring>\r         <statadd name=\"_LEVEL-ONE-HPS\" value=\"+12\" /></statadd>\r         <statadd name=\"_PER-LEVEL-HPS\" value=\"+4\" /></statadd>\r         <statadd name=\"Healing Surges\" value=\"+6\" /></statadd>\r         <select type=\"Build\" number=\"1\" Category=\"$$CLASS\" optional=\"true\" /></select>\r         <statadd name=\"Will Defense Class Bonus\" value=\"+2\" /></statadd>\r         <select type=\"Skill Training\" number=\"4\" Category=\"ID_FMP_CLASS_437\" /></select>\r      </rules>\rPsions are the quintessential manipulators of psionic power. Psions unleash the potential locked within every conscious mind, move objects with just a thought, and assume command of even the least desire of their foes. Psions make manifest their secret wishes when others can only dream.\r\rYou know the mental pathways that lead to amazing edifices of altered reality. You could be a brash human youth flush with your mental ability's first flowering, a tattooed cenobite enrolled in a secret psionic academy, a fey enchanter using ancient techniques to beguile your foes, or perhaps a specially trained inquisitor who has learned one secret too many.\r\rA flare of mental energy warms you, the thoughts of friends and foes glitter like stars all about you, and your thoughts themselves are weapons half sheathed. If a god can reshape the world and you can enthrall a god, what does that make you?\r   </RulesElement>",
+      "category": "class",
+      "specifics": {
+        "Role": "Controller. You can mentally influence the actions of your foes, and you can toss your enemies around the battlefield with psionic force.",
+        "Powers": "Your psionic powers are called disciplines. You tap into your mental reservoir to affect the world around you and your enemies' perception of it.",
+        "Creating": "All psions rely on Intelligence. Psions also benefit from a high Charisma or Wisdom, depending on which expression of the class they favor. Psions often choose feats, skills, and powers to complement the ability score related to their choice of focus.",
+        "Implement": "Psions employ orbs and staffs to focus their psionic energy into their powers. When you wield a magic orb or staff, you can add its enhancement bonus to the attack rolls and the damage rolls of psion powers and psion paragon path powers that have the implement keyword. Without an implement, you can still use these powers.",
+        "Implements": "Orbs, Staffs",
+        "Power Name": "Disciplines",
+        "Class Skills": "Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis)",
+        "Power Source": "Psionic. You direct psionic energy from within your own mind, focusing that power through meditation and contemplation. Your magic works on the minds of others or manifests your will as a physical force in the world.",
+        "Supplemental": "RITUALS\rYou gain the Ritual Caster feat as a bonus feat, allowing you to use magical rituals (see Chapter 10 of the Player's Handbook). You own a ritual book, and it contains a 1st-level ritual of your choice.\r\rChoose either Sending or Tenser's Floating Disk. Your book also contains that ritual, which you can use without expending components once per day.",
+        "_ParentClass": "",
+        "_RoleElement": "ID_FMP_ROLE_1",
+        "Build Options": "Shaper Psion, Telekinetic Psion, Telepathic Psion",
+        "Key Abilities": "Intelligence, Charisma, Wisdom",
+        "Trait Package": "",
+        "Class Features": "Psions have the following class features.",
+        "Healing Surges": "6+ Constitution Modifier",
+        "Trained Skills": "From the class skills list below, choose 4 trained skills at 1st level.",
+        "Bonus to Defense": "+2 Will",
+        "Short Description": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+        "Armor Proficiencies": "Cloth",
+        "Secondary Abilities": "",
+        "_PowerSourceElement": "ID_FMP_POWER_SOURCE_5",
+        "Weapon Proficiencies": "Simple melee, simple ranged",
+        "Hybrid Talent Options": "",
+        "_PARSED_CLASS_FEATURE": "Discipline Focus, Psionic Augmentation, Ritual Casting",
+        "Hit Points at 1st Level": "12+ Constitution Score",
+        "Hit Points per Level Gained": "4",
+        "_SecondaryPowerSourceElement": ""
+      },
+      "internal_id": "ID_FMP_CLASS_437",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Class",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "8/27/2010 12:42:59 PM",
+      "narrative_text": "Psions are the quintessential manipulators of psionic power. Psions unleash the potential locked within every conscious mind, move objects with just a thought, and assume command of even the least desire of their foes. Psions make manifest their secret wishes when others can only dream.\r\rYou know the mental pathways that lead to amazing edifices of altered reality. You could be a brash human youth flush with your mental ability's first flowering, a tattooed cenobite enrolled in a secret psionic academy, a fey enchanter using ancient techniques to beguile your foes, or perhaps a specially trained inquisitor who has learned one secret too many.\r\rA flare of mental energy warms you, the thoughts of friends and foes glitter like stars all about you, and your thoughts themselves are weapons half sheathed. If a god can reshape the world and you can enthrall a god, what does that make you?"
+    },
+    {
+      "id": "71b0c4a9-9a66-4400-8fe5-64af6b1cf775",
+      "name": "Hybrid Power Points",
+      "rules": [
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+Hybrid Power Points"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid Power Points\" type=\"Internal\" internal-id=\"ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS\" source=\"Player's Handbook 3\">\r      <specific name=\"_SupportsID\"> ID_FMP_CLASS_FEATURE_2340 </specific>\r      <rules>\r         <statadd name=\"Power Points\" value=\"+Hybrid Power Points\" /></statadd>\r      </rules>\r   </RulesElement>",
+      "category": "internal",
+      "specifics": {
+        "_SupportsID": "ID_FMP_CLASS_FEATURE_2340"
+      },
+      "internal_id": "ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Internal",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": null
+    },
+    {
+      "id": "749126c3-0445-4b87-b36d-506cd988a2de",
+      "name": "Hybrid Encounter Power",
+      "rules": [
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Power",
+            "number": "1",
+            "Category": "$$CLASS,encounter,1"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 3",
+            "Level": "3",
+            "optional": "true",
+            "powerswap": "$$CLASS,at-will,3"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid Encounter Power\" type=\"Class Feature\" internal-id=\"ID_INTERNAL_CLASS_FEATURE_HYBRID_ENCOUNTER_POWER\" source=\"Player's Handbook 3\">\r      <Category> ID_FMP_CLASS_FEATURE_2340 </Category>\r      <specific name=\"_SupportsID\"> ID_FMP_CLASS_FEATURE_2340 </specific>\r      <rules>\r         <select type=\"Power\" number=\"1\" Category=\"$$CLASS,encounter,1\" /></select>\r\t\t <replace name=\"Power At-Will 3\" Level=\"3\" powerswap=\"$$CLASS,at-will,3\" optional=\"true\" /></replace>\r      </rules>\rChoose a 1st-level encounter attack power from your hybrid class that includes such powers.\r   </RulesElement>",
+      "category": "class-feature",
+      "specifics": {
+        "_SupportsID": "ID_FMP_CLASS_FEATURE_2340"
+      },
+      "internal_id": "ID_INTERNAL_CLASS_FEATURE_HYBRID_ENCOUNTER_POWER",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Class Feature",
+      "category_refs": [
+        "ID_FMP_CLASS_FEATURE_2340"
+      ],
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": "Choose a 1st-level encounter attack power from your hybrid class that includes such powers."
+    },
+    {
+      "id": "765a1083-784d-4fb5-b19e-481193f6bb5c",
+      "name": "Hybrid Power Point Option",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS",
+            "type": "Internal"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Hybrid Encounter 3",
+            "type": "Power",
+            "Level": "3",
+            "number": "1",
+            "Category": "$$CLASS,encounter,3"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid Power Point Option\" type=\"Class Feature\" internal-id=\"ID_INTERNAL_CLASS_FEATURE_HYBRID_POWER_POINT_OPTION\" source=\"Player's Handbook 3\">\r      <Category> ID_FMP_CLASS_FEATURE_2340 </Category>\r      <specific name=\"_SupportsID\"> ID_FMP_CLASS_FEATURE_2340 </specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS\" type=\"Internal\" /></grant>\r\t\t <select type=\"Power\" name=\"Hybrid Encounter 3\" number=\"1\" Category=\"$$CLASS,encounter,3\" Level=\"3\" /></select>\r      </rules>\rWhen you choose the hybrid power point option, you gain a number of power points based on the levels of the augmentable at-will attack powers that you have.\r   </RulesElement>",
+      "category": "class-feature",
+      "specifics": {
+        "_SupportsID": "ID_FMP_CLASS_FEATURE_2340"
+      },
+      "internal_id": "ID_INTERNAL_CLASS_FEATURE_HYBRID_POWER_POINT_OPTION",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Class Feature",
+      "category_refs": [
+        "ID_FMP_CLASS_FEATURE_2340"
+      ],
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": "When you choose the hybrid power point option, you gain a number of power points based on the levels of the augmentable at-will attack powers that you have."
+    },
+    {
+      "id": "838c8e75-5044-4571-856d-3df511235098",
+      "name": "Augment Powers",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS",
+            "type": "Internal"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "3 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "7 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+1",
+            "requires": "13 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "17 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "21 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "23 level"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Power Points",
+            "value": "+2",
+            "requires": "27 level"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Level 3 Augment At-Will",
+            "type": "Power",
+            "Level": "3",
+            "number": "1",
+            "Category": "$$CLASS,at-will,3"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 7",
+            "Level": "7",
+            "powerswap": "$$CLASS,at-will,7"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 13",
+            "Level": "13",
+            "powerswap": "$$CLASS,at-will,13"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 17",
+            "Level": "17",
+            "powerswap": "$$CLASS,at-will,17"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 23",
+            "Level": "23",
+            "powerswap": "$$CLASS,at-will,23"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Power At-Will 27",
+            "Level": "27",
+            "powerswap": "$$CLASS,at-will,27"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Augment Powers\" type=\"Internal\" internal-id=\"ID_INTERNAL_INTERNAL_AUGMENT_POWERS\" source=\"Core\">\r      <rules>\r         <grant name=\"ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS\" type=\"Internal\" /></grant>\r         <statadd name=\"Power Points\" value=\"+2\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"3 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"7 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+1\" requires=\"13 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"17 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"21 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"23 level\" /></statadd>\r         <statadd name=\"Power Points\" value=\"+2\" requires=\"27 level\" /></statadd>\r         <select type=\"Power\" name=\"Level 3 Augment At-Will\" number=\"1\" Category=\"$$CLASS,at-will,3\" Level=\"3\" /></select>\r         <replace name=\"Power At-Will 7\" Level=\"7\" powerswap=\"$$CLASS,at-will,7\" /></replace>\r         <replace name=\"Power At-Will 13\" Level=\"13\" powerswap=\"$$CLASS,at-will,13\" /></replace>\r         <replace name=\"Power At-Will 17\" Level=\"17\" powerswap=\"$$CLASS,at-will,17\" /></replace>\r         <replace name=\"Power At-Will 23\" Level=\"23\" powerswap=\"$$CLASS,at-will,23\" /></replace>\r         <replace name=\"Power At-Will 27\" Level=\"27\" powerswap=\"$$CLASS,at-will,27\" /></replace>\r      </rules>\rA class that chooses augmentable at-will powers in place of encounter powers, such as the psion.\r   </RulesElement>",
+      "category": "internal",
+      "specifics": {},
+      "internal_id": "ID_INTERNAL_INTERNAL_AUGMENT_POWERS",
+      "source_book": "Core",
+      "element_type": "Internal",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": "A class that chooses augmentable at-will powers in place of encounter powers, such as the psion."
+    },
+    {
+      "id": "9e6bd00a-d95c-437c-9682-3dbf8e81934c",
+      "name": "Psionic Augmentation (Hybrid)",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS",
+            "type": "Internal"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Class Feature",
+            "number": "1",
+            "Category": "ID_FMP_CLASS_FEATURE_2340"
+          }
+        },
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS",
+            "type": "Internal",
+            "Level": "3"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Hybrid At-Will/Encounter 7",
+            "type": "Power",
+            "Level": "7",
+            "number": "1",
+            "Category": "$$CLASS,encounter|Augmentable At-Will,7",
+            "requires": "!Block Level 7 Hybrid Psionics"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Hybrid At-Will/Encounter 13",
+            "Level": "13",
+            "requires": "!Block Level 13 Hybrid Psionics",
+            "powerswap": "$$CLASS,encounter|Augmentable At-Will,13"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Hybrid At-Will/Encounter 17",
+            "Level": "17",
+            "requires": "!Block Level 17 Hybrid Psionics",
+            "powerswap": "$$CLASS,encounter|Augmentable At-Will,17"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Hybrid At-Will/Encounter 23",
+            "Level": "23",
+            "requires": "!Block Level 23 Hybrid Psionics",
+            "powerswap": "$$CLASS,encounter|Augmentable At-Will,23"
+          }
+        },
+        {
+          "tag": "replace",
+          "attrs": {
+            "name": "Hybrid At-Will/Encounter 27",
+            "Level": "27",
+            "requires": "!Block Level 27 Hybrid Psionics",
+            "powerswap": "$$CLASS,encounter|Augmentable At-Will,27"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Psionic Augmentation (Hybrid)\" type=\"Internal\" internal-id=\"ID_INTERNAL_INTERNAL_PSIONIC_AUGMENTATION_(HYBRID)\" source=\"Core\">\r      <rules>\r         <grant name=\"ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS\" type=\"Internal\" /></grant>\r         <select type=\"Class Feature\" number=\"1\" Category=\"ID_FMP_CLASS_FEATURE_2340\" /></select>\r         <grant name=\"ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS\" type=\"Internal\" Level=\"3\" /></grant>\r         <select type=\"Power\" name=\"Hybrid At-Will/Encounter 7\" number=\"1\" Category=\"$$CLASS,encounter|Augmentable At-Will,7\" Level=\"7\" requires=\"!Block Level 7 Hybrid Psionics\" /></select>\r         <replace name=\"Hybrid At-Will/Encounter 13\" Level=\"13\" powerswap=\"$$CLASS,encounter|Augmentable At-Will,13\" requires=\"!Block Level 13 Hybrid Psionics\" /></replace>\r         <replace name=\"Hybrid At-Will/Encounter 17\" Level=\"17\" powerswap=\"$$CLASS,encounter|Augmentable At-Will,17\" requires=\"!Block Level 17 Hybrid Psionics\" /></replace>\r         <replace name=\"Hybrid At-Will/Encounter 23\" Level=\"23\" powerswap=\"$$CLASS,encounter|Augmentable At-Will,23\" requires=\"!Block Level 23 Hybrid Psionics\" /></replace>\r         <replace name=\"Hybrid At-Will/Encounter 27\" Level=\"27\" powerswap=\"$$CLASS,encounter|Augmentable At-Will,27\" requires=\"!Block Level 27 Hybrid Psionics\" /></replace>\r      </rules>\r   </RulesElement>",
+      "category": "internal",
+      "specifics": {},
+      "internal_id": "ID_INTERNAL_INTERNAL_PSIONIC_AUGMENTATION_(HYBRID)",
+      "source_book": "Core",
+      "element_type": "Internal",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": null
+    },
+    {
+      "id": "b5f39433-098d-4813-a125-ec5e1065fbf9",
+      "name": "Psionic Augmentation",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_AUGMENT_POWERS",
+            "type": "Internal"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Psionic Augmentation\" type=\"Class Feature\" internal-id=\"ID_FMP_CLASS_FEATURE_1812\" source=\"Player's Handbook 3\" revision-date=\"10/5/2010 1:47:05 PM\">\r      <Category> 1 </Category>\r      <specific name=\"Short Description\"> Gain augmentable at-wills instead of encounter powers. </specific>\r      <specific name=\"Level\"> 1 </specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_INTERNAL_AUGMENT_POWERS\" type=\"Internal\" /></grant>\r      </rules>\rThrough discipline and careful study, you have mastered a form of psionic magic that offers greater versatility than other characters command. You know a broad array of at-will powers, each of which is a conduit through which you can pour as much or as little psionic energy as you choose. You channel psionic energy into a reservoir of personal power—represented in the game as power points—that you can use to augment your at-will attack powers, replacing the encounter attack powers that other characters use.\r\t\rBecause of this class feature, you acquire and use powers in a slightly different manner from how most other classes do.\r\t\rAt-Will Attack Powers: At 1st level, you choose two at-will attack powers and one daily attack power from your class, but you don't start with any encounter attack powers from your class. You can instead augment your class at-will attack powers using power points. These powers have the augmentable keyword.\r\t\rYou gain new at-will attack powers from this class, instead of new encounter attack powers, as you increase in level. At 3rd level, you choose a new at-will attack power from this class. At 7th, 13th, 17th, 23rd, and 27th level, you can replace one of your at-will attack powers with another one of your level or lower. Both powers must be augmentable and from this class.\r\t\rPower Points: You start with 2 power points. You gain 2 additional power points at 3rd and 7th level, 1 additional power point at 13th level, and 2 additional power points at 17th, 21st, 23rd, and 27th level. If you gain power points from another source (such as your paragon path), add them to your power point total. You can use your power points to augment any augmentable power you have, regardless of how you gained the power.\r\t\rYou regain all your power points when you take a short or an extended rest.\r\r&lt;table&gt;Level\tAt-Will Attack Powers\tPower Points\r1\tChoose two\tGain 2\r3\tChoose one\tGain 2 (4 total)\r7\tReplace one\tGain 2 (6 total)\r13\tReplace one\tGain 1 (7 total)\r17\tReplace one\tGain 2 (9 total)\r21\t—\tGain 2 (11 total)\r23\tReplace one\tGain 2 (13 total)\r27\tReplace one\tGain 2 (15 total)&lt;/table&gt;\r\rThe Augmentable Keyword\rA power that has the augmentable keyword has optional augmentations, which you can use at the cost of power points. An augmentable power follows these rules, unless the power's description says otherwise.\r\t\rDecide First: You must decide whether and how to augment an augmentable power when you choose to use the power, before you make any attack rolls or apply any of the power's effects.\r\t\rPower Point Cost: An augmentation specifies its cost in power points. For example, “Augment 1” means you must spend 1 power point to use an augmentation. You must spend the required power points when you decide to use the augmentation.\r\t\rOne at a Time: You can use only one of a power's augmentations at a time, so you can't, for example, spend 3 power points to gain both the 1-point and the 2-point augmentation for a single power.\r\t\rReplace Base Effects: When you augment a power, any change to the power is noted in the augmentation and replaces specific entries in the base power. An augmented version of a power is otherwise identical to the base power.\r\t\rAt-Will Attack Powers: When a power or some other effect lets you use an at-will attack power, you can choose to use one of your augmentable at-will attack powers, but you must use it unaugmented.\r\t\rWhen a racial trait grants you an at-will attack power of your choice and you choose an augmentable at-will attack power, the power loses its augmentations. However, the power does not lose the augmentable keyword. This means the power is unaugmented when you use it, unless you augment it by some other means.\r   </RulesElement>",
+      "category": "class-feature",
+      "specifics": {
+        "Level": "1",
+        "Short Description": "Gain augmentable at-wills instead of encounter powers."
+      },
+      "internal_id": "ID_FMP_CLASS_FEATURE_1812",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Class Feature",
+      "category_refs": [
+        "1"
+      ],
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "10/5/2010 1:47:05 PM",
+      "narrative_text": "Through discipline and careful study, you have mastered a form of psionic magic that offers greater versatility than other characters command. You know a broad array of at-will powers, each of which is a conduit through which you can pour as much or as little psionic energy as you choose. You channel psionic energy into a reservoir of personal power—represented in the game as power points—that you can use to augment your at-will attack powers, replacing the encounter attack powers that other characters use.\r\t\rBecause of this class feature, you acquire and use powers in a slightly different manner from how most other classes do.\r\t\rAt-Will Attack Powers: At 1st level, you choose two at-will attack powers and one daily attack power from your class, but you don't start with any encounter attack powers from your class. You can instead augment your class at-will attack powers using power points. These powers have the augmentable keyword.\r\t\rYou gain new at-will attack powers from this class, instead of new encounter attack powers, as you increase in level. At 3rd level, you choose a new at-will attack power from this class. At 7th, 13th, 17th, 23rd, and 27th level, you can replace one of your at-will attack powers with another one of your level or lower. Both powers must be augmentable and from this class.\r\t\rPower Points: You start with 2 power points. You gain 2 additional power points at 3rd and 7th level, 1 additional power point at 13th level, and 2 additional power points at 17th, 21st, 23rd, and 27th level. If you gain power points from another source (such as your paragon path), add them to your power point total. You can use your power points to augment any augmentable power you have, regardless of how you gained the power.\r\t\rYou regain all your power points when you take a short or an extended rest.\r\r<table>Level\tAt-Will Attack Powers\tPower Points\r1\tChoose two\tGain 2\r3\tChoose one\tGain 2 (4 total)\r7\tReplace one\tGain 2 (6 total)\r13\tReplace one\tGain 1 (7 total)\r17\tReplace one\tGain 2 (9 total)\r21\t—\tGain 2 (11 total)\r23\tReplace one\tGain 2 (13 total)\r27\tReplace one\tGain 2 (15 total)</table>\r\rThe Augmentable Keyword\rA power that has the augmentable keyword has optional augmentations, which you can use at the cost of power points. An augmentable power follows these rules, unless the power's description says otherwise.\r\t\rDecide First: You must decide whether and how to augment an augmentable power when you choose to use the power, before you make any attack rolls or apply any of the power's effects.\r\t\rPower Point Cost: An augmentation specifies its cost in power points. For example, “Augment 1” means you must spend 1 power point to use an augmentation. You must spend the required power points when you decide to use the augmentation.\r\t\rOne at a Time: You can use only one of a power's augmentations at a time, so you can't, for example, spend 3 power points to gain both the 1-point and the 2-point augmentation for a single power.\r\t\rReplace Base Effects: When you augment a power, any change to the power is noted in the augmentation and replaces specific entries in the base power. An augmented version of a power is otherwise identical to the base power.\r\t\rAt-Will Attack Powers: When a power or some other effect lets you use an at-will attack power, you can choose to use one of your augmentable at-will attack powers, but you must use it unaugmented.\r\t\rWhen a racial trait grants you an at-will attack power of your choice and you choose an augmentable at-will attack power, the power loses its augmentations. However, the power does not lose the augmentable keyword. This means the power is unaugmented when you use it, unless you augment it by some other means."
+    },
+    {
+      "id": "e08deb92-3c23-48ed-88da-db790cca6c59",
+      "name": "Hybrid",
+      "rules": [
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Hybrid Class",
+            "number": "2"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "type": "Skill Training",
+            "number": "3",
+            "Category": "$$HYBRID"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid\" type=\"Class\" internal-id=\"ID_INTERNAL_CLASS_HYBRID\" source=\"Core,Player's Handbook 3\">\r      <specific name=\"Short Description\"> You combine elements of two distinct classes into a brand-new class of your own. </specific>\r      <rules>\r         <select type=\"Hybrid Class\" number=\"2\" /></select>\r         <select type=\"Skill Training\" number=\"4\" Category=\"$$HYBRID\" /></select>\r      </rules>\rThe hybrid character rules allow you to combine elements of two character classes into a whole. Effectively, you create a brand-new class from portions of two classes. Like the multiclass feats introduced in the Player's Handbook, these rules let you reflect a more varied array of character abilities than traditional classes do. Whether you're doing this to reflect your character's elaborate backstory, to combine different mechanical elements to create a potent new combination, or to fill out a group that needs just a little something extra, the end result is the same: Your hybrid character gives up depth of ability in exchange for greater flexibility.\r   </RulesElement>",
+      "category": "class",
+      "specifics": {
+        "Short Description": "You combine elements of two distinct classes into a brand-new class of your own."
+      },
+      "internal_id": "ID_INTERNAL_CLASS_HYBRID",
+      "source_book": "Core,Player's Handbook 3",
+      "element_type": "Class",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": null,
+      "narrative_text": "The hybrid character rules allow you to combine elements of two character classes into a whole. Effectively, you create a brand-new class from portions of two classes. Like the multiclass feats introduced in the Player's Handbook, these rules let you reflect a more varied array of character abilities than traditional classes do. Whether you're doing this to reflect your character's elaborate backstory, to combine different mechanical elements to create a potent new combination, or to fill out a group that needs just a little something extra, the end result is the same: Your hybrid character gives up depth of ability in exchange for greater flexibility."
+    },
+    {
+      "id": "e8317a6d-9089-4528-9d23-7f80c8119941",
+      "name": "Psionic Augmentation (Hybrid)",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_INTERNAL_PSIONIC_AUGMENTATION_DECIDER",
+            "type": "Internal"
+          }
+        },
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_COUNTSASFEATURE_PSIONIC_AUGMENTATION",
+            "type": "CountsAsFeature"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Psionic Augmentation (Hybrid)\" type=\"Class Feature\" internal-id=\"ID_FMP_CLASS_FEATURE_2340\" source=\"Player's Handbook 3\" revision-date=\"10/5/2010 1:47:06 PM\">\r      <Category> 1 </Category>\r      <specific name=\"Short Description\" /></specific>\r      <specific name=\"Level\"> 1 </specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_INTERNAL_PSIONIC_AUGMENTATION_DECIDER\" type=\"Internal\" /></grant>\r         <grant name=\"ID_INTERNAL_COUNTSASFEATURE_PSIONIC_AUGMENTATION\" type=\"CountsAsFeature\" /></grant>\r      </rules>\rThis class feature functions as the class feature, except that your power point total varies depending on your selection of powers. See “Psionic Augmentation and Hybrid Characters” in the glossary to determine the number of power points you have.\r   </RulesElement>",
+      "category": "class-feature",
+      "specifics": {
+        "Level": "1",
+        "Short Description": ""
+      },
+      "internal_id": "ID_FMP_CLASS_FEATURE_2340",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Class Feature",
+      "category_refs": [
+        "1"
+      ],
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "10/5/2010 1:47:06 PM",
+      "narrative_text": "This class feature functions as the class feature, except that your power point total varies depending on your selection of powers. See “Psionic Augmentation and Hybrid Characters” in the glossary to determine the number of power points you have."
+    },
+    {
+      "id": "ebf05500-64a6-4024-b67c-f88f4c510c59",
+      "name": "Mind Thrust",
+      "rules": [],
+      "flavor": "You unleash a psychic assault on your foe's mental pathways. You can increase the assault's intensity to weaken your foe's defenses.",
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Mind Thrust\" type=\"Power\" internal-id=\"ID_FMP_POWER_8228\" source=\"Player's Handbook 3\" revision-date=\"9/21/2010 1:52:03 PM\">\r      <Category> ID_INTERNAL_CATEGORY_ATTACK,ID_INTERNAL_CATEGORY_AT-WILL,ID_INTERNAL_CATEGORY_AT-WILL_USAGE,ID_FMP_CLASS_437,ID_FMP_CATEGORY_61,ID_FMP_CATEGORY_25,ID_FMP_CATEGORY_35,ID_FMP_CATEGORY_16,ID_INTERNAL_CATEGORY_AUGMENTABLE_AT-WILL,ID_INTERNAL_CATEGORY_STANDARD_ACTION,1 </Category>\r      <Flavor> You unleash a psychic assault on your foe's mental pathways. You can increase the assault's intensity to weaken your foe's defenses. </Flavor>\r      <specific name=\"Power Usage\"> At-Will </specific>\r      <specific name=\"_SkillPower\" /></specific>\r      <specific name=\"Display\"> Psion Attack 1 </specific>\r      <specific name=\"Keywords\"> Augmentable, Implement, Psionic, Psychic </specific>\r      <specific name=\"Action Type\"> Standard action </specific>\r      <specific name=\"Attack Type\"> Ranged 10 </specific>\r      <specific name=\"Target\"> One creature </specific>\r      <specific name=\"Attack\"> Intelligence vs. Will </specific>\r      <specific name=\"Hit\"> 1d10 + Intelligence modifier psychic damage. </specific>\r      <specific name=\"Special\"> You can use this power unaugmented as a ranged basic attack. </specific>\r      <specific name=\"Augment\"> 1 </specific>\r      <specific name=\" Hit\"> As above, and the target takes a penalty to Will equal to your Charisma modifier until the end of your next turn. </specific>\r      <specific name=\"Augment\"> 2 </specific>\r      <specific name=\" Hit\"> 2d10 + Intelligence modifier psychic damage, and the target takes a penalty to all defenses equal to your Charisma modifier until the end of your next turn. </specific>\r      <specific name=\"_Associated Feats\" /></specific>\r      <specific name=\"Class\"> ID_FMP_CLASS_437 </specific>\r      <specific name=\"Level\"> 1 </specific>\r      <specific name=\"Power Type\"> Attack </specific>\r      <specific name=\"_AugmentVersions\"> ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_0),ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_1),ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_2) </specific>\r   </RulesElement>",
+      "category": "power",
+      "specifics": {
+        "Hit": "1d10 + Intelligence modifier psychic damage.",
+        " Hit": "2d10 + Intelligence modifier psychic damage, and the target takes a penalty to all defenses equal to your Charisma modifier until the end of your next turn.",
+        "Class": "ID_FMP_CLASS_437",
+        "Level": "1",
+        "Attack": "Intelligence vs. Will",
+        "Target": "One creature",
+        "Augment": "2",
+        "Display": "Psion Attack 1",
+        "Special": "You can use this power unaugmented as a ranged basic attack.",
+        "Keywords": "Augmentable, Implement, Psionic, Psychic",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 10",
+        "Power Usage": "At-Will",
+        "_SkillPower": "",
+        "_AugmentVersions": "ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_0),ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_1),ID_INTERNAL_POWER_MIND_THRUST_(AUGMENT_2)",
+        "_Associated Feats": ""
+      },
+      "internal_id": "ID_FMP_POWER_8228",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Power",
+      "category_refs": [
+        "ID_INTERNAL_CATEGORY_ATTACK",
+        "ID_INTERNAL_CATEGORY_AT-WILL",
+        "ID_INTERNAL_CATEGORY_AT-WILL_USAGE",
+        "ID_FMP_CLASS_437",
+        "ID_FMP_CATEGORY_61",
+        "ID_FMP_CATEGORY_25",
+        "ID_FMP_CATEGORY_35",
+        "ID_FMP_CATEGORY_16",
+        "ID_INTERNAL_CATEGORY_AUGMENTABLE_AT-WILL",
+        "ID_INTERNAL_CATEGORY_STANDARD_ACTION",
+        "1"
+      ],
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "9/21/2010 1:52:03 PM",
+      "narrative_text": null
+    },
+    {
+      "id": "fa546ffd-6eb7-4d71-92d2-794a097d155a",
+      "name": "Hybrid Psion",
+      "rules": [
+        {
+          "tag": "grant",
+          "attrs": {
+            "name": "ID_INTERNAL_GRANTS_HYBRID_PSION",
+            "type": "Grants"
+          }
+        },
+        {
+          "tag": "select",
+          "attrs": {
+            "name": "Power At-Will 1",
+            "type": "Power",
+            "number": "1",
+            "Category": "$$CLASS,at-will,1"
+          }
+        },
+        {
+          "tag": "textstring",
+          "attrs": {
+            "name": "_CLASSNAME",
+            "value": "ID_FMP_HYBRID_CLASS_610"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_LEVEL-ONE-HPS",
+            "value": "+6"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "_PER-LEVEL-HPS",
+            "value": "+2"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Healing Surges",
+            "value": "+3"
+          }
+        },
+        {
+          "tag": "statadd",
+          "attrs": {
+            "name": "Will Defense Class Bonus",
+            "value": "+1"
+          }
+        }
+      ],
+      "flavor": null,
+      "prereqs": null,
+      "raw_xml": "<RulesElement name=\"Hybrid Psion\" type=\"Hybrid Class\" internal-id=\"ID_FMP_HYBRID_CLASS_610\" source=\"Player's Handbook 3\" revision-date=\"8/27/2010 12:44:06 PM\">\r      <specific name=\"Key Abilities\"> Intelligence, Charisma, Wisdom </specific>\r      <specific name=\"Implements\"> Orbs, Staffs </specific>\r      <specific name=\"Armor Proficiencies\"> Cloth </specific>\r      <specific name=\"Weapon Proficiencies\"> Simple melee, simple ranged </specific>\r      <specific name=\"Bonus to Defense\"> +1 Will </specific>\r      <specific name=\"Hit Points at 1st Level\"> 6+ Constitution Score </specific>\r      <specific name=\"Hit Points per Level Gained\"> 2 </specific>\r      <specific name=\"Healing Surges\"> 3 </specific>\r      <specific name=\"Trained Skills\" /></specific>\r      <specific name=\"Class Skills\"> Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis) </specific>\r      <specific name=\"Build Options\" /></specific>\r      <specific name=\"_PARSED_CLASS_FEATURE\"> Discipline Focus (Hybrid), Psionic Augmentation (Hybrid) </specific>\r      <specific name=\"Role\"> Controller. </specific>\r      <specific name=\"Power Source\"> Psionic. </specific>\r      <specific name=\"Creating\" /></specific>\r      <specific name=\"Class Features\" /></specific>\r      <specific name=\"Supplemental\"> Suggested Combinations\rThe psion/wizard is a controller extraordinaire, using a high Intelligence to rain down arcane and psionic destruction on enemies.\r\rA bard/psion combines discipline with guile to outfox enemies just long enough to defeat them. You'll want high Intelligence and Charisma scores.\r\rThe psion/warlock grasps for power from all sources, whether by mastering your own psionic potential or by drawing on bargains with otherworldly entities. With good Intelligence and Charisma scores, you should be able to gather all the power you need. </specific>\r      <specific name=\"Implement\" /></specific>\r      <specific name=\"Powers\" /></specific>\r      <specific name=\"Power Name\" /></specific>\r      <specific name=\"_RoleElement\"> ID_FMP_ROLE_1 </specific>\r      <specific name=\"_PowerSourceElement\"> ID_FMP_POWER_SOURCE_5 </specific>\r      <specific name=\"_SecondaryPowerSourceElement\" /></specific>\r      <specific name=\"Secondary Abilities\" /></specific>\r      <specific name=\"Hybrid Talent Options\"> Expanded Discipline Focus. </specific>\r      <specific name=\"Short Description\"> You unleash the potential of your mind, manipulating objects and enemies with a thought. </specific>\r      <specific name=\"_ParentClass\" /></specific>\r      <specific name=\"Trait Package\" /></specific>\r      <specific name=\"_BaseClass\"> ID_FMP_CLASS_437 </specific>\r      <rules>\r         <grant name=\"ID_INTERNAL_GRANTS_HYBRID_PSION\" type=\"Grants\" /></grant>\r         <select type=\"Power\" name=\"Power At-Will 1\" number=\"1\" Category=\"$$CLASS,at-will,1\" /></select>\r         <textstring name=\"_CLASSNAME\" value=\"ID_FMP_HYBRID_CLASS_610\" /></textstring>\r         <statadd name=\"_LEVEL-ONE-HPS\" value=\"+6\" /></statadd>\r         <statadd name=\"_PER-LEVEL-HPS\" value=\"+2\" /></statadd>\r         <statadd name=\"Healing Surges\" value=\"+3\" /></statadd>\r         <statadd name=\"Will Defense Class Bonus\" value=\"+1\" /></statadd>\r      </rules>\rYou can bend your enemies' wills to your own, yet that is not enough. What led you to meld the psion's powers of mental control with the powers of another class? Have you discovered a secret connection between psionics and another power source? Or do your mental talents represent the ace up your sleeve, an unexpected well of tricks that supplement your other abilities?\r\rAs a hybrid psion, you forgo that class's innate talent with rituals and minor psionic powers to gain features and powers from a second class.\r   </RulesElement>",
+      "category": "class",
+      "specifics": {
+        "Role": "Controller.",
+        "Powers": "",
+        "Creating": "",
+        "Implement": "",
+        "Implements": "Orbs, Staffs",
+        "Power Name": "",
+        "_BaseClass": "ID_FMP_CLASS_437",
+        "Class Skills": "Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis)",
+        "Power Source": "Psionic.",
+        "Supplemental": "Suggested Combinations\rThe psion/wizard is a controller extraordinaire, using a high Intelligence to rain down arcane and psionic destruction on enemies.\r\rA bard/psion combines discipline with guile to outfox enemies just long enough to defeat them. You'll want high Intelligence and Charisma scores.\r\rThe psion/warlock grasps for power from all sources, whether by mastering your own psionic potential or by drawing on bargains with otherworldly entities. With good Intelligence and Charisma scores, you should be able to gather all the power you need.",
+        "_ParentClass": "",
+        "_RoleElement": "ID_FMP_ROLE_1",
+        "Build Options": "",
+        "Key Abilities": "Intelligence, Charisma, Wisdom",
+        "Trait Package": "",
+        "Class Features": "",
+        "Healing Surges": "3",
+        "Trained Skills": "",
+        "Bonus to Defense": "+1 Will",
+        "Short Description": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+        "Armor Proficiencies": "Cloth",
+        "Secondary Abilities": "",
+        "_PowerSourceElement": "ID_FMP_POWER_SOURCE_5",
+        "Weapon Proficiencies": "Simple melee, simple ranged",
+        "Hybrid Talent Options": "Expanded Discipline Focus.",
+        "_PARSED_CLASS_FEATURE": "Discipline Focus (Hybrid), Psionic Augmentation (Hybrid)",
+        "Hit Points at 1st Level": "6+ Constitution Score",
+        "Hit Points per Level Gained": "2",
+        "_SecondaryPowerSourceElement": ""
+      },
+      "internal_id": "ID_FMP_HYBRID_CLASS_610",
+      "source_book": "Player's Handbook 3",
+      "element_type": "Hybrid Class",
+      "category_refs": null,
+      "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "print_prereqs": null,
+      "revision_date": "8/27/2010 12:44:06 PM",
+      "narrative_text": "You can bend your enemies' wills to your own, yet that is not enough. What led you to meld the psion's powers of mental control with the powers of another class? Have you discovered a secret connection between psionics and another power source? Or do your mental talents represent the ace up your sleeve, an unexpected well of tricks that supplement your other abilities?\r\rAs a hybrid psion, you forgo that class's innate talent with rituals and minor psionic powers to gain features and powers from a second class."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ID_INTERNAL_CLASS_FEATURE_HYBRID_POWER_POINT_OPTION",
+      "sourceHash": "8f6a7f47b2c24b7f846c541d2641c4b9444f0d873af2f103b2ede71a8cb4ae68",
+      "source": {
+        "id": "0f6fdab6-e285-49da-a9c7-eac9c0ca0910",
+        "name": "Hybrid Power Point Option",
+        "tier": null,
+        "level": null,
+        "fields": {},
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class-feature",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:51:59.24758+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_INTERNAL_HYBRID_POWER_POINTS (Internal)",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "When you choose the hybrid power point option, you gain a number of power points based on the levels of the augmentable at-will attack powers that you have.",
+        "internalId": "ID_INTERNAL_CLASS_FEATURE_HYBRID_POWER_POINT_OPTION",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Hybrid Power Point Option Player's Handbook 3 When you choose the hybrid power point option, you gain a number of power points based on the levels of the augmentable at-will attack powers that you have.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": null,
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_INTERNAL_CLASS_FEATURE_HYBRID_ENCOUNTER_POWER",
+      "sourceHash": "95d506ffa5773c8650fb6178ba3bde7905a286fc17ca98d40837b015852d8575",
+      "source": {
+        "id": "2aae5606-df9e-4a03-bc44-1350fbc58322",
+        "name": "Hybrid Encounter Power",
+        "tier": null,
+        "level": null,
+        "fields": {},
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class-feature",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:51:59.282828+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": null,
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "Choose a 1st-level encounter attack power from your hybrid class that includes such powers.",
+        "internalId": "ID_INTERNAL_CLASS_FEATURE_HYBRID_ENCOUNTER_POWER",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Hybrid Encounter Power Player's Handbook 3 Choose a 1st-level encounter attack power from your hybrid class that includes such powers.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": null,
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_437",
+      "sourceHash": "c20040ba0a199a6c5b7f1ed46bfaac7b3bd755e2bf9a1942d60959069a8c4758",
+      "source": {
+        "id": "7aef2351-0064-4815-9dda-c9d0267a8d93",
+        "name": "Psion",
+        "tier": null,
+        "level": null,
+        "fields": {
+          "Role": "Controller. You can mentally influence the actions of your foes, and you can toss your enemies around the battlefield with psionic force.",
+          "Powers": "Your psionic powers are called disciplines. You tap into your mental reservoir to affect the world around you and your enemies' perception of it.",
+          "Creating": "All psions rely on Intelligence. Psions also benefit from a high Charisma or Wisdom, depending on which expression of the class they favor. Psions often choose feats, skills, and powers to complement the ability score related to their choice of focus.",
+          "Implement": "Psions employ orbs and staffs to focus their psionic energy into their powers. When you wield a magic orb or staff, you can add its enhancement bonus to the attack rolls and the damage rolls of psion powers and psion paragon path powers that have the implement keyword. Without an implement, you can still use these powers.",
+          "Implements": "Orbs, Staffs",
+          "Power Name": "Disciplines",
+          "Class Skills": "Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis)",
+          "Power Source": "Psionic. You direct psionic energy from within your own mind, focusing that power through meditation and contemplation. Your magic works on the minds of others or manifests your will as a physical force in the world.",
+          "Supplemental": "RITUALS\rYou gain the Ritual Caster feat as a bonus feat, allowing you to use magical rituals (see Chapter 10 of the Player's Handbook). You own a ritual book, and it contains a 1st-level ritual of your choice.\r\rChoose either Sending or Tenser's Floating Disk. Your book also contains that ritual, which you can use without expending components once per day.",
+          "Build Options": "Shaper Psion, Telekinetic Psion, Telepathic Psion",
+          "Key Abilities": "Intelligence, Charisma, Wisdom",
+          "Class Features": "Psions have the following class features.",
+          "Healing Surges": "6+ Constitution Modifier",
+          "Trained Skills": "From the class skills list below, choose 4 trained skills at 1st level.",
+          "Bonus to Defense": "+2 Will",
+          "Short Description": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+          "Armor Proficiencies": "Cloth",
+          "Weapon Proficiencies": "Simple melee, simple ranged",
+          "Hit Points at 1st Level": "12+ Constitution Score",
+          "Hit Points per Level Gained": "4"
+        },
+        "flavor": "\"I can bend the desires of mortals and immortals to my will.\"",
+        "rarity": null,
+        "prereqs": null,
+        "category": "class",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:48:00.632242+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_GRANTS_PSION (Grants); +12 _LEVEL-ONE-HPS; +4 _PER-LEVEL-HPS; +6 Healing Surges; +2 Will Defense Class Bonus",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "Psions are the quintessential manipulators of psionic power. Psions unleash the potential locked within every conscious mind, move objects with just a thought, and assume command of even the least desire of their foes. Psions make manifest their secret wishes when others can only dream.\r\rYou know the mental pathways that lead to amazing edifices of altered reality. You could be a brash human youth flush with your mental ability's first flowering, a tattooed cenobite enrolled in a secret psionic academy, a fey enchanter using ancient techniques to beguile your foes, or perhaps a specially trained inquisitor who has learned one secret too many.\r\rA flare of mental energy warms you, the thoughts of friends and foes glitter like stars all about you, and your thoughts themselves are weapons half sheathed. If a god can reshape the world and you can enthrall a god, what does that make you?",
+        "internalId": "ID_FMP_CLASS_437",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Psion Player's Handbook 3 Role Controller. You can mentally influence the actions of your foes, and you can toss your enemies around the battlefield with psionic force. Powers Your psionic powers are called disciplines. You tap into your mental reservoir to affect the world around you and your enemies' perception of it. Creating All psions rely on Intelligence. Psions also benefit from a high Charisma or Wisdom, depending on which expression of the class they favor. Psions often choose feats, skills, and powers to complement the ability score related to their choice of focus. Implement Psions employ orbs and staffs to focus their psionic energy into their powers. When you wield a magic orb or staff, you can add its enhancement bonus to the attack rolls and the damage rolls of psion powers and psion paragon path powers that have the implement keyword. Without an implement, you can still use these powers. Implements Orbs, Staffs Power Name Disciplines Class Skills Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis) Power Source Psionic. You direct psionic energy from within your own mind, focusing that power through meditation and contemplation. Your magic works on the minds of others or manifests your will as a physical force in the world. Supplemental RITUALS You gain the Ritual Caster feat as a bonus feat, allowing you to use magical rituals (see Chapter 10 of the Player's Handbook). You own a ritual book, and it contains a 1st-level ritual of your choice. Choose either Sending or Tenser's Floating Disk. Your book also contains that ritual, which you can use without expending components once per day. Build Options Shaper Psion, Telekinetic Psion, Telepathic Psion Key Abilities Intelligence, Charisma, Wisdom Class Features Psions have the following class features. Healing Surges 6+ Constitution Modifier Trained Skills From the class skills list below, choose 4 trained skills at 1st level. Bonus to Defense +2 Will Short Description You unleash the potential of your mind, manipulating objects and enemies with a thought. Armor Proficiencies Cloth Weapon Proficiencies Simple melee, simple ranged Hit Points at 1st Level 12+ Constitution Score Hit Points per Level Gained 4 Psions are the quintessential manipulators of psionic power. Psions unleash the potential locked within every conscious mind, move objects with just a thought, and assume command of even the least desire of their foes. Psions make manifest their secret wishes when others can only dream. You know the mental pathways that lead to amazing edifices of altered reality. You could be a brash human youth flush with your mental ability's first flowering, a tattooed cenobite enrolled in a secret psionic academy, a fey enchanter using ancient techniques to beguile your foes, or perhaps a specially trained inquisitor who has learned one secret too many. A flare of mental energy warms you, the thoughts of friends and foes glitter like stars all about you, and your thoughts themselves are weapons half sheathed. If a god can reshape the world and you can enthrall a god, what does that make you?",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_INTERNAL_CLASS_HYBRID",
+      "sourceHash": "22b575743823784b66c73f81bcd2980ca33e58d28305ca6f16d6dfcb0912d213",
+      "source": {
+        "id": "87c832f4-d2c4-40b9-9762-a3fa07242eeb",
+        "name": "Hybrid",
+        "tier": null,
+        "level": null,
+        "fields": {
+          "Short Description": "You combine elements of two distinct classes into a brand-new class of your own."
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:48:00.817149+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": null,
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "The hybrid character rules allow you to combine elements of two character classes into a whole. Effectively, you create a brand-new class from portions of two classes. Like the multiclass feats introduced in the Player's Handbook, these rules let you reflect a more varied array of character abilities than traditional classes do. Whether you're doing this to reflect your character's elaborate backstory, to combine different mechanical elements to create a potent new combination, or to fill out a group that needs just a little something extra, the end result is the same: Your hybrid character gives up depth of ability in exchange for greater flexibility.",
+        "internalId": "ID_INTERNAL_CLASS_HYBRID",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Hybrid Core,Player's Handbook 3 Short Description You combine elements of two distinct classes into a brand-new class of your own. The hybrid character rules allow you to combine elements of two character classes into a whole. Effectively, you create a brand-new class from portions of two classes. Like the multiclass feats introduced in the Player's Handbook, these rules let you reflect a more varied array of character abilities than traditional classes do. Whether you're doing this to reflect your character's elaborate backstory, to combine different mechanical elements to create a potent new combination, or to fill out a group that needs just a little something extra, the end result is the same: Your hybrid character gives up depth of ability in exchange for greater flexibility.",
+        "sourceBook": "Core,Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "5d11c81f-ad46-4a4e-a97f-1cd61c8ceee1",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": "You combine elements of two distinct classes into a brand-new class of your own.",
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_FEATURE_2340",
+      "sourceHash": "20cfd25b6e72fa3f5f60503c5275fb2b2e1962967841e7193f938274cef1af84",
+      "source": {
+        "id": "a419d160-0f88-4a27-a82a-e08c0a5e44be",
+        "name": "Psionic Augmentation (Hybrid)",
+        "tier": "heroic",
+        "level": 1,
+        "fields": {
+          "Level": "1"
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class-feature",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:51:43.198616+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_INTERNAL_PSIONIC_AUGMENTATION_DECIDER (Internal); Grant: ID_INTERNAL_COUNTSASFEATURE_PSIONIC_AUGMENTATION (CountsAsFeature)",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "This class feature functions as the class feature, except that your power point total varies depending on your selection of powers. See “Psionic Augmentation and Hybrid Characters” in the glossary to determine the number of power points you have.",
+        "internalId": "ID_FMP_CLASS_FEATURE_2340",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Psionic Augmentation (Hybrid) Player's Handbook 3 Level 1 This class feature functions as the class feature, except that your power point total varies depending on your selection of powers. See “Psionic Augmentation and Hybrid Characters” in the glossary to determine the number of power points you have.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": null,
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_FMP_HYBRID_CLASS_360",
+      "sourceHash": "e9d23a744095e0a5a0c3f3b9a7f46c4c05b83109749be8ccdb6ad47b3300ba41",
+      "source": {
+        "id": "ac82eb3c-61aa-4bc4-9178-67c3e015a04b",
+        "name": "Hybrid Wizard",
+        "tier": null,
+        "level": null,
+        "fields": {
+          "Role": "Controller.",
+          "Implements": "Orbs, staffs, wands, tomes",
+          "Class Skills": "Arcana (Int), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Nature (Wis), Religion (Int)",
+          "Power Source": "Arcane.",
+          "Supplemental": "Suggested Combinations\r\rAs a hybrid wizard, you're not particularly durable, so you must choose your second hybrid class, as well as your powers, with care.\r\rThe swordmage shares the same key ability, but that class's predilection for melee combat is at odds with the typical wizard's preference for staying out of the fray. To keep up in melee, select a good mix of close attack powers and some feats that improve your survivability. Alternatively, focus your swordmage power selection on ranged powers and area powers and enter melee only as a last resort.\r\rA cleric/wizard who has good Intelligence and Wisdom scores can safely and effectively remain in the back ranks while supporting allies with battlefield control and healing.\r\rAdding the avenger class to your hybrid wizard allows you to surprise your enemies with the occasional deadly melee attack. Taking Armor of Faith through the Hybrid Talent feat gives you the boost to AC you need to stay close enough to deliver such an attack.",
+          "Key Abilities": "Intelligence, Wisdom, Dexterity",
+          "Healing Surges": "3",
+          "Bonus to Defense": "+1 Will",
+          "Short Description": "You tap the raw arcane power of the cosmos, bending reality to your will with your focus.",
+          "Armor Proficiencies": "Cloth",
+          "Weapon Proficiencies": "Dagger, quarterstaff",
+          "Hybrid Talent Options": "Arcane Implement Mastery.",
+          "Hit Points at 1st Level": "5+ Constitution Score",
+          "Hit Points per Level Gained": "2"
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:48:22.650773+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_GRANTS_HYBRID_WIZARD (Grants); +5 _LEVEL-ONE-HPS; +2 _PER-LEVEL-HPS; +3 Healing Surges; +1 Will Defense Class Bonus",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "The path of wizardry demands focus and study, yet you have mastered several elements of arcane magic while still having time for other learning.\r\rDid you give up a promising academic life to pursue a less sheltered existence? Did your mentor abandon you before sharing the final secrets of arcane lore? Or have you only recently begun the long task of master-ing the arcane power that permeates the cosmos?\r\rAs a hybrid wizard, you have much of a wizard's versatility in power selection, but you give up the flexibility provided by the Ritual Casting and Spellbook class features, as well as the Arcane Implement Mastery class feature.",
+        "internalId": "ID_FMP_HYBRID_CLASS_360",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Hybrid Wizard Player's Handbook 3 Role Controller. Implements Orbs, staffs, wands, tomes Class Skills Arcana (Int), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Nature (Wis), Religion (Int) Power Source Arcane. Supplemental Suggested Combinations As a hybrid wizard, you're not particularly durable, so you must choose your second hybrid class, as well as your powers, with care. The swordmage shares the same key ability, but that class's predilection for melee combat is at odds with the typical wizard's preference for staying out of the fray. To keep up in melee, select a good mix of close attack powers and some feats that improve your survivability. Alternatively, focus your swordmage power selection on ranged powers and area powers and enter melee only as a last resort. A cleric/wizard who has good Intelligence and Wisdom scores can safely and effectively remain in the back ranks while supporting allies with battlefield control and healing. Adding the avenger class to your hybrid wizard allows you to surprise your enemies with the occasional deadly melee attack. Taking Armor of Faith through the Hybrid Talent feat gives you the boost to AC you need to stay close enough to deliver such an attack. Key Abilities Intelligence, Wisdom, Dexterity Healing Surges 3 Bonus to Defense +1 Will Short Description You tap the raw arcane power of the cosmos, bending reality to your will with your focus. Armor Proficiencies Cloth Weapon Proficiencies Dagger, quarterstaff Hybrid Talent Options Arcane Implement Mastery. Hit Points at 1st Level 5+ Constitution Score Hit Points per Level Gained 2 The path of wizardry demands focus and study, yet you have mastered several elements of arcane magic while still having time for other learning. Did you give up a promising academic life to pursue a less sheltered existence? Did your mentor abandon you before sharing the final secrets of arcane lore? Or have you only recently begun the long task of master-ing the arcane power that permeates the cosmos? As a hybrid wizard, you have much of a wizard's versatility in power selection, but you give up the flexibility provided by the Ritual Casting and Spellbook class features, as well as the Arcane Implement Mastery class feature.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": "You tap the raw arcane power of the cosmos, bending reality to your will with your focus.",
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_FMP_HYBRID_CLASS_610",
+      "sourceHash": "3a2f0f944b0a937b877a7265541ac896d20a62ebecacf97680ea259484c0c078",
+      "source": {
+        "id": "b330dc1c-3a55-4677-a01e-a91d83a55899",
+        "name": "Hybrid Psion",
+        "tier": null,
+        "level": null,
+        "fields": {
+          "Role": "Controller.",
+          "Implements": "Orbs, Staffs",
+          "Class Skills": "Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis)",
+          "Power Source": "Psionic.",
+          "Supplemental": "Suggested Combinations\rThe psion/wizard is a controller extraordinaire, using a high Intelligence to rain down arcane and psionic destruction on enemies.\r\rA bard/psion combines discipline with guile to outfox enemies just long enough to defeat them. You'll want high Intelligence and Charisma scores.\r\rThe psion/warlock grasps for power from all sources, whether by mastering your own psionic potential or by drawing on bargains with otherworldly entities. With good Intelligence and Charisma scores, you should be able to gather all the power you need.",
+          "Key Abilities": "Intelligence, Charisma, Wisdom",
+          "Healing Surges": "3",
+          "Bonus to Defense": "+1 Will",
+          "Short Description": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+          "Armor Proficiencies": "Cloth",
+          "Weapon Proficiencies": "Simple melee, simple ranged",
+          "Hybrid Talent Options": "Expanded Discipline Focus.",
+          "Hit Points at 1st Level": "6+ Constitution Score",
+          "Hit Points per Level Gained": "2"
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:48:23.121176+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_GRANTS_HYBRID_PSION (Grants); +6 _LEVEL-ONE-HPS; +2 _PER-LEVEL-HPS; +3 Healing Surges; +1 Will Defense Class Bonus",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "You can bend your enemies' wills to your own, yet that is not enough. What led you to meld the psion's powers of mental control with the powers of another class? Have you discovered a secret connection between psionics and another power source? Or do your mental talents represent the ace up your sleeve, an unexpected well of tricks that supplement your other abilities?\r\rAs a hybrid psion, you forgo that class's innate talent with rituals and minor psionic powers to gain features and powers from a second class.",
+        "internalId": "ID_FMP_HYBRID_CLASS_610",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Hybrid Psion Player's Handbook 3 Role Controller. Implements Orbs, Staffs Class Skills Arcana (Int), Bluff (Cha), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Intimidate (Cha), Perception (Wis) Power Source Psionic. Supplemental Suggested Combinations The psion/wizard is a controller extraordinaire, using a high Intelligence to rain down arcane and psionic destruction on enemies. A bard/psion combines discipline with guile to outfox enemies just long enough to defeat them. You'll want high Intelligence and Charisma scores. The psion/warlock grasps for power from all sources, whether by mastering your own psionic potential or by drawing on bargains with otherworldly entities. With good Intelligence and Charisma scores, you should be able to gather all the power you need. Key Abilities Intelligence, Charisma, Wisdom Healing Surges 3 Bonus to Defense +1 Will Short Description You unleash the potential of your mind, manipulating objects and enemies with a thought. Armor Proficiencies Cloth Weapon Proficiencies Simple melee, simple ranged Hybrid Talent Options Expanded Discipline Focus. Hit Points at 1st Level 6+ Constitution Score Hit Points per Level Gained 2 You can bend your enemies' wills to your own, yet that is not enough. What led you to meld the psion's powers of mental control with the powers of another class? Have you discovered a secret connection between psionics and another power source? Or do your mental talents represent the ace up your sleeve, an unexpected well of tricks that supplement your other abilities? As a hybrid psion, you forgo that class's innate talent with rituals and minor psionic powers to gain features and powers from a second class.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": "You unleash the potential of your mind, manipulating objects and enemies with a thought.",
+        "attackTypeDetail": null
+      }
+    },
+    {
+      "id": "ID_FMP_POWER_8228",
+      "sourceHash": "b99d46e005845644fc984902242d1eeac9fbdc55d5c4fed55a4593fbc77052cf",
+      "source": {
+        "id": "d75b65e4-ddac-4fdb-9207-6d0630584a0f",
+        "name": "Mind Thrust",
+        "tier": "heroic",
+        "level": 1,
+        "fields": {
+          "Hit": "1d10 + Intelligence modifier psychic damage.",
+          "Class": "ID_FMP_CLASS_437",
+          "Level": "1",
+          "Attack": "Intelligence vs. Will",
+          "Target": "One creature",
+          "Augment": "1, 2",
+          "Display": "Psion Attack 1",
+          "Special": "You can use this power unaugmented as a ranged basic attack.",
+          "Keywords": "Augmentable, Implement, Psionic, Psychic",
+          "Power Type": "Attack",
+          "Action Type": "Standard action",
+          "Attack Type": "Ranged 10",
+          "Power Usage": "At-Will",
+          "Hit (Augment 1)": "As above, and the target takes a penalty to Will equal to your Charisma modifier until the end of your next turn.",
+          "Hit (Augment 2)": "2d10 + Intelligence modifier psychic damage, and the target takes a penalty to all defenses equal to your Charisma modifier until the end of your next turn."
+        },
+        "flavor": "You unleash a psychic assault on your foe's mental pathways. You can increase the assault's intensity to weaken your foe's defenses.",
+        "rarity": null,
+        "prereqs": null,
+        "category": "power",
+        "keywords": [
+          "Augmentable",
+          "Implement",
+          "Psionic",
+          "Psychic"
+        ],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": "Psion",
+        "createdAt": "2026-03-25T14:55:11.755166+00:00",
+        "groupRole": null,
+        "powerType": "Attack",
+        "rulesText": null,
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": "Standard action",
+        "attackType": "Ranged",
+        "combatRole": null,
+        "description": "",
+        "internalId": "ID_FMP_POWER_8228",
+        "isHomebrew": false,
+        "powerUsage": "At-Will",
+        "searchText": "Mind Thrust Player's Handbook 3 Hit 1d10 + Intelligence modifier psychic damage. Class ID_FMP_CLASS_437 Level 1 Attack Intelligence vs. Will Target One creature Augment 1, 2 Display Psion Attack 1 Special You can use this power unaugmented as a ranged basic attack. Keywords Augmentable, Implement, Psionic, Psychic Power Type Attack Action Type Standard action Attack Type Ranged 10 Power Usage At-Will Hit (Augment 1) As above, and the target takes a penalty to Will equal to your Charisma modifier until the end of your next turn. Hit (Augment 2) 2d10 + Intelligence modifier psychic damage, and the target takes a penalty to all defenses equal to your Charisma modifier until the end of your next turn.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": "Psion Attack 1",
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": "Ranged",
+        "shortDescription": null,
+        "attackTypeDetail": "Ranged 10"
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_FEATURE_1812",
+      "sourceHash": "baf5b623413a747a8785af66f88680a831ff1c512724e579cac491403ce2caa6",
+      "source": {
+        "id": "fe803128-d17b-4ddd-bc03-8487f2749de5",
+        "name": "Psionic Augmentation",
+        "tier": "heroic",
+        "level": 1,
+        "fields": {
+          "Level": "1",
+          "Short Description": "Gain augmentable at-wills instead of encounter powers."
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "class-feature",
+        "keywords": [],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T14:51:25.284332+00:00",
+        "groupRole": null,
+        "powerType": null,
+        "rulesText": "Grant: ID_INTERNAL_INTERNAL_AUGMENT_POWERS (Internal)",
+        "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": null,
+        "description": "Through discipline and careful study, you have mastered a form of psionic magic that offers greater versatility than other characters command. You know a broad array of at-will powers, each of which is a conduit through which you can pour as much or as little psionic energy as you choose. You channel psionic energy into a reservoir of personal power—represented in the game as power points—that you can use to augment your at-will attack powers, replacing the encounter attack powers that other characters use.\r\t\rBecause of this class feature, you acquire and use powers in a slightly different manner from how most other classes do.\r\t\rAt-Will Attack Powers: At 1st level, you choose two at-will attack powers and one daily attack power from your class, but you don't start with any encounter attack powers from your class. You can instead augment your class at-will attack powers using power points. These powers have the augmentable keyword.\r\t\rYou gain new at-will attack powers from this class, instead of new encounter attack powers, as you increase in level. At 3rd level, you choose a new at-will attack power from this class. At 7th, 13th, 17th, 23rd, and 27th level, you can replace one of your at-will attack powers with another one of your level or lower. Both powers must be augmentable and from this class.\r\t\rPower Points: You start with 2 power points. You gain 2 additional power points at 3rd and 7th level, 1 additional power point at 13th level, and 2 additional power points at 17th, 21st, 23rd, and 27th level. If you gain power points from another source (such as your paragon path), add them to your power point total. You can use your power points to augment any augmentable power you have, regardless of how you gained the power.\r\t\rYou regain all your power points when you take a short or an extended rest.\r\r<table>Level\tAt-Will Attack Powers\tPower Points\r1\tChoose two\tGain 2\r3\tChoose one\tGain 2 (4 total)\r7\tReplace one\tGain 2 (6 total)\r13\tReplace one\tGain 1 (7 total)\r17\tReplace one\tGain 2 (9 total)\r21\t—\tGain 2 (11 total)\r23\tReplace one\tGain 2 (13 total)\r27\tReplace one\tGain 2 (15 total)</table>\r\rThe Augmentable Keyword\rA power that has the augmentable keyword has optional augmentations, which you can use at the cost of power points. An augmentable power follows these rules, unless the power's description says otherwise.\r\t\rDecide First: You must decide whether and how to augment an augmentable power when you choose to use the power, before you make any attack rolls or apply any of the power's effects.\r\t\rPower Point Cost: An augmentation specifies its cost in power points. For example, “Augment 1” means you must spend 1 power point to use an augmentation. You must spend the required power points when you decide to use the augmentation.\r\t\rOne at a Time: You can use only one of a power's augmentations at a time, so you can't, for example, spend 3 power points to gain both the 1-point and the 2-point augmentation for a single power.\r\t\rReplace Base Effects: When you augment a power, any change to the power is noted in the augmentation and replaces specific entries in the base power. An augmented version of a power is otherwise identical to the base power.\r\t\rAt-Will Attack Powers: When a power or some other effect lets you use an at-will attack power, you can choose to use one of your augmentable at-will attack powers, but you must use it unaugmented.\r\t\rWhen a racial trait grants you an at-will attack power of your choice and you choose an augmentable at-will attack power, the power loses its augmentations. However, the power does not lose the augmentable keyword. This means the power is unaugmented when you use it, unless you augment it by some other means.",
+        "internalId": "ID_FMP_CLASS_FEATURE_1812",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Psionic Augmentation Player's Handbook 3 Level 1 Short Description Gain augmentable at-wills instead of encounter powers. Through discipline and careful study, you have mastered a form of psionic magic that offers greater versatility than other characters command. You know a broad array of at-will powers, each of which is a conduit through which you can pour as much or as little psionic energy as you choose. You channel psionic energy into a reservoir of personal power—represented in the game as power points—that you can use to augment your at-will attack powers, replacing the encounter attack powers that other characters use. Because of this class feature, you acquire and use powers in a slightly different manner from how most other classes do. At-Will Attack Powers: At 1st level, you choose two at-will attack powers and one daily attack power from your class, but you don't start with any encounter attack powers from your class. You can instead augment your class at-will attack powers using power points. These powers have the augmentable keyword. You gain new at-will attack powers from this class, instead of new encounter attack powers, as you increase in level. At 3rd level, you choose a new at-will attack power from this class. At 7th, 13th, 17th, 23rd, and 27th level, you can replace one of your at-will attack powers with another one of your level or lower. Both powers must be augmentable and from this class. Power Points: You start with 2 power points. You gain 2 additional power points at 3rd and 7th level, 1 additional power point at 13th level, and 2 additional power points at 17th, 21st, 23rd, and 27th level. If you gain power points from another source (such as your paragon path), add them to your power point total. You can use your power points to augment any augmentable power you have, regardless of how you gained the power. You regain all your power points when you take a short or an extended rest. Level At-Will Attack Powers Power Points 1 Choose two Gain 2 3 Choose one Gain 2 (4 total) 7 Replace one Gain 2 (6 total) 13 Replace one Gain 1 (7 total) 17 Replace one Gain 2 (9 total) 21 — Gain 2 (11 total) 23 Replace one Gain 2 (13 total) 27 Replace one Gain 2 (15 total) The Augmentable Keyword A power that has the augmentable keyword has optional augmentations, which you can use at the cost of power points. An augmentable power follows these rules, unless the power's description says otherwise. Decide First: You must decide whether and how to augment an augmentable power when you choose to use the power, before you make any attack rolls or apply any of the power's effects. Power Point Cost: An augmentation specifies its cost in power points. For example, “Augment 1” means you must spend 1 power point to use an augmentation. You must spend the required power points when you decide to use the augmentation. One at a Time: You can use only one of a power's augmentations at a time, so you can't, for example, spend 3 power points to gain both the 1-point and the 2-point augmentation for a single power. Replace Base Effects: When you augment a power, any change to the power is noted in the augmentation and replaces specific entries in the base power. An augmented version of a power is otherwise identical to the base power. At-Will Attack Powers: When a power or some other effect lets you use an at-will attack power, you can choose to use one of your augmentable at-will attack powers, but you must use it unaugmented. When a racial trait grants you an at-will attack power of your choice and you choose an augmentable at-will attack power, the power loses its augmentations. However, the power does not lose the augmentable keyword. This means the power is unaugmented when you use it, unless you augment it by some other means.",
+        "sourceBook": "Player's Handbook 3",
+        "displayText": null,
+        "creatureSize": null,
+        "creatureType": null,
+        "printPrereqs": null,
+        "sourceSystem": "cb_xml",
+        "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "sourceBookId": "eb1f2b21-2022-4ac1-b99b-faad4a9b5dc7",
+        "creatureOrigin": null,
+        "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": "Gain augmentable at-wills instead of encounter powers.",
+        "attackTypeDetail": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_RACE_2",
+   "name": "Dwarf",
+   "elementType": "Race",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_DWARF",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "value": "+5"
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Height",
+      "value": "4' 3\"-4' 9\""
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Weight",
+      "value": "160-220 lb."
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Size",
+      "value": "Medium"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Race Ability Bonus",
+      "number": "1",
+      "Category": "Strength|Wisdom"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_DWARF",
+   "name": "Dwarf",
+   "elementType": "Grants",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_SIZE_MEDIUM",
+      "type": "Size"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_VISION_LOW-LIGHT",
+      "type": "Vision"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_11",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_12",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_632",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_DRU_RACIAL_TRAIT_001",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACE_ABILITY_BONUS_CONSTITUTION",
+      "type": "Race Ability Bonus"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_1",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_3",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_DUNGEONEERING_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_ENDURANCE_BONUS",
+      "type": "Racial Trait"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_DRU_RACIAL_TRAIT_001",
+   "name": "Dwarf Subrace",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "Dwarf Subrace"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_1",
+   "name": "Common",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_3",
+   "name": "Dwarven",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_11",
+   "name": "Encumbered Speed",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "type": "Armor",
+      "value": "0"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_12",
+   "name": "Dwarven Resilience",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_13211",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_632",
+   "name": "Stand Your Ground",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_RACE_ABILITY_BONUS_CONSTITUTION",
+   "name": "Constitution",
+   "elementType": "Race Ability Bonus",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Constitution",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_DUNGEONEERING_BONUS",
+   "name": "Dungeoneering Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Dungeoneering Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_ENDURANCE_BONUS",
+   "name": "Endurance Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Endurance Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_SIZE_MEDIUM",
+   "name": "Medium",
+   "elementType": "Size",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_VISION_LOW-LIGHT",
+   "name": "Low-light",
+   "elementType": "Vision",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_13211",
+   "name": "Dwarven Resilience",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

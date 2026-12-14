@@ -1,0 +1,9 @@
+{
+  "description": "Level 30 Human Psion — the psionic at-will swap schedule end to end (Update 1 S11, E5, ticket YZILRPsz): two at-wills at 1, a third at 3, then the Augment Powers replace nodes at 7/13/17/23/27 must all be on offer, so the powerReplacements projection carries five at-will swaps and no Encounter swaps.",
+  "level": 30,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_437",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

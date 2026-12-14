@@ -1,0 +1,102 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Issue screenshots: authenticated users can upload, anyone can read.
+    // {fileName=**} because COMMENT screenshots nest one level deeper
+    // (issueId/commentId/index.ext) — the single-segment wildcard matched
+    // only issue-creation uploads, so commenting with a screenshot 403'd
+    // (2026-08-27).
+    // Create only: a screenshot, once uploaded, is never replaced or deleted by a client (every upload uses a new
+    // name — a fresh issue id, or a fresh comment folder). Raster images only: the forms take image/*, and the
+    // page links each one, so a file that runs script (SVG, HTML) is refused.
+    match /issue-screenshots/{issueId}/{fileName=**} {
+      allow read: if true;
+      // An upload over an existing file is also a create in storage rules; resource == null means the name is new.
+      allow create: if request.auth != null
+        && resource == null
+        && request.resource.size < 5 * 1024 * 1024
+        && request.resource.contentType.matches('image/(png|jpeg|gif|webp|avif|bmp|heic|heif)');
+    }
+
+    // Character portraits: the character's owner uploads; any signed-in
+    // user can read (portraits render for the whole table).
+    // Raster only (no SVG): the portrait picker offers png/jpeg/webp/gif and the framed square is png/webp/jpeg.
+    match /character-portraits/{charId}/{fileName} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+        && firestore.get(/databases/(default)/documents/characters/$(charId)).data.ownerUid == request.auth.uid
+        && request.resource.size < 4 * 1024 * 1024
+        && request.resource.contentType.matches('image/(png|jpeg|gif|webp|avif|bmp|heic|heif)');
+      allow delete: if request.auth != null
+        && firestore.get(/databases/(default)/documents/characters/$(charId)).data.ownerUid == request.auth.uid;
+    }
+
+    // Campaign materials (handouts): the DM uploads; campaign members read.
+    // Per-player privacy is enforced on the Firestore doc that holds the
+    // download URL — a member who hasn't been shared a file can't discover
+    // its tokened URL.
+    match /campaign-materials/{campaignId}/{materialId}/{fileName} {
+      allow read: if request.auth != null
+        && request.auth.uid in firestore.get(/databases/(default)/documents/campaigns/$(campaignId)).data.memberUids;
+      allow create, update: if request.auth != null
+        && firestore.get(/databases/(default)/documents/campaigns/$(campaignId)).data.dmUid == request.auth.uid
+        && request.resource.size < 20 * 1024 * 1024;
+      allow delete: if request.auth != null
+        && firestore.get(/databases/(default)/documents/campaigns/$(campaignId)).data.dmUid == request.auth.uid;
+    }
+
+    // Campaign messaging attachments (plans/messaging/MESSAGING-PLAN.md).
+    // Readable ONLY by the conversation's participants who are still campaign
+    // members. The client reads them with getBlob(), which this rule checks on
+    // every read; no tokened download URL is ever created or stored (one would
+    // keep working for anyone holding it, a removed player included). The
+    // functions delete them on a soft delete and a campaign delete.
+    match /campaign-messages/{campaignId}/{threadId}/{uploadId}/{fileName} {
+      function inConversation() {
+        return request.auth != null
+          && request.auth.uid in firestore.get(/databases/(default)/documents/campaigns/$(campaignId)).data.memberUids
+          && request.auth.uid in firestore.get(/databases/(default)/documents/campaigns/$(campaignId)/threads/$(threadId)).data.participantUids;
+      }
+      allow read: if inConversation();
+      allow create: if inConversation()
+        && request.resource.metadata.uploaderUid == request.auth.uid
+        && request.resource.size <= 10 * 1024 * 1024
+        && (request.resource.contentType.matches('image/(jpeg|png|webp|gif)')
+            || request.resource.contentType == 'application/pdf');
+      allow delete: if request.auth != null
+        && resource.metadata.uploaderUid == request.auth.uid;
+    }
+
+    // Imported map backgrounds (bring-your-own-maps): owners write under
+    // their own uid. VTT players load via the tokened download URL stored
+    // on the map doc, so no broad read grant is needed; the signed-in read
+    // covers direct SDK access.
+    match /map-backgrounds/{uid}/{fileName} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.size < 8 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Monster portraits (Monster Builder): owners write under their own
+    // uid; any signed-in user reads (portraits render on shared stat
+    // blocks and tokens at other people's tables).
+    // Raster only (no SVG): both upload paths (Monster Builder, token image) re-encode the picture to png or webp.
+    match /monster-portraits/{uid}/{fileName} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.size < 4 * 1024 * 1024
+        && request.resource.contentType.matches('image/(png|jpeg|gif|webp|avif|bmp|heic|heif)');
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Default: deny everything else
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

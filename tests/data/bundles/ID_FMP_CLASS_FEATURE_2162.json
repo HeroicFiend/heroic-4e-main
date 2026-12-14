@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2162",
+   "name": "Combat Specialty",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Class Feature",
+      "number": "1",
+      "Category": "ID_FMP_CLASS_FEATURE_2162"
+     }
+    }
+   ]
+  }
+ ]
+}

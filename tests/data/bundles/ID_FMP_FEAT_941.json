@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_941",
+   "name": "Bloodthirsty Mien",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Intimidate",
+      "value": "+5",
+      "condition": "for the rest of the encounter after you score a critical hit (Bloodthirsty Mien)"
+     }
+    }
+   ]
+  }
+ ]
+}

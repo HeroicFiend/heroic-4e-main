@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Sentinel (Essentials druid) — locks the at-will slot whose category shuffles the filter into the middle ('$$CLASS,ID_INTERNAL_CATEGORY_AT-WILL,!ID_FMP_CATEGORY_50,1'). This slot was silently dropped by the positional parser until v0.6.066; the daily's trailing '!ID_FMP_CATEGORY_50' filter must also surface.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_779",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

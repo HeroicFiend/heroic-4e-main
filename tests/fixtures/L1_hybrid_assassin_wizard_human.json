@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Hybrid Assassin / Hybrid Wizard. Locks correct hybrid behavior as of 2026-07-07: hybridClassName = 'Assassin|Wizard' (was null until the evaluator composed it from Hybrid Class halves); hpBase 10 = 5+5 (both halves store exact halves, no half-point flag). Skill Training pendings sum to 6 = 4 (base Hybrid — matches WotC CB data number=4) + 1 (Hybrid Assassin, Dragon 380) + 1 (Human); the earlier '6 should be 5' note was a misdiagnosis — the official builder's own data grants 6 for this combo. The 'ID_FMP_HYBRID_CLASS_641 Defense' Fort/Will picker surfaces in pendingSelections (InlineChoices UI shipped 55a74a9).",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_INTERNAL_CLASS_HYBRID",
+  "choiceBundleIds": ["ID_FMP_HYBRID_CLASS_641", "ID_FMP_HYBRID_CLASS_360"],
+  "featIds": [],
+  "abilities": {}
+}

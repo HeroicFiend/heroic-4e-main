@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ID_FMP_POWER_6996",
+    "name": "Deadly Stride",
+    "sourceHash": "1a7750761b6ff7291c73b14eaa5b10e0a6379e9c6d13b843a3d5010c148d8cd8",
+    "clause": "Before the attack, you shift a number of squares equal to one-half your speed.",
+    "timing": "before",
+    "actorName": null
+  },
+  {
+    "id": "ID_FMP_POWER_11612",
+    "name": "Martial Excitation",
+    "sourceHash": "53ede475a995aad137f7d385844286e1ef3f645ad6897216ad5270dab79136ee",
+    "clause": "you can shift a number of squares equal to one-half your speed.",
+    "timing": null,
+    "actorName": null
+  },
+  {
+    "id": "ID_FMP_POWER_11088",
+    "name": "Seething Sandstorm Attack",
+    "sourceHash": "b6457d652060cb96d4210a8f839093e2721856f55613817cd4a0868add127012",
+    "clause": "you shift one-half your speed.",
+    "timing": null,
+    "actorName": null
+  },
+  {
+    "id": "sheepy_monster_monster5597",
+    "name": "Werewolf Scavenger",
+    "sourceHash": "ee2da46383a492fb73ac460711aa3f7386c9a68f4b0e860e25b1d7fee0910182",
+    "clause": "the werewolf shifts up to one-half its speed.",
+    "timing": null,
+    "actorName": "Werewolf Scavenger"
+  },
+  {
+    "id": "sheepy_monster_monster6687",
+    "name": "Cerunnos, the Horned Lord",
+    "sourceHash": "8ec2edd5fd9af283d706104ac2e0e98c5ae71836ec9a0f0734c0e06be9e98455",
+    "clause": "Cerunnos shifts up to half his speed.",
+    "timing": null,
+    "actorName": "Cerunnos, the Horned Lord"
+  }
+]

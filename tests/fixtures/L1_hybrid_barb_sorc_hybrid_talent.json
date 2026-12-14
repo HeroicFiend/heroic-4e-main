@@ -1,0 +1,15 @@
+{
+  "description": "Xsithos repro (tracker kae4rC3u8OToV7yqBeiK, 2026-08-03): L1 Human Hybrid Barbarian|Sorcerer with Hybrid Talent selecting Barbarian Agility (ID_FMP_CLASS_FEATURE_1823). Reporter: +1 AC / Reflex from Barbarian Agility never lands on defenses even though the 'Barbarian Agility' stat evaluates to 1.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_INTERNAL_CLASS_HYBRID",
+  "choiceBundleIds": [
+    "ID_FMP_HYBRID_CLASS_440",
+    "ID_FMP_HYBRID_CLASS_445",
+    "ID_FMP_CLASS_FEATURE_1823"
+  ],
+  "featIds": [
+    "ID_FMP_FEAT_1366"
+  ],
+  "abilities": { "Str": 18, "Dex": 11, "Con": 10, "Int": 10, "Wis": 8, "Cha": 14 }
+}

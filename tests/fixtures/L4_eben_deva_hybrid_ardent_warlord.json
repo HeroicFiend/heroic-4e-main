@@ -1,0 +1,9 @@
+{
+  "description": "Eben — L4 Deva hybrid Ardent|Warlord with Battle Intuition (Wis-for-Dex initiative substitution + feat bonus). Regression anchor for the 2026-07 reports: initiative stat bucket must carry the Ability-typed substitution entries and the feat's Initiative Misc bonus; Deva grants (Astral Majesty conditional defenses, Astral Resistance) must survive the hybrid class path.",
+  "level": 4,
+  "raceId": "ID_FMP_RACE_35",
+  "classId": "ID_INTERNAL_CLASS_HYBRID",
+  "choiceBundleIds": ["ID_FMP_HYBRID_CLASS_588", "ID_FMP_HYBRID_CLASS_359"],
+  "featIds": ["ID_FMP_FEAT_1346"],
+  "abilities": {}
+}

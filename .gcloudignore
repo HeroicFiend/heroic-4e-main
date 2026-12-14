@@ -1,0 +1,36 @@
+#!include:.gitignore
+# Exclude large files from Cloud Build uploads.
+# Keep it simple — only exclude what we're sure the API doesn't need.
+
+# All node_modules (Cloud Build runs npm ci)
+node_modules/
+
+# Client app (the big stuff — deployed via Firebase Hosting, not needed for API)
+packages/client/public/
+packages/client/src/
+packages/client/dist/
+packages/client/node_modules/
+packages/client/scripts/
+
+# BUT keep shared/dist (the server imports compiled shared package)
+!packages/shared/dist/
+
+# Importer (one-time use)
+packages/importer/
+
+# Plan documents
+plans/
+
+# Data files (gitignore semantics: bare "data/" matches data dirs at ANY
+# depth — it was silently stripping packages/server/src/data/ from API
+# deploys, so iws-name-map.json and race-origins.json loaded as {} in prod)
+/data/
+!packages/server/src/data/
+combined.dnd40.xml
+
+# Local dev
+.pg-data/
+.firebase/
+.vscode/
+.claude/
+.git/

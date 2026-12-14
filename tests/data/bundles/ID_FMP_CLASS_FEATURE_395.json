@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_395",
+   "name": "Healer's Lore",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "ID_FMP_CLASS_2:healing",
+      "value": "+Wisdom modifier",
+      "condition": "when the target spends a healing surge (Healer's Lore)"
+     }
+    }
+   ]
+  }
+ ]
+}

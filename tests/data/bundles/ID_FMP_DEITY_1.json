@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_DEITY_1",
+   "name": "Avandra",
+   "elementType": "Deity",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_DOMAIN_2",
+      "type": "Domain"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_DOMAIN_10",
+      "type": "Domain"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_DOMAIN_16",
+      "type": "Domain"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_DOMAIN_10",
+   "name": "Freedom",
+   "elementType": "Domain",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_DOMAIN_16",
+   "name": "Luck",
+   "elementType": "Domain",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_DOMAIN_2",
+   "name": "Change",
+   "elementType": "Domain",
+   "rules": []
+  }
+ ]
+}

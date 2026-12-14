@@ -1,0 +1,201 @@
+{
+ "_note": "Production compendium stat blocks (heroic4e.com/api/entries/<id>, fetched 2026-09-30, read-only) for the 0.8.330 death-response lane. source = the fields parseCompendiumMonster reads.",
+ "feastingZombie": {
+  "id": "1c57b4db-3145-46fb-a537-057e135ccb34",
+  "sourceHash": "52731eaa6f560561276417ac93e98032e33307d7978ca9e2ad30a8a8d0d92ca7",
+  "source": {
+   "id": "1c57b4db-3145-46fb-a537-057e135ccb34",
+   "internalId": "sheepy_monster_monster5501",
+   "name": "Feasting Zombie",
+   "level": 6,
+   "sourceBook": "DSCC, Dun215",
+   "fields": {
+    "ID": "monster5501",
+    "Name": "Feasting Zombie",
+    "Size": "Small",
+    "Level": "6",
+    "GroupRole": "Minion",
+    "CombatRole": "Brute",
+    "SourceBook": "DSCC, Dun215",
+    "CreatureType": "Halfling, Humanoid, Natural, Undead"
+   },
+   "description": "<h1 class=monster>Feasting Zombie<br><span class=type>Small natural humanoid (undead), halfling</span><br><span class=level>Level 6 Minion Brute<span class=xp> XP 63</span></span></h1><table class=bodytable><tr><td><b>HP</b> 1; a missed attack never damages a minion.<td class=rightalign><b>Initiative</b> +6<tr><td><b>AC</b> 18, <b>Fortitude</b> 19, <b>Reflex</b> 18, <b>Will</b> 17<td class=rightalign><b>Perception</b>+3<tr><td><b>Speed</b> 5<td class=rightalign>Darkvision<tr><td colspan=2><b>Immune</b> disease, poison; <b>Resist</b> 5 necrotic; <b>Vulnerable</b> 5 radiant<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Bite</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +11 vs. AC</p><p class=flavorIndent><i>Hit:</i> 8 damage.</p><h2>Triggered Actions</h2><p class='flavor alt'>⚔ <b>Clamping Bite Death Chomp</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The zombie drops to 0 hit points.</p><p class=flavorIndent><i>Attack (Immediate Interrupt):</i> Melee 1 (one creature); +11 vs. AC</p><p class=flavorIndent><i>Hit:</i> 8 damage, and the target is slowed (save ends).</p><p class='flavor alt'><b>Str</b> 18 (+7)                <b>Dex</b> 16 (+6)                <b>Wis</b> 10 (+3)<br><b>Con</b> 15 (+5)                <b>Int</b> 2 (-1)                <b>Cha</b> 6 (+1)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> -</p><p class=publishedIn>Published in Dark Sun Creature Catalog, page(s) 101, Dungeon Magazine 183, Dungeon Magazine 215.</p>"
+  }
+ },
+ "chitineGrunt": {
+  "id": "f5d5321f-97e4-4d4c-91e6-313a1ff1bcfb",
+  "sourceHash": "1347c3af56e195392fbc23aee3bbdbddd1a968571664a0844ec05f77d9d146e9",
+  "source": {
+   "id": "f5d5321f-97e4-4d4c-91e6-313a1ff1bcfb",
+   "internalId": "sheepy_monster_monster4791",
+   "name": "Chitine Grunt",
+   "level": 5,
+   "sourceBook": "MM3, Dun209",
+   "fields": {
+    "ID": "monster4791",
+    "Name": "Chitine Grunt",
+    "Size": "Medium",
+    "Level": "5",
+    "GroupRole": "Minion",
+    "CombatRole": "Brute",
+    "SourceBook": "MM3, Dun209",
+    "CreatureType": "Humanoid, Natural, Spider"
+   },
+   "description": "<h1 class=monster>Chitine Grunt<br><span class=type>Medium natural humanoid (spider)</span><br><span class=level>Level 5 Minion Brute<span class=xp> XP 50</span></span></h1><table class=bodytable><tr><td><b>HP</b> 1; a missed attack never damages a minion.<td class=rightalign><b>Initiative</b> +4<tr><td><b>AC</b> 17, <b>Fortitude</b> 17, <b>Reflex</b> 17, <b>Will</b> 16<td class=rightalign><b>Perception</b>+3<tr><td><b>Speed</b> 6, climb 6 (spider climb)<td class=rightalign>Darkvision<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Daggers</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one or two creatures); +10 vs. AC</p><p class=flavorIndent><i>Hit:</i> 6 damage.</p><p class='flavor alt'>(➶) <b>Flying Daggers</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Ranged 5/10 (one creature); +10 vs. AC</p><p class=flavorIndent><i>Hit:</i> 8 damage.</p><h2>Move Actions</h2><p class='flavor alt'> <b>Web Line</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Requirement:</i> The grunt must be climbing.</p><p class=flavorIndent><i>Effect:</i> The grunt flies up to 5 squares.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Dying Shriek</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The grunt drops to 0 hit points.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> Each enemy adjacent to the grunt takes a -2 penalty to all defenses until the end of the enemy's next turn.</p><p class='flavor alt'><b>Str</b> 15 (+4)                <b>Dex</b> 14 (+4)                <b>Wis</b> 12 (+3)<br><b>Con</b> 10 (+2)                <b>Int</b> 8 (+1)                <b>Cha</b> 9 (+1)</p><p class=flavor><b>Alignment</b> Chaotic Evil       <b> Languages</b> Common, Elven<br><b>Equipment</b>: dagger x4.<br>Update (1/15/2013)<br>Updated in Dungeon 209.<br><br></p><p class=publishedIn>Published in Monster Manual 3, page(s) 31, Dungeon Magazine 209.</p>"
+  }
+ },
+ "badgerHengeyokai": {
+  "id": "1b897604-4b39-452b-a7f9-a2914b4754d8",
+  "sourceHash": "36e3ddf4b28c35bdd7d2217a6040c9914ccd24cfa9fc0945d949d72966f70727",
+  "source": {
+   "id": "1b897604-4b39-452b-a7f9-a2914b4754d8",
+   "internalId": "sheepy_monster_monster6190",
+   "name": "Badger Hengeyokai Chanshi",
+   "level": 4,
+   "sourceBook": "Dra404",
+   "fields": {
+    "ID": "monster6190",
+    "Name": "Badger Hengeyokai Chanshi",
+    "Size": "Medium",
+    "Level": "4",
+    "GroupRole": "Standard",
+    "CombatRole": "Brute",
+    "SourceBook": "Dra404",
+    "CreatureType": "Beast, Fey, Magical, Shapechanger"
+   },
+   "description": "<h1 class=monster>Badger Hengeyokai Chanshi<br><span class=type>Medium fey magical beast (shapechanger)</span><br><span class=level>Level 4 Brute<span class=xp> XP 175</span></span></h1><table class=bodytable><tr><td><b>HP</b> 64; <b>Bloodied</b> 32<td class=rightalign><b>Initiative</b> +5<tr><td><b>AC</b> 16, <b>Fortitude</b> 17, <b>Reflex</b> 16, <b>Will</b> 15<td class=rightalign><b>Perception</b>+3<tr><td><b>Speed</b> 7, burrow 3 (badger form)<td class=rightalign>Low-light vision<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Guan Dao</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +9 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d8 + 6 damage, or 3d8 + 6 damage if the target is prone.</p><p class='flavor alt'>ᗕ <b>Slashing Arc</b> (weapon) ✦ <b>Recharge</b> when first bloodied</p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Close burst 1 (creatures in the burst); +7 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> 2d8 + 6 damage, and the hengeyokai pushes the target 1 square.</p><h2>Minor Actions</h2><p class='flavor alt'>⚔ <b>Trip Up</b> (weapon) ✦ <b>At-Will</b> (1/round)</p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +7 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> The target falls prone.</p><p class='flavor alt'> <b>Nature's Mask</b> (polymorph) ✦ <b>At-Will</b> (1/round)</p><p class=flavorIndent><i>Effect:</i> The hengeyokai alters its physical form to appear as a Tiny badger or as a Medium unique human or hybrid.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Savage Demise</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in badger or hybrid form.</p><p class=flavorIndent><i>Trigger:</i> The hengeyokai drops to 0 hit points.</p><p class=flavorIndent><i>Effect (Free Action):</i> The hengeyokai takes a standard action.</p><p class='flavor alt'><b>Skills</b> Athletics +11, Endurance +9, Intimidate +6<br> <b>Str</b> 18 (+6)                <b>Dex</b> 16 (+5)                <b>Wis</b> 13 (+3)<br><b>Con</b> 14 (+4)                <b>Int</b> 10 (+2)                <b>Cha</b> 9 (+1)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> Common, Shou<br><b>Equipment</b>: guan dao, leather armor .</p><p class=publishedIn>Published in Dragon Magazine 404.</p>"
+  }
+ },
+ "battletestedOrc": {
+  "id": "92030998-25b3-48eb-a835-c837001caacb",
+  "sourceHash": "38169bf67f876f925e709357a6bfa43c36795e277ae5847a7800d07a0dc2eeaf",
+  "source": {
+   "id": "92030998-25b3-48eb-a835-c837001caacb",
+   "internalId": "sheepy_monster_monster115855",
+   "name": "Battletested Orc",
+   "level": 3,
+   "sourceBook": "MV, Dun221",
+   "fields": {
+    "ID": "monster115855",
+    "Name": "Battletested Orc",
+    "Size": "Medium",
+    "Level": "3",
+    "GroupRole": "Standard",
+    "CombatRole": "Soldier",
+    "SourceBook": "MV, Dun221",
+    "CreatureType": "Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Battletested Orc<br><span class=type>Medium natural humanoid</span><br><span class=level>Level 3 Soldier<span class=xp> XP 150</span></span></h1><table class=bodytable><tr><td><b>HP</b> 50; <b>Bloodied</b> 25<td class=rightalign><b>Initiative</b> +5<tr><td><b>AC</b> 19, <b>Fortitude</b> 17, <b>Reflex</b> 15, <b>Will</b> 13<td class=rightalign><b>Perception</b>+1<tr><td><b>Speed</b> 6 (8 when charging)<td class=rightalign>Low-light vision<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Battleaxe</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +8 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d10 + 5 damage, or 1d10 + 10 with a charge attack.</p><p class='flavor alt'>➶ <b>Handaxe</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Ranged 10 (one creature); +8 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d6 + 5 damage.</p><p class='flavor alt'>ᗕ <b>Hacking Frenzy</b> (weapon) ✦ Recharge ⚄ ⚅</p><p class=flavorIndent><i>Attack:</i> Close burst 1 (enemies in the burst); +6 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d10 + 5 damage, and the orc marks the target until the end of the orc's next turn.</p><p class=flavorIndent><i>Effect:</i> The orc grants combat advantage until the start of its next turn.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Savage Demise</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The orc drops to 0 hit points.</p><p class=flavorIndent><i>Effect (Free Action):</i> The orc takes a standard action.</p><p class='flavor alt'><b>Str</b> 18 (+5)                <b>Dex</b> 14 (+3)                <b>Wis</b> 10 (+1)<br><b>Con</b> 18 (+5)                <b>Int</b> 8 (0)                <b>Cha</b> 9 (0)</p><p class=flavor><b>Alignment</b> chaotic evil       <b> Languages</b> Common, Giant<br><b>Equipment</b>: battleaxe, handaxe x4, heavy shield, scale armor .</p><p class=publishedIn>Published in Monster Vault, page(s) 225, Dungeon Magazine 193, Dungeon Magazine 221.</p>"
+  }
+ },
+ "abyssalGhoul": {
+  "id": "e4198559-4713-4937-b3e8-76bab5d009ba",
+  "sourceHash": "516bb7c7a9f1637caa512744572f3e7e5c0c06d1afb424ea6326f800f46d6656",
+  "source": {
+   "id": "e4198559-4713-4937-b3e8-76bab5d009ba",
+   "internalId": "sheepy_monster_monster40",
+   "name": "Abyssal Ghoul",
+   "level": 16,
+   "sourceBook": "MM, DD, Dun177, P2, P3, MV",
+   "fields": {
+    "ID": "monster40",
+    "Name": "Abyssal Ghoul",
+    "Size": "Medium",
+    "Level": "16",
+    "GroupRole": "Standard",
+    "CombatRole": "Skirmisher",
+    "SourceBook": "MM, DD, Dun177, P2, P3, MV",
+    "CreatureType": "Elemental, Humanoid, Undead"
+   },
+   "description": "<h1 class=monster>Abyssal Ghoul<br><span class=type>Medium elemental humanoid (undead)</span><br><span class=level>Level 16 Skirmisher<span class=xp> XP 1400</span></span></h1><table class=bodytable><tr><td><b>HP</b> 156; <b>Bloodied</b> 78<td class=rightalign><b>Initiative</b> +16<tr><td><b>AC</b> 30, <b>Fortitude</b> 30, <b>Reflex</b> 28, <b>Will</b> 25<td class=rightalign><b>Perception</b>+10<tr><td><b>Speed</b> 8, climb 4<td class=rightalign>Darkvision<tr><td colspan=2><b>Immune</b> disease, poison; <b>Resist</b> 10 necrotic<tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'>☼ <b>Sepulchral Stench</b> ✦ <b>Aura</b> 3</p><p class=flavorIndent>Enemies take a -2 penalty to all defenses while in the aura.</p><p class='flavor alt'> <b>Hindering Light</b> </p><p class=flavorIndent>Whenever the ghoul takes radiant damage, it cannot shift until the end of its next turn.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Bite</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +20 vs. AC</p><p class=flavorIndent><i>Hit:</i> 3d8 + 10 damage, plus 1d8 + 3 damage if the target is immobilized, restrained, stunned, or unconscious. In addition, the target is immobilized (save ends).</p><p class=flavorIndent><i>Effect:</i> The ghoul shifts up to 3 squares.</p><h2>Triggered Actions</h2><p class='flavor alt'>ᗕ <b>Dead Blood</b> (necrotic) ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The ghoul drops to 0 hit points.</p><p class=flavorIndent><i>Effect (No Action):</i> Close burst 1 (enemies in the burst). Each target takes 10 necrotic damage.</p><p class='flavor alt'><b>Skills</b> Stealth +19<br> <b>Str</b> 24 (+15)                <b>Dex</b> 22 (+14)                <b>Wis</b> 15 (+10)<br><b>Con</b> 20 (+13)                <b>Int</b> 16 (+11)                <b>Cha</b> 10 (+8)</p><p class=flavor><b>Alignment</b> chaotic evil       <b> Languages</b> Common</p><p class=publishedIn>Published in Monster Manual, page(s) 118, Dungeon Delve, page(s) 100, Dungeon Magazine 177, page(s) 16, P2 Demon Queen Enclave, page(s) 22, 36, 47, P3 Assault on Nightwyrm Fortress, page(s) 18, 22, Monster Vault, page(s) 128.</p>"
+  }
+ },
+ "bladeragerTroll": {
+  "id": "1166c514-6f18-42f2-8efd-b781a6238035",
+  "sourceHash": "4c902a56b27877e5825f3e7a848f56101b1c653c36a4a660d7630f4ce5f820f0",
+  "source": {
+   "id": "1166c514-6f18-42f2-8efd-b781a6238035",
+   "internalId": "sheepy_monster_monster3097",
+   "name": "Bladerager Troll",
+   "level": 12,
+   "sourceBook": "MM2, Dun169, MV, Dun185",
+   "fields": {
+    "ID": "monster3097",
+    "Name": "Bladerager Troll",
+    "Size": "Large",
+    "Level": "12",
+    "GroupRole": "Standard",
+    "CombatRole": "Brute",
+    "SourceBook": "MM2, Dun169, MV, Dun185",
+    "CreatureType": "Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Bladerager Troll<br><span class=type>Large natural humanoid</span><br><span class=level>Level 12 Brute<span class=xp> XP 700</span></span></h1><table class=bodytable><tr><td><b>HP</b> 151; <b>Bloodied</b> 75<td class=rightalign><b>Initiative</b> +10<tr><td><b>AC</b> 24, <b>Fortitude</b> 26, <b>Reflex</b> 24, <b>Will</b> 23<td class=rightalign><b>Perception</b>+9<tr><td><b>Speed</b> 7<td class=rightalign><tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Regeneration</b> </p><p class=flavorIndent>The troll regains 5 hit points whenever it starts its turn and has at least 1 hit point. When the troll takes fire or acid damage, its regeneration does not function on its next turn.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Claw</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +17 vs. AC</p><p class=flavorIndent><i>Hit:</i> 3d10 + 9 damage. If the attack bloodies the target, the troll regains the use of bladerager rend.</p><p class='flavor alt'>⚔ <b>Bladerager Rend</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +17 vs. AC</p><p class=flavorIndent><i>Hit:</i> 4d10 + 5 damage, and ongoing 10 damage (save ends).</p><p class=flavorIndent><i>Miss:</i> Half damage, and ongoing 5 damage (save ends).</p><h2>Triggered Actions</h2><p class='flavor alt'>ᗕ <b>Death Burst</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The troll drops to 0 hit points.</p><p class=flavorIndent><i>Attack (No Action):</i> Close burst 2 (creatures in the burst); +15 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> 4d6 + 7 damage.</p><p class=flavorIndent><i>Effect:</i> The troll is destroyed.</p><p class='flavor alt'><b>Str</b> 23 (+12)                <b>Dex</b> 18 (+10)                <b>Wis</b> 16 (+9)<br><b>Con</b> 21 (+11)                <b>Int</b> 3 (+2)                <b>Cha</b> 8 (+5)</p><p class=flavor><b>Alignment</b> chaotic evil       <b> Languages</b> Common, Giant</p><p class=publishedIn>Published in Monster Manual 2, page(s) 202, Dungeon Magazine 169, page(s) 69, Monster Vault, page(s) 274, Dungeon Magazine 185.</p>"
+  }
+ },
+ "aberrantWretch": {
+  "id": "6b2171cf-7405-4676-b7df-8fa817c078b4",
+  "sourceHash": "52a35816e6e76131ac5f07601b14985cc0fc89e83a22132e102eadccd1d7a66e",
+  "source": {
+   "id": "6b2171cf-7405-4676-b7df-8fa817c078b4",
+   "internalId": "sheepy_monster_monster5984",
+   "name": "Aberrant Wretch",
+   "level": 9,
+   "sourceBook": "Madness at Gardmore Abbey",
+   "fields": {
+    "ID": "monster5984",
+    "Name": "Aberrant Wretch",
+    "Size": "Medium",
+    "Level": "9",
+    "GroupRole": "Minion",
+    "CombatRole": "Soldier",
+    "SourceBook": "Madness at Gardmore Abbey",
+    "CreatureType": "Aberrant, Humanoid"
+   },
+   "description": "<h1 class=monster>Aberrant Wretch<br><span class=type>Medium aberrant humanoid</span><br><span class=level>Level 9 Minion Soldier<span class=xp> XP 100</span></span></h1><table class=bodytable><tr><td><b>HP</b> 1; a missed attack never damages a minion.<td class=rightalign><b>Initiative</b> +9<tr><td><b>AC</b> 25, <b>Fortitude</b> 23, <b>Reflex</b> 21, <b>Will</b> 20<td class=rightalign><b>Perception</b>+6<tr><td><b>Speed</b> 6<td class=rightalign>Darkvision<tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'>☼ <b>Maddening Moans</b> ✦ <b>Aura</b> 1</p><p class=flavorIndent>Any enemy that starts its turn in the aura is dazed until the start of its next turn.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Touch of Madness</b> (psychic) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +14 vs. AC</p><p class=flavorIndent><i>Hit:</i> 8 psychic damage.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Bend Space</b> (teleportation) ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> An attack hits the wretch.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> The wretch teleports up to 3 squares.</p><p class='flavor alt'> <b>Pitiful Wail</b> </p><p class=flavorIndent><i>Trigger:</i> The wretch drops to 0 hit points.</p><p class=flavorIndent><i>Effect (No Action):</i> Each enemy adjacent to the wretch is dazed (save ends).</p><p class='flavor alt'><b>Str</b> 20 (+9)                <b>Dex</b> 16 (+7)                <b>Wis</b> 5 (+1)<br><b>Con</b> 15 (+6)                <b>Int</b> 9 (+3)                <b>Cha</b> 13 (+5)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> Common, Deep Speech</p><p class=publishedIn>Published in Madness at Gardmore Abbey, page(s) 3-29.</p>"
+  }
+ },
+ "conniptionBug": {
+  "id": "5e449c1f-6d62-4e98-8943-b45d8d4b32a0",
+  "sourceHash": "717311c9104e5921a8f8142a2df6f1cda8a26098cb39ee03bc418e96a218c7a3",
+  "source": {
+   "id": "5e449c1f-6d62-4e98-8943-b45d8d4b32a0",
+   "internalId": "sheepy_monster_monster5931",
+   "name": "Conniption Bug",
+   "level": 8,
+   "sourceBook": "Dun191",
+   "fields": {
+    "ID": "monster5931",
+    "Name": "Conniption Bug",
+    "Size": "Small",
+    "Level": "8",
+    "GroupRole": "Minion",
+    "CombatRole": "Soldier",
+    "SourceBook": "Dun191",
+    "CreatureType": "Aquatic, Beast, Natural"
+   },
+   "description": "<h1 class=monster>Conniption Bug<br><span class=type>Small natural beast (aquatic)</span><br><span class=level>Level 8 Minion Soldier<span class=xp> XP 88</span></span></h1><table class=bodytable><tr><td><b>HP</b> 1; a missed attack never damages a minion.<td class=rightalign><b>Initiative</b> +9<tr><td><b>AC</b> 24, <b>Fortitude</b> 21, <b>Reflex</b> 20, <b>Will</b> 20<td class=rightalign><b>Perception</b>+7<tr><td><b>Speed</b> 6, climb 6, swim 6<td class=rightalign>Darkvision<tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Aquatic</b> </p><p class=flavorIndent>The bug can breathe underwater. In aquatic combat, it gains a +2 bonus to attack rolls against nonaquatic creatures.</p><p class='flavor alt'> <b>Overwhelming</b> </p><p class=flavorIndent>When it attacks, the bug deals 1 extra damage for each additional conniption bug adjacent to its target.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Bite</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +13 vs. AC</p><p class=flavorIndent><i>Hit:</i> 8 damage.</p><h2>Triggered Actions</h2><p class='flavor alt'>⚔ <b>Death Vice</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The bug drops to 0 hit points.</p><p class=flavorIndent><i>Attack (No Action):</i> Melee 1 (one creature); +13 vs. AC</p><p class=flavorIndent><i>Hit:</i> Ongoing 10 damage (save ends).</p><p class='flavor alt'><b>Str</b> 20 (+9)                <b>Dex</b> 16 (+7)                <b>Wis</b> 17 (+7)<br><b>Con</b> 14 (+6)                <b>Int</b> 4 (+1)                <b>Cha</b> 11 (+4)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> -</p><p class=publishedIn>Published in Dungeon Magazine 191.</p>"
+  }
+ },
+ "cinderhoofTrampler": {
+  "id": "bca9fb6e-01a0-4afd-a983-a4f1a0275a45",
+  "sourceHash": "e45a2868ea0b170bc704d2e11193e0fe51af4eb63c82e8a78e78e1561d70cc0b",
+  "source": {
+   "id": "bca9fb6e-01a0-4afd-a983-a4f1a0275a45",
+   "internalId": "sheepy_monster_monster4950",
+   "name": "Cinderhoof Trampler",
+   "level": 13,
+   "sourceBook": "MM3",
+   "fields": {
+    "ID": "monster4950",
+    "Name": "Cinderhoof Trampler",
+    "Size": "Medium",
+    "Level": "13",
+    "GroupRole": "Standard",
+    "CombatRole": "Skirmisher",
+    "SourceBook": "MM3",
+    "CreatureType": "Humanoid, Minotaur, Natural"
+   },
+   "description": "<h1 class=monster>Cinderhoof Trampler<br><span class=type>Medium natural humanoid, minotaur</span><br><span class=level>Level 13 Skirmisher<span class=xp> XP 800</span></span></h1><table class=bodytable><tr><td><b>HP</b> 132; <b>Bloodied</b> 66<td class=rightalign><b>Initiative</b> +14<tr><td><b>AC</b> 27, <b>Fortitude</b> 26, <b>Reflex</b> 26, <b>Will</b> 23<td class=rightalign><b>Perception</b>+10<tr><td><b>Speed</b> 8<td class=rightalign><tr><td colspan=2><b>Resist</b> 10 fire<tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Combat Advantage</b> (fire) </p><p class=flavorIndent>Whenever the trampler hits a creature granting combat advantage to it, that creature takes ongoing 10 fire damage (save ends).</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Gore</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +18 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d10 + 5 damage.</p><p class='flavor alt'>⚔ <b>Goring Charge</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Effect:</i> The trampler charges and makes the following attack in place of a melee basic attack.</p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +19 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d10 + 10 damage, and the target falls prone.</p><p class='flavor alt'>⚔ <b>Heart of the Nightmare</b> (fire) ✦ Recharge ⚅</p><p class=flavorIndent><i>Effect:</i> The trampler moves its speed and can move through enemies' spaces during the move. Any creature that hits the trampler with an opportunity attack provoked by this movement takes 10 fire damage. Each time the trampler enters an enemy's space for the first time during the move, it makes the following attack against that enemy.</p><p class=flavorIndent><i>Attack:</i> Melee 0 (creature in space); +16 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> 3d6 + 7 damage, and the enemy falls prone.</p><h2>Triggered Actions</h2><p class='flavor alt'>⚔ <b>Trampler Ferocity</b> </p><p class=flavorIndent><i>Trigger:</i> The trampler drops to 0 hit points.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> The trampler uses gore. If the attack hits, the trampler pushes the target 2 squares and knocks it prone.</p><p class='flavor alt'><b>Skills</b> Athletics +17, Stealth +17<br> <b>Str</b> 22 (+12)                <b>Dex</b> 22 (+12)                <b>Wis</b> 19 (+10)<br><b>Con</b> 20 (+11)                <b>Int</b> 19 (+10)                <b>Cha</b> 22 (+12)</p><p class=flavor><b>Alignment</b> evil       <b> Languages</b> Common</p><p class=publishedIn>Published in Monster Manual 3, page(s) 140.</p>"
+  }
+ }
+}

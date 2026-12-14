@@ -1,0 +1,11 @@
+# What a person is offered when they open an issue: the three forms in this folder, then the links below.
+# GitHub adds "Report a security vulnerability" itself when private reporting is switched on for the repository
+# (SECURITY.md says how security problems are reported).
+blank_issues_enabled: false
+contact_links:
+  - name: A bug while playing on the hosted site
+    url: https://heroic4e.com/bugs
+    about: Report it in the app, with the bug button. Those reports go to the site's own tracker, where players can follow them and vote.
+  - name: A question, or help with your own copy
+    url: https://heroic4e.com
+    about: The project's Discord server is linked from the hosted site.

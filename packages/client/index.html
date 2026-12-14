@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#141414" />
+    <!-- The site ships its own dark theme — declaring it stops Chrome's
+         Auto Dark Theme from force-inverting pages (it turned the Power
+         Card Studio's white cards dark and erased the Daily black bar). -->
+    <meta name="color-scheme" content="dark light" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>D&D 4e Character Builder, Compendium & VTT — %VITE_SITE_NAME%</title>
+    <meta name="description" content="Free online D&D 4th Edition character builder with the rules automated, a searchable compendium, monster builder and a live virtual tabletop. Import your old Character Builder (.dnd4e) files. No download, no ads." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="%VITE_SITE_NAME%" />
+    <meta property="og:title" content="D&D 4e Character Builder, Compendium & VTT — %VITE_SITE_NAME%" />
+    <meta property="og:description" content="Free online D&D 4th Edition character builder, compendium, battle maps and a live virtual tabletop. Import your old Character Builder files and keep playing. No download, no ads." />
+    <meta property="og:url" content="%VITE_SITE_ORIGIN%/" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"%VITE_SITE_NAME%","url":"%VITE_SITE_ORIGIN%/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"%VITE_SITE_ORIGIN%/compendium?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebApplication","name":"%VITE_SITE_NAME%","url":"%VITE_SITE_ORIGIN%/","applicationCategory":"GameApplication","operatingSystem":"Web browser","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free online D&D 4th Edition character builder with the rules automated, a searchable compendium, monster builder and a live virtual tabletop. Imports Character Builder (.dnd4e) files.","featureList":["Character builder","Compendium","Monster builder","Encounter tracker","Virtual tabletop","Homebrew"]}]}</script>
+    <!-- Browser floor: public/browser-floor.js says why. A blocking classic script in the head, kept as a file
+         (not inline) so the site's script policy never has to allow inline code. -->
+    <script src="/browser-floor.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

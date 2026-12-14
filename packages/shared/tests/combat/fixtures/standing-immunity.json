@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ID_FMP_CLASS_FEATURE_3144",
+    "sourceHash": "5f4820750ddbbeeb2599ba7a8ee2818eea2d784dcd04e421e19b2229e9c859f1",
+    "name": "Keeper of the Cerulean Seals",
+    "text": "As you embrace your destiny, the Seven Seals grant you the following benefit.\r* You gain a +1 bonus to all defenses.\r* When you hit an aberrant creature with an attack, the attack deals 2d12 extra psychic and radiant damage.\r* You are immune to fear effects.\r* You are considered an immortal creature for the purpose of effects that relate to creature origin."
+  },
+  {
+    "id": "ID_DBB_CLASS_FEATURE_100054",
+    "sourceHash": "41daa60d98d892ed1098b6294b2aa9dd1a912054c639cb71f300e8acf987505a",
+    "name": "Resolute Hunter",
+    "text": "You are immune to the blinded condition."
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_4182",
+    "sourceHash": "360ed8f0a347fc74e2eb9838b26d57390fecb1ea8e1733c97b3aad85bf3d5253",
+    "name": "Fey Anointment",
+    "text": "You increase one ability score of your choice by 2.\r\tYou are immune to charm effects.\r\tYour origin becomes fey, meaning that you are considered a fey creature for the purpose of effects that relate to creature origin.\r\tYou gain darkvision, and you gain immunity to the blinded condition."
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_1790",
+    "sourceHash": "2e55e042597624796e73f021296dbaeb038b5220f0b2b4530c92f471fb976805",
+    "name": "Indomitable Courage",
+    "text": "You are immune to fear effects. In addition, you and any allies within 5 squares of you gain a +1 bonus to saving throws."
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_2783",
+    "sourceHash": "fd6a2986eabf2f82b13c1bb7f258702137d0baa8577634d1d694b4752659d4b8",
+    "name": "Relentless Slayer",
+    "text": "You are immune to the slowed condition."
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_1855",
+    "sourceHash": "dcb74ee55f5f078e93d0b1ad8a536c27155267279a5236ceb60c1ab21a36ef3a",
+    "name": "Angelic Nature",
+    "text": "Your origin changes to immortal, and you cease to age.  You gain the ability to speak Supernal, resist 15 fire, and resist 15 radiant. You are immune to fear.\r\tYou gain a pair of angelic wings, which you can manifest or conceal as a minor action.  While your wings are manifested, you can fly at a speed equal to your speed + 2, but you land at the end of your turn.  If your turn ends while you are still flying, you swiftly descend and land without taking falling damage.  While your wings are concealed, your angelic nature is hidden, and you resemble the mortal you once were.\r\tIf you already have wings from some other source (such as the favored soul paragon path; see page 23), these angelic wings take the place of the wings you previously gained."
+  }
+]

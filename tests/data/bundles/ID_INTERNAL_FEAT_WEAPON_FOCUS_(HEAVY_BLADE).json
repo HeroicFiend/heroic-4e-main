@@ -1,0 +1,42 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_FEAT_WEAPON_FOCUS_(HEAVY_BLADE)",
+   "name": "Weapon Focus (Heavy Blade)",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Weapon Focus (Heavy Blade)",
+      "value": "+1"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Weapon Focus (Heavy Blade)",
+      "value": "+1",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Weapon Focus (Heavy Blade)",
+      "value": "+1",
+      "requires": "Epic Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Heavy Blade group,weapon:damage",
+      "type": "Feat",
+      "value": "+Weapon Focus (Heavy Blade)"
+     }
+    }
+   ]
+  }
+ ]
+}

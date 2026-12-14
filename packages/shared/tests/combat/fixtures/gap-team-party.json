@@ -1,0 +1,3015 @@
+{
+ "generator": "rules-compiler/pass69-party-fixture.mjs",
+ "snapshot": "local-data/production-20260908/snapshot",
+ "generatedAt": "2026-09-11T19:40:08.485Z",
+ "missingSourceIds": [
+  "Shield Proficiency (Spiked)"
+ ],
+ "heroes": [
+  {
+   "seatId": "fighter",
+   "fixtureId": "dwarf-fighter-1",
+   "family": "Dwarf Fighter",
+   "className": "Fighter",
+   "setup": {
+    "kind": "pc",
+    "id": "fighter",
+    "name": "fighter",
+    "side": "party",
+    "controller": "player:alice",
+    "pos": {
+     "x": 5,
+     "y": 5,
+     "elev": 0
+    },
+    "roomId": null,
+    "characterId": "dwarf-fighter-1",
+    "level": 1,
+    "role": "defender",
+    "className": "Fighter",
+    "size": "medium",
+    "maxHp": 36,
+    "surges": 12,
+    "surgeValue": 9,
+    "speed": 5,
+    "traits": [
+     "forcedMoveMinus1",
+     "saveVsProne"
+    ],
+    "abilities": {
+     "str": 18,
+     "con": 16,
+     "dex": 12,
+     "int": 10,
+     "wis": 13,
+     "cha": 8
+    },
+    "defenses": {
+     "ac": 11,
+     "fort": 16,
+     "ref": 11,
+     "will": 11
+    },
+    "saveBonus": 0,
+    "initiativeBonus": 1,
+    "skills": {
+     "Acrobatics": 1,
+     "Arcana": 0,
+     "Athletics": 9,
+     "Bluff": -1,
+     "Diplomacy": -1,
+     "Dungeoneering": 3,
+     "Endurance": 10,
+     "Heal": 6,
+     "History": 0,
+     "Insight": 1,
+     "Intimidate": -1,
+     "Nature": 1,
+     "Perception": 1,
+     "Religion": 0,
+     "Stealth": 1,
+     "Streetwise": -1,
+     "Thievery": 1
+    },
+    "perception": 1,
+    "actionPoints": 1,
+    "powers": [
+     {
+      "id": "2511b109-7542-41a3-8205-b2231b6d11b0",
+      "name": "Cleave",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+4",
+         "type": []
+        }
+       },
+       {
+        "kind": "damage",
+        "damage": {
+         "ability": "str",
+         "type": [],
+         "auto": true
+        },
+        "who": "oneAdjacentEnemy"
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "className": "fighter",
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage, and an enemy adjacent to you other than the target takes damage equal to your Strength modifier.\rLevel 21: 2[W] + Strength modifier damage.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "8767e19e-260b-4f31-9ad3-72f9c1e7b144",
+      "name": "Reaping Strike",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+4",
+         "type": []
+        }
+       }
+      ],
+      "miss": [
+       {
+        "kind": "when",
+        "predicate": {
+         "kind": "self.wielding",
+         "what": "twoHanded"
+        },
+        "then": [
+         {
+          "kind": "damage",
+          "damage": {
+           "ability": "str",
+           "type": [],
+           "auto": true
+          },
+          "who": "target"
+         }
+        ],
+        "else": [
+         {
+          "kind": "damage",
+          "damage": {
+           "ability": "str",
+           "abilityFactor": 0.5,
+           "type": [],
+           "auto": true
+          }
+         }
+        ]
+       }
+      ],
+      "effect": [],
+      "className": "fighter",
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage.\rLevel 21: 2[W] + Strength modifier damage.",
+       "miss": "Half Strength modifier damage. If you're wielding a two-handed weapon, you deal damage equal to your Strength modifier.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "f568a0b4-b750-4768-81a7-dcc68cd786a2",
+      "name": "Covering Attack",
+      "action": "standard",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "2d8+4",
+         "type": []
+        }
+       },
+       {
+        "kind": "shift",
+        "squares": 2,
+        "who": "oneAllyWithin1OfTarget"
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "className": "fighter",
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "2[W] + Strength modifier damage, and an ally of yours adjacent to the target can shift up to 2 squares as a free action.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "5db8d65d-afbb-4110-8b92-653b3f6a2edc",
+      "name": "Comeback Strike",
+      "action": "standard",
+      "usage": {
+       "kind": "daily",
+       "reliable": true
+      },
+      "keywords": [
+       "healing",
+       "martial",
+       "reliable",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "2d8+4",
+         "type": []
+        }
+       },
+       {
+        "kind": "heal",
+        "surge": true,
+        "who": "self"
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "notExpended": "allMiss",
+      "className": "fighter",
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "2[W] + Strength modifier damage, and you can spend a healing surge.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_13211",
+      "name": "Dwarven Resilience",
+      "action": "minor",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [],
+      "kind": "utility",
+      "area": {
+       "kind": "personal"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "self"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "secondWind",
+        "mode": "use",
+        "who": "self"
+       }
+      ],
+      "className": "id_fmp_race_2",
+      "text": {
+       "effect": "You use your second wind.",
+       "range": "Personal"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_7419",
+      "name": "Combat Challenge",
+      "action": "immediateInterrupt",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "utility",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "mark",
+        "duration": "eont",
+        "feature": "combatChallenge",
+        "who": "target"
+       }
+      ],
+      "text": {
+       "effect": "Whenever an enemy marked by you is adjacent to you and shifts or makes an attack that does not include you, you can make a melee basic attack against that enemy.",
+       "trigger": "An enemy marked by you is adjacent to you and shifts or makes an attack that does not include you as a target.",
+       "range": "Melee"
+      }
+     },
+     {
+      "id": "synth-mba",
+      "name": "Melee Basic Attack",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+4",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "basic": "melee",
+      "chargeable": true,
+      "synthesized": true,
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     }
+    ],
+    "triggers": [
+     {
+      "when": "afterAttack",
+      "filter": {
+       "primaryTargetOnly": true
+      },
+      "then": {
+       "effects": [
+        {
+         "kind": "mark",
+         "duration": "eont",
+         "feature": "combatChallenge",
+         "who": "target"
+        }
+       ]
+      },
+      "actionCost": "none",
+      "auto": true,
+      "label": "Combat Challenge — mark",
+      "feature": "combatChallenge"
+     },
+     {
+      "when": "markedEnemyAttacksOther",
+      "who": "marked",
+      "filter": {
+       "onlyIfMarkedByMe": true,
+       "onlyIfNotIncludingMe": true,
+       "adjacent": true,
+       "markFeature": "combatChallenge"
+      },
+      "then": {
+       "usePower": "$mba"
+      },
+      "actionCost": "immediateInterrupt",
+      "auto": true,
+      "label": "Combat Challenge — marked enemy attacks another",
+      "feature": "combatChallenge"
+     },
+     {
+      "when": "markedEnemyShifts",
+      "who": "marked",
+      "filter": {
+       "adjacent": true,
+       "onlyIfMarkedByMe": true,
+       "markFeature": "combatChallenge"
+      },
+      "then": {
+       "usePower": "$mba"
+      },
+      "actionCost": "immediateInterrupt",
+      "auto": true,
+      "label": "Combat Challenge — marked enemy shifts",
+      "feature": "combatChallenge"
+     }
+    ],
+    "features": [
+     "combatSuperiority"
+    ],
+    "modifiers": [
+     {
+      "id": "cf:Combat Superiority:attack",
+      "source": "Combat Superiority",
+      "applies": "attack",
+      "type": "untyped",
+      "value": 1,
+      "predicate": {
+       "kind": "opportunityAttack"
+      }
+     },
+     {
+      "id": "rider:0:attack",
+      "source": "One-handed Weapon Talent",
+      "applies": "attack",
+      "type": "untyped",
+      "value": 1,
+      "predicate": {
+       "kind": "and",
+       "all": [
+        {
+         "kind": "keyword",
+         "any": [
+          "weapon"
+         ]
+        },
+        {
+         "kind": "keyword",
+         "any": [
+          "weapon"
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "weapon": {
+     "name": "Longsword",
+     "dieExpr": "1d8",
+     "groups": [
+      "heavy blade"
+     ],
+     "reach": 1,
+     "ranged": null,
+     "properties": [
+      "versatile"
+     ],
+     "versatile": true,
+     "enhancement": 0
+    },
+    "offHand": null,
+    "implement": null,
+    "implementResolved": true,
+    "secondWindAction": "minor",
+    "armorType": "none"
+   },
+   "sheetPowerNames": [
+    "Cleave",
+    "Reaping Strike",
+    "Covering Attack",
+    "Comeback Strike",
+    "Dwarven Resilience",
+    "Combat Challenge",
+    "Melee Basic Attack"
+   ],
+   "powerIndex": [
+    {
+     "id": "2511b109-7542-41a3-8205-b2231b6d11b0",
+     "name": "Cleave",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "8767e19e-260b-4f31-9ad3-72f9c1e7b144",
+     "name": "Reaping Strike",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "f568a0b4-b750-4768-81a7-dcc68cd786a2",
+     "name": "Covering Attack",
+     "action": "standard",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "5db8d65d-afbb-4110-8b92-653b3f6a2edc",
+     "name": "Comeback Strike",
+     "action": "standard",
+     "usage": {
+      "kind": "daily",
+      "reliable": true
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_13211",
+     "name": "Dwarven Resilience",
+     "action": "minor",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "personal"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "self"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_7419",
+     "name": "Combat Challenge",
+     "action": "immediateInterrupt",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "synth-mba",
+     "name": "Melee Basic Attack",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": "melee"
+    }
+   ],
+   "features": [
+    {}
+   ],
+   "notAutomated": [],
+   "warnings": []
+  },
+  {
+   "seatId": "cleric",
+   "fixtureId": "human-cleric-1",
+   "family": "Cleric leader",
+   "className": "Cleric",
+   "setup": {
+    "kind": "pc",
+    "id": "cleric",
+    "name": "cleric",
+    "side": "party",
+    "controller": "player:bob",
+    "pos": {
+     "x": 4,
+     "y": 6,
+     "elev": 0
+    },
+    "roomId": null,
+    "characterId": "human-cleric-1",
+    "level": 1,
+    "role": "leader",
+    "className": "Cleric",
+    "size": "medium",
+    "maxHp": 30,
+    "surges": 8,
+    "surgeValue": 7,
+    "speed": 6,
+    "abilities": {
+     "str": 14,
+     "con": 13,
+     "dex": 10,
+     "int": 11,
+     "wis": 18,
+     "cha": 12
+    },
+    "defenses": {
+     "ac": 10,
+     "fort": 13,
+     "ref": 11,
+     "will": 17
+    },
+    "saveBonus": 0,
+    "initiativeBonus": 0,
+    "skills": {
+     "Acrobatics": 0,
+     "Arcana": 0,
+     "Athletics": 2,
+     "Bluff": 1,
+     "Diplomacy": 6,
+     "Dungeoneering": 4,
+     "Endurance": 1,
+     "Heal": 9,
+     "History": 5,
+     "Insight": 9,
+     "Intimidate": 1,
+     "Nature": 4,
+     "Perception": 4,
+     "Religion": 5,
+     "Stealth": 0,
+     "Streetwise": 1,
+     "Thievery": 0
+    },
+    "perception": 4,
+    "actionPoints": 1,
+    "powers": [
+     {
+      "id": "a7aac1bd-cd61-43f5-8494-18d71d8d18a9",
+      "name": "Astral Seal",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "divine",
+       "healing",
+       "implement"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "ranged",
+       "range": 5
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 6,
+       "kind": "ranged",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "defenseBonus",
+        "value": -2,
+        "which": "all",
+        "duration": "eont",
+        "who": "target",
+        "bonusType": "untyped"
+       },
+       {
+        "kind": "grantTrigger",
+        "trigger": {
+         "when": "allyHits",
+         "who": "ally",
+         "filter": {
+          "onlyOther": "target",
+          "oncePerEncounter": true
+         },
+         "then": {
+          "effects": [
+           {
+            "kind": "heal",
+            "amount": 3,
+            "who": "triggeringAlly"
+           }
+          ]
+         },
+         "actionCost": "none",
+         "auto": true,
+         "label": "Astral Seal",
+         "feature": "astralSeal"
+        },
+        "duration": "eont",
+        "who": "self"
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "className": "cleric",
+      "text": {
+       "attack": "Wisdom +2 vs. Reflex",
+       "hit": "Until the end of your next turn, the target takes a –2 penalty to all defenses. The next ally who hits it before the end of your next turn regains hit points equal to 2 + your Charisma modifier.",
+       "target": "One creature",
+       "range": "Ranged 5"
+      }
+     },
+     {
+      "id": "d8e0931f-c79d-437c-9bba-c6bd7d0cd96c",
+      "name": "Blessing of Battle",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "divine",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 4,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+4",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "resist",
+        "value": 0,
+        "type": "all",
+        "ability": "con",
+        "duration": "eont",
+        "who": "oneAllyOrSelfWithin5"
+       }
+      ],
+      "className": "cleric",
+      "text": {
+       "attack": "Wisdom vs. AC",
+       "hit": "1[W] + Wisdom modifier damage.\rLevel 21: 2[W] + Wisdom modifier damage.",
+       "effect": "You or one ally within 5 squares of you gains resistance to all damage until the end of your next turn. The resistance equals your Constitution modifier.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "939da719-1d38-4a80-a2fb-99989dee60b0",
+      "name": "Divine Glow",
+      "action": "standard",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [
+       "divine",
+       "implement",
+       "radiant"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "closeBlast",
+       "size": 3
+      },
+      "targets": {
+       "count": "each",
+       "filter": "enemy",
+       "text": "Each enemy in the blast"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "close",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+4",
+         "type": [
+          "radiant"
+         ]
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "attackBonus",
+        "value": 2,
+        "duration": "eont",
+        "who": "eachAllyInArea"
+       }
+      ],
+      "className": "cleric",
+      "text": {
+       "attack": "Wisdom vs. Reflex",
+       "hit": "1d8 + Wisdom modifier radiant damage.",
+       "effect": "Each ally in the blast gains a +2 power bonus to attack rolls until the end of your next turn.",
+       "target": "Each enemy in the blast",
+       "range": "Close blast 3"
+      }
+     },
+     {
+      "id": "9cba24c8-00f9-43ef-b5e2-3b251394c8b2",
+      "name": "Beacon of Hope",
+      "action": "standard",
+      "usage": {
+       "kind": "daily"
+      },
+      "keywords": [
+       "divine",
+       "healing",
+       "implement"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "closeBurst",
+       "size": 3
+      },
+      "targets": {
+       "count": "each",
+       "filter": "enemy",
+       "text": "Each enemy in the burst"
+      },
+      "attack": {
+       "vs": "will",
+       "bonus": 4,
+       "kind": "close",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "condition",
+        "condition": "weakened",
+        "duration": "eotnt",
+        "who": "target"
+       }
+      ],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "heal",
+        "amount": 5,
+        "who": "eachAllyInArea"
+       }
+      ],
+      "className": "cleric",
+      "notAutomated": [
+       "Until the end of the encounter, whenever you restore hit points with a healing power, the recipient regains +5 additional hit points"
+      ],
+      "text": {
+       "attack": "Wisdom vs. Will",
+       "hit": "The target is weakened until the end of its next turn.",
+       "effect": "You and each ally in the burst regain 5 hit points. Until the end of the encounter, whenever you restore hit points with a healing power, the recipient regains +5 additional hit points.",
+       "target": "Each enemy in the burst",
+       "range": "Close burst 3"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_1455",
+      "name": "Healing Word",
+      "action": "minor",
+      "usage": {
+       "kind": "encounter",
+       "uses": 2
+      },
+      "keywords": [
+       "healing"
+      ],
+      "kind": "feature",
+      "area": {
+       "kind": "closeBurst",
+       "size": 5
+      },
+      "targets": {
+       "count": "one",
+       "filter": "allyOrSelf",
+       "text": "You or one ally in the burst"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "heal",
+        "surge": true,
+        "dice": "1d6",
+        "who": "ally",
+        "allowUnconscious": true
+       }
+      ],
+      "oncePerRound": true,
+      "className": "cleric",
+      "special": "You can use this power twice per encounter, but only once per round. At 16th level, you can use this power three times per encounter.",
+      "text": {
+       "effect": "The target can spend a healing surge and regain 1d6 additional hit points.\rLevel 6: 2d6 additional hit points.\rLevel 11: 3d6 additional hit points.\rLevel 16: 4d6 additional hit points.\rLevel 21: 5d6 additional hit points.\rLevel 26: 6d6 additional hit points.",
+       "target": "You or one ally in the burst",
+       "range": "Close burst 5 (10 at 11th level, 15 at 21st level)"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_13213",
+      "name": "Heroic Effort",
+      "action": "none",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [],
+      "kind": "utility",
+      "area": {
+       "kind": "personal"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "self"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "attack",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       },
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "save",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       }
+      ],
+      "trigger": {
+       "when": "saveFailed",
+       "who": "self",
+       "then": {
+        "effects": [
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "attack",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         },
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "save",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         }
+        ]
+       },
+       "actionCost": "none",
+       "label": "Heroic Effort"
+      },
+      "className": "id_fmp_race_7",
+      "text": {
+       "effect": "You gain a +4 racial bonus to the attack roll or the saving throw.",
+       "trigger": "You miss with an attack or fail a saving throw.",
+       "range": "Personal"
+      }
+     },
+     {
+      "id": "synth-mba",
+      "name": "Melee Basic Attack",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 2,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8+2",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "basic": "melee",
+      "chargeable": true,
+      "synthesized": true,
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     }
+    ],
+    "modifiers": [
+     {
+      "id": "cf:Healer's Lore:healing",
+      "source": "Healer's Lore",
+      "applies": "healing",
+      "type": "untyped",
+      "value": 4,
+      "predicate": {
+       "kind": "and",
+       "all": [
+        {
+         "kind": "keyword",
+         "any": [
+          "healing"
+         ]
+        },
+        {
+         "kind": "power.class",
+         "any": [
+          "cleric"
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "weapon": null,
+    "offHand": null,
+    "implement": null,
+    "implementResolved": true
+   },
+   "sheetPowerNames": [
+    "Astral Seal",
+    "Blessing of Battle",
+    "Divine Glow",
+    "Beacon of Hope",
+    "Healing Word",
+    "Heroic Effort",
+    "Melee Basic Attack"
+   ],
+   "powerIndex": [
+    {
+     "id": "a7aac1bd-cd61-43f5-8494-18d71d8d18a9",
+     "name": "Astral Seal",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "ranged",
+      "range": 5
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "d8e0931f-c79d-437c-9bba-c6bd7d0cd96c",
+     "name": "Blessing of Battle",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "939da719-1d38-4a80-a2fb-99989dee60b0",
+     "name": "Divine Glow",
+     "action": "standard",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "closeBlast",
+      "size": 3
+     },
+     "targets": {
+      "count": "each",
+      "filter": "enemy",
+      "text": "Each enemy in the blast"
+     },
+     "basic": null
+    },
+    {
+     "id": "9cba24c8-00f9-43ef-b5e2-3b251394c8b2",
+     "name": "Beacon of Hope",
+     "action": "standard",
+     "usage": {
+      "kind": "daily"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "closeBurst",
+      "size": 3
+     },
+     "targets": {
+      "count": "each",
+      "filter": "enemy",
+      "text": "Each enemy in the burst"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_1455",
+     "name": "Healing Word",
+     "action": "minor",
+     "usage": {
+      "kind": "encounter",
+      "uses": 2
+     },
+     "kind": "feature",
+     "area": {
+      "kind": "closeBurst",
+      "size": 5
+     },
+     "targets": {
+      "count": "one",
+      "filter": "allyOrSelf",
+      "text": "You or one ally in the burst"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_13213",
+     "name": "Heroic Effort",
+     "action": "none",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "personal"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "self"
+     },
+     "basic": null
+    },
+    {
+     "id": "synth-mba",
+     "name": "Melee Basic Attack",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": "melee"
+    }
+   ],
+   "features": [],
+   "notAutomated": [
+    "Until the end of the encounter, whenever you restore hit points with a healing power, the recipient regains +5 additional hit points",
+    "Healer's Lore: RAW applies only when the power lets the recipient SPEND A HEALING SURGE; the modifier adds Wisdom to any cleric healing-keyword heal, surge or not."
+   ],
+   "warnings": []
+  },
+  {
+   "seatId": "rogue",
+   "fixtureId": "human-rogue-1",
+   "family": "Rogue",
+   "className": "Rogue",
+   "setup": {
+    "kind": "pc",
+    "id": "rogue",
+    "name": "rogue",
+    "side": "party",
+    "controller": "host",
+    "pos": {
+     "x": 6,
+     "y": 6,
+     "elev": 0
+    },
+    "roomId": null,
+    "characterId": "human-rogue-1",
+    "level": 1,
+    "role": "striker",
+    "className": "Rogue",
+    "size": "medium",
+    "maxHp": 28,
+    "surges": 6,
+    "surgeValue": 7,
+    "speed": 6,
+    "abilities": {
+     "str": 12,
+     "con": 11,
+     "dex": 18,
+     "int": 10,
+     "wis": 13,
+     "cha": 14
+    },
+    "defenses": {
+     "ac": 14,
+     "fort": 12,
+     "ref": 17,
+     "will": 13
+    },
+    "saveBonus": 0,
+    "initiativeBonus": 4,
+    "skills": {
+     "Acrobatics": 9,
+     "Arcana": 0,
+     "Athletics": 1,
+     "Bluff": 7,
+     "Diplomacy": 2,
+     "Dungeoneering": 1,
+     "Endurance": 0,
+     "Heal": 1,
+     "History": 0,
+     "Insight": 6,
+     "Intimidate": 2,
+     "Nature": 1,
+     "Perception": 6,
+     "Religion": 0,
+     "Stealth": 9,
+     "Streetwise": 7,
+     "Thievery": 9
+    },
+    "perception": 6,
+    "actionPoints": 1,
+    "powers": [
+     {
+      "id": "fd5af0ab-579e-4fd2-b0ba-ec26195a5f91",
+      "name": "Sly Flourish",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "weaponDice": 1,
+         "ability": "dex",
+         "flat": 2,
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "requirement": "You must be wielding a crossbow, a light blade, or a sling.",
+      "requires": {
+       "kind": "or",
+       "any": [
+        {
+         "kind": "self.wielding",
+         "what": "crossbow"
+        },
+        {
+         "kind": "self.wielding",
+         "what": "lightBlade"
+        },
+        {
+         "kind": "self.wielding",
+         "what": "sling"
+        }
+       ]
+      },
+      "className": "rogue",
+      "text": {
+       "attack": "Dexterity vs. AC",
+       "hit": "1[W] + Dexterity modifier + Charisma modifier damage.\rIncrease damage to 2[W] + Dexterity modifier + Charisma modifier at 21st level.",
+       "target": "One creature",
+       "range": "Melee or Ranged weapon"
+      }
+     },
+     {
+      "id": "d1de17f7-5bc4-4cf2-b8b4-d49ee951a025",
+      "name": "Deft Strike",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "weaponDice": 1,
+         "ability": "dex",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "requirement": "You must be wielding a crossbow, a light blade, or a sling.",
+      "requires": {
+       "kind": "or",
+       "any": [
+        {
+         "kind": "self.wielding",
+         "what": "crossbow"
+        },
+        {
+         "kind": "self.wielding",
+         "what": "lightBlade"
+        },
+        {
+         "kind": "self.wielding",
+         "what": "sling"
+        }
+       ]
+      },
+      "before": [
+       {
+        "kind": "move",
+        "squares": 2,
+        "who": "self",
+        "timing": "before"
+       }
+      ],
+      "className": "rogue",
+      "special": "Before the attack, you can move up to 2 squares.",
+      "text": {
+       "attack": "Dexterity vs. AC",
+       "hit": "1[W] + Dexterity modifier damage.\rLevel 21: 2[W] + Dexterity modifier damage.",
+       "target": "One creature",
+       "range": "Melee or Ranged weapon"
+      }
+     },
+     {
+      "id": "11c5b8e0-2aaa-4e0d-9779-f4694e8beff8",
+      "name": "Dazing Strike",
+      "action": "standard",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d6+4",
+         "type": []
+        }
+       },
+       {
+        "kind": "condition",
+        "condition": "dazed",
+        "duration": "eont",
+        "who": "target"
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "requirement": "You must be wielding a light blade.",
+      "requires": {
+       "kind": "self.wielding",
+       "what": "lightBlade"
+      },
+      "className": "rogue",
+      "text": {
+       "attack": "Dexterity vs. AC",
+       "hit": "1[W] + Dexterity modifier damage, and the target is dazed until the end of your next turn.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     },
+     {
+      "id": "5a69006d-8cd1-4e7d-ace8-53f8539a325e",
+      "name": "Blinding Barrage",
+      "action": "standard",
+      "usage": {
+       "kind": "daily"
+      },
+      "keywords": [
+       "martial",
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "closeBlast",
+       "size": 3
+      },
+      "targets": {
+       "count": "each",
+       "filter": "enemy",
+       "text": "Each enemy you can see in the blast"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 7,
+       "kind": "close",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "ability": "dex",
+         "type": []
+        }
+       },
+       {
+        "kind": "condition",
+        "condition": "blinded",
+        "duration": "eont",
+        "who": "target"
+       }
+      ],
+      "miss": [
+       {
+        "kind": "damage",
+        "damage": {
+         "ability": "dex",
+         "type": [],
+         "auto": true
+        }
+       }
+      ],
+      "effect": [],
+      "requirement": "You must be wielding a crossbow, a light thrown weapon, or a sling.",
+      "requires": {
+       "kind": "manual",
+       "label": "You must be wielding a crossbow, a light thrown weapon, or a sling."
+      },
+      "className": "rogue",
+      "text": {
+       "attack": "Dexterity vs. AC",
+       "hit": "Dexterity modifier damage, and the target is blinded until the end of your next turn.",
+       "miss": "Dexterity modifier damage.",
+       "target": "Each enemy you can see in the blast",
+       "range": "Close blast 3"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_13213",
+      "name": "Heroic Effort",
+      "action": "none",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [],
+      "kind": "utility",
+      "area": {
+       "kind": "personal"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "self"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "attack",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       },
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "save",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       }
+      ],
+      "trigger": {
+       "when": "saveFailed",
+       "who": "self",
+       "then": {
+        "effects": [
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "attack",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         },
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "save",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         }
+        ]
+       },
+       "actionCost": "none",
+       "label": "Heroic Effort"
+      },
+      "className": "id_fmp_race_7",
+      "text": {
+       "effect": "You gain a +4 racial bonus to the attack roll or the saving throw.",
+       "trigger": "You miss with an attack or fail a saving throw.",
+       "range": "Personal"
+      }
+     },
+     {
+      "id": "synth-mba",
+      "name": "Melee Basic Attack",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": 4,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d6+1",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "basic": "melee",
+      "chargeable": true,
+      "synthesized": true,
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     }
+    ],
+    "triggers": [
+     {
+      "when": "hit",
+      "filter": {
+       "requiresCA": true,
+       "weaponOnly": true,
+       "weaponGroups": [
+        "light blade",
+        "sling"
+       ],
+       "weaponName": [
+        "hand crossbow",
+        "shortbow"
+       ],
+       "oncePerTurn": true
+      },
+      "then": {
+       "extraDamage": {
+        "dice": "2d6"
+       }
+      },
+      "actionCost": "none",
+      "auto": true,
+      "label": "Sneak Attack",
+      "feature": "sneakAttack"
+     }
+    ],
+    "features": [
+     "firstStrike",
+     "sneakAttack"
+    ],
+    "modifiers": [
+     {
+      "id": "cf:Rogue Weapon Talent:attack",
+      "source": "Rogue Weapon Talent",
+      "applies": "attack",
+      "type": "untyped",
+      "value": 1,
+      "predicate": {
+       "kind": "manual",
+       "label": "wielding a dagger"
+      }
+     },
+     {
+      "id": "cf:Rogue Weapon Talent:damageDie",
+      "source": "Rogue Weapon Talent",
+      "applies": "damageDie",
+      "type": "untyped",
+      "value": 6,
+      "predicate": {
+       "kind": "self.wielding",
+       "what": "shuriken"
+      }
+     },
+     {
+      "source": "Artful Dodger",
+      "applies": "defense",
+      "type": "untyped",
+      "value": 2,
+      "predicate": {
+       "kind": "always"
+      },
+      "defenses": [
+       "ac"
+      ],
+      "against": {
+       "opportunity": true
+      }
+     },
+     {
+      "id": "rider:0:attack",
+      "source": "Rogue Weapon Talent",
+      "applies": "attack",
+      "type": "untyped",
+      "value": 1,
+      "predicate": {
+       "kind": "or",
+       "any": [
+        {
+         "kind": "and",
+         "all": [
+          {
+           "kind": "keyword",
+           "any": [
+            "weapon"
+           ]
+          },
+          {
+           "kind": "keyword",
+           "any": [
+            "dagger"
+           ]
+          }
+         ]
+        },
+        {
+         "kind": "and",
+         "all": [
+          {
+           "kind": "keyword",
+           "any": [
+            "weapon"
+           ]
+          },
+          {
+           "kind": "keyword",
+           "any": [
+            "weapon"
+           ]
+          },
+          {
+           "kind": "keyword",
+           "any": [
+            "dagger"
+           ]
+          }
+         ]
+        },
+        {
+         "kind": "and",
+         "all": [
+          {
+           "kind": "keyword",
+           "any": [
+            "implement"
+           ]
+          },
+          {
+           "kind": "keyword",
+           "any": [
+            "weapon"
+           ]
+          },
+          {
+           "kind": "keyword",
+           "any": [
+            "dagger"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "weapon": {
+     "name": "Short sword",
+     "dieExpr": "1d6",
+     "groups": [
+      "light blade"
+     ],
+     "reach": 1,
+     "ranged": null,
+     "properties": [
+      "off-hand"
+     ],
+     "offHand": true,
+     "enhancement": 0
+    },
+    "offHand": null,
+    "implement": null,
+    "implementResolved": true,
+    "armorType": "none"
+   },
+   "sheetPowerNames": [
+    "Sly Flourish",
+    "Deft Strike",
+    "Dazing Strike",
+    "Blinding Barrage",
+    "Heroic Effort",
+    "Melee Basic Attack"
+   ],
+   "powerIndex": [
+    {
+     "id": "fd5af0ab-579e-4fd2-b0ba-ec26195a5f91",
+     "name": "Sly Flourish",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "d1de17f7-5bc4-4cf2-b8b4-d49ee951a025",
+     "name": "Deft Strike",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "11c5b8e0-2aaa-4e0d-9779-f4694e8beff8",
+     "name": "Dazing Strike",
+     "action": "standard",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "5a69006d-8cd1-4e7d-ace8-53f8539a325e",
+     "name": "Blinding Barrage",
+     "action": "standard",
+     "usage": {
+      "kind": "daily"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "closeBlast",
+      "size": 3
+     },
+     "targets": {
+      "count": "each",
+      "filter": "enemy",
+      "text": "Each enemy you can see in the blast"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_13213",
+     "name": "Heroic Effort",
+     "action": "none",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "personal"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "self"
+     },
+     "basic": null
+    },
+    {
+     "id": "synth-mba",
+     "name": "Melee Basic Attack",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": "melee"
+    }
+   ],
+   "features": [
+    {},
+    {}
+   ],
+   "notAutomated": [
+    "Rogue Weapon Talent: \"+1 with daggers\" is a manual leaf — weaponGroup matches \"light blade\", not the individual weapon (the CB stamp also grants it for a kukri and a parrying dagger)."
+   ],
+   "warnings": []
+  },
+  {
+   "seatId": "wizard",
+   "fixtureId": "human-wizard-1",
+   "family": "Wizard",
+   "className": "Wizard",
+   "setup": {
+    "kind": "pc",
+    "id": "wizard",
+    "name": "wizard",
+    "side": "party",
+    "controller": "host",
+    "pos": {
+     "x": 4,
+     "y": 7,
+     "elev": 0
+    },
+    "roomId": null,
+    "characterId": "human-wizard-1",
+    "level": 1,
+    "role": "controller",
+    "className": "Wizard",
+    "size": "medium",
+    "maxHp": 28,
+    "surges": 7,
+    "surgeValue": 7,
+    "speed": 6,
+    "abilities": {
+     "str": 8,
+     "con": 13,
+     "dex": 12,
+     "int": 18,
+     "wis": 14,
+     "cha": 11
+    },
+    "defenses": {
+     "ac": 14,
+     "fort": 12,
+     "ref": 15,
+     "will": 15
+    },
+    "saveBonus": 0,
+    "initiativeBonus": 1,
+    "skills": {
+     "Acrobatics": 1,
+     "Arcana": 9,
+     "Athletics": -1,
+     "Bluff": 0,
+     "Diplomacy": 0,
+     "Dungeoneering": 7,
+     "Endurance": 1,
+     "Heal": 2,
+     "History": 9,
+     "Insight": 7,
+     "Intimidate": 0,
+     "Nature": 2,
+     "Perception": 2,
+     "Religion": 9,
+     "Stealth": 1,
+     "Streetwise": 0,
+     "Thievery": 1
+    },
+    "perception": 2,
+    "actionPoints": 1,
+    "powers": [
+     {
+      "id": "bcfd28eb-2116-42cc-8dcc-16b516ad25db",
+      "name": "Arc Lightning",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "arcane",
+       "evocation",
+       "implement",
+       "lightning"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "ranged",
+       "range": 20
+      },
+      "targets": {
+       "count": "two",
+       "filter": "creature",
+       "text": "One or two creatures"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "ranged",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d6+4",
+         "type": [
+          "lightning"
+         ]
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "className": "wizard",
+      "text": {
+       "attack": "Intelligence vs. Reflex",
+       "hit": "1d6 + Intelligence modifier lightning damage.\rLevel 21: 2d6 + Intelligence modifier lightning damage.",
+       "target": "One or two creatures",
+       "range": "Ranged 20"
+      }
+     },
+     {
+      "id": "d3fecc5b-2b21-4044-ad57-5ab4e694b419",
+      "name": "Cloud of Daggers",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "arcane",
+       "evocation",
+       "force",
+       "implement",
+       "zone"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "areaBurst",
+       "size": 1,
+       "within": 10
+      },
+      "targets": {
+       "count": "each",
+       "filter": "creature",
+       "text": "Each creature in square"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "area",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d6+4",
+         "type": [
+          "force"
+         ]
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "zone",
+        "shape": {
+         "kind": "areaBurst",
+         "size": 1,
+         "within": 10
+        },
+        "effects": {
+         "onEnter": [
+          {
+           "kind": "damage",
+           "damage": {
+            "dice": "2",
+            "type": [
+             "force"
+            ],
+            "auto": true
+           }
+          }
+         ],
+         "onStartTurn": [
+          {
+           "kind": "damage",
+           "damage": {
+            "dice": "2",
+            "type": [
+             "force"
+            ],
+            "auto": true
+           }
+          }
+         ],
+         "filter": "creature"
+        },
+        "duration": "eont",
+        "label": "Cloud of Daggers"
+       }
+      ],
+      "oncePerTurn": true,
+      "className": "wizard",
+      "notAutomated": [
+       "The power's area becomes a zone that lasts until the end of your next turn or until you end it as a minor action"
+      ],
+      "text": {
+       "attack": "Intelligence vs. Reflex",
+       "hit": "1d6 + Intelligence modifier force damage.\rIncrease damage to 2d6 + Intelligence modifier at 21st level.",
+       "effect": "The power's area becomes a zone that lasts until the end of your next turn or until you end it as a minor action. Any creature that enters the zone or starts its turn there takes force damage equal to your Wisdom modifier (minimum 1). A creature can take this damage only once per turn.",
+       "target": "Each creature in square",
+       "range": "Area 1 square within 10 squares"
+      }
+     },
+     {
+      "id": "07403f22-80f4-45e6-9fb6-d106abf5604a",
+      "name": "Burning Hands",
+      "action": "standard",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [
+       "arcane",
+       "evocation",
+       "fire",
+       "implement"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "closeBlast",
+       "size": 5
+      },
+      "targets": {
+       "count": "each",
+       "filter": "creature",
+       "text": "Each creature in the blast"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "close",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "2d6+4",
+         "type": [
+          "fire"
+         ],
+         "halfOnMiss": true
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "className": "wizard",
+      "text": {
+       "attack": "Intelligence vs. Reflex",
+       "hit": "2d6 + Intelligence modifier fire damage.",
+       "miss": "Half damage.",
+       "target": "Each creature in the blast",
+       "range": "Close blast 5"
+      }
+     },
+     {
+      "id": "0bb6d4cf-f312-42aa-9825-643e4489f305",
+      "name": "Flaming Sphere",
+      "action": "standard",
+      "usage": {
+       "kind": "daily"
+      },
+      "keywords": [
+       "arcane",
+       "conjuration",
+       "evocation",
+       "fire",
+       "implement"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "ranged",
+       "range": 1,
+       "origin": "conjuration"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature adjacent to the flaming sphere"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "ranged",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "2d6+4",
+         "type": [
+          "fire"
+         ]
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "before": [
+       {
+        "kind": "conjure",
+        "label": "Flaming Sphere",
+        "placement": {
+         "range": 10,
+         "unoccupied": true
+        },
+        "duration": "sustainMinor",
+        "move": {
+         "squares": 6,
+         "cost": "move"
+        },
+        "aura": {
+         "radius": 1,
+         "effects": {
+          "onStartTurn": [
+           {
+            "kind": "damage",
+            "damage": {
+             "dice": "1d4",
+             "ability": "int",
+             "type": [
+              "fire"
+             ],
+             "auto": true
+            }
+           }
+          ],
+          "filter": "creature"
+         }
+        },
+        "blocks": "all",
+        "attack": {
+         "id": "0bb6d4cf-f312-42aa-9825-643e4489f305-conjuration-attack",
+         "name": "Flaming Sphere (conjuration attack)",
+         "action": "standard",
+         "usage": {
+          "kind": "atWill"
+         },
+         "keywords": [
+          "arcane",
+          "conjuration",
+          "evocation",
+          "fire",
+          "implement"
+         ],
+         "kind": "attack",
+         "area": {
+          "kind": "ranged",
+          "range": 1,
+          "origin": "conjuration"
+         },
+         "targets": {
+          "count": "one",
+          "filter": "creature",
+          "text": "One creature adjacent to the flaming sphere"
+         },
+         "attack": {
+          "vs": "ref",
+          "bonus": 4,
+          "kind": "ranged",
+          "implement": true
+         },
+         "hit": [
+          {
+           "kind": "damage",
+           "damage": {
+            "dice": "2d6+4",
+            "type": [
+             "fire"
+            ]
+           }
+          }
+         ],
+         "miss": [],
+         "effect": [],
+         "text": {
+          "attack": "Intelligence vs. Reflex",
+          "hit": "2d6 + Intelligence modifier fire damage.",
+          "target": "One creature adjacent to the flaming sphere",
+          "range": "Ranged 10"
+         }
+        }
+       }
+      ],
+      "className": "wizard",
+      "text": {
+       "attack": "Intelligence vs. Reflex",
+       "hit": "2d6 + Intelligence modifier fire damage.",
+       "effect": "You conjure a Medium flaming sphere in an unoccupied square within range. The sphere occupies its square, and it lasts until the end of your next turn. Any creature that starts its turn adjacent to the sphere takes 1d4 + Intelligence modifier fire damage. As a move action, you can move the sphere up to 6 squares.\rWhen the sphere appears, it immediately makes the following attack. While the sphere persists, you can use a standard action to command it to make the attack.",
+       "target": "One creature adjacent to the flaming sphere",
+       "range": "Ranged 10"
+      }
+     },
+     {
+      "id": "42e9befb-27c6-4c2d-9e5e-b7247fc67b2a",
+      "name": "Acid Arrow",
+      "action": "standard",
+      "usage": {
+       "kind": "daily"
+      },
+      "keywords": [
+       "acid",
+       "arcane",
+       "evocation",
+       "implement"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "ranged",
+       "range": 20
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature"
+      },
+      "attack": {
+       "vs": "ref",
+       "bonus": 4,
+       "kind": "ranged",
+       "implement": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "2d8+4",
+         "type": [
+          "acid"
+         ],
+         "halfOnMiss": true
+        }
+       },
+       {
+        "kind": "ongoing",
+        "amount": 5,
+        "type": "acid",
+        "who": "target"
+       }
+      ],
+      "miss": [
+       {
+        "kind": "ongoing",
+        "amount": 2,
+        "type": "acid",
+        "who": "target"
+       }
+      ],
+      "effect": [],
+      "secondary": {
+       "id": "42e9befb-27c6-4c2d-9e5e-b7247fc67b2a-secondary",
+       "name": "Acid Arrow (secondary)",
+       "action": "none",
+       "usage": {
+        "kind": "atWill"
+       },
+       "keywords": [
+        "acid",
+        "arcane",
+        "evocation",
+        "implement"
+       ],
+       "kind": "attack",
+       "area": {
+        "kind": "areaBurst",
+        "size": 1,
+        "within": 10
+       },
+       "targets": {
+        "count": "each",
+        "filter": "enemy",
+        "text": "Each enemy other than the primary target",
+        "exclude": "primaryTarget"
+       },
+       "attack": {
+        "vs": "ref",
+        "bonus": 4,
+        "kind": "area",
+        "implement": true
+       },
+       "hit": [
+        {
+         "kind": "damage",
+         "damage": {
+          "dice": "1d8",
+          "ability": "int",
+          "type": [
+           "acid"
+          ]
+         }
+        },
+        {
+         "kind": "ongoing",
+         "amount": 5,
+         "type": "acid",
+         "who": "target"
+        }
+       ],
+       "miss": [],
+       "effect": [],
+       "text": {
+        "attack": "Intelligence vs. Reflex",
+        "hit": "1d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends)."
+       }
+      },
+      "secondaryAlways": true,
+      "className": "wizard",
+      "notAutomated": [
+       "secondary attack: the burst is centered on the primary target square (Area burst 1 centered on the primary target)",
+       "to primary target"
+      ],
+      "text": {
+       "attack": "Intelligence vs. Reflex",
+       "hit": "2d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends).",
+       "miss": "Half damage, and ongoing 2 acid damage to primary target (save ends).",
+       "effect": "Make a secondary attack.",
+       "range": "Ranged 20"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_13213",
+      "name": "Heroic Effort",
+      "action": "none",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [],
+      "kind": "utility",
+      "area": {
+       "kind": "personal"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "self"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "attack",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       },
+       {
+        "kind": "modifier",
+        "modifier": {
+         "source": "Heroic Effort",
+         "applies": "save",
+         "type": "racial",
+         "value": 4
+        },
+        "duration": "thisTurn",
+        "who": "self",
+        "oneUse": true
+       }
+      ],
+      "trigger": {
+       "when": "saveFailed",
+       "who": "self",
+       "then": {
+        "effects": [
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "attack",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         },
+         {
+          "kind": "modifier",
+          "modifier": {
+           "source": "Heroic Effort",
+           "applies": "save",
+           "type": "racial",
+           "value": 4
+          },
+          "duration": "thisTurn",
+          "who": "self",
+          "oneUse": true
+         }
+        ]
+       },
+       "actionCost": "none",
+       "label": "Heroic Effort"
+      },
+      "className": "id_fmp_race_7",
+      "text": {
+       "effect": "You gain a +4 racial bonus to the attack roll or the saving throw.",
+       "trigger": "You miss with an attack or fail a saving throw.",
+       "range": "Personal"
+      }
+     },
+     {
+      "id": "ID_FMP_POWER_5594",
+      "name": "Orb of Imposition",
+      "action": "free",
+      "usage": {
+       "kind": "encounter"
+      },
+      "keywords": [
+       "implement"
+      ],
+      "kind": "utility",
+      "area": {
+       "kind": "personal"
+      },
+      "targets": {
+       "count": "one",
+       "filter": "self"
+      },
+      "hit": [],
+      "miss": [],
+      "effect": [
+       {
+        "kind": "saveModifier",
+        "value": -2,
+        "once": true,
+        "who": "target"
+       }
+      ],
+      "requirement": "You must wield an orb to use this ability.",
+      "requires": {
+       "kind": "manual",
+       "label": "You must wield an orb to use this ability."
+      },
+      "notAutomated": [
+       "On your turn, you can use your orb to gain one of the following two effects",
+       "You can designate one creature you have cast a wizard spell upon that has an effect that lasts until the subject succeeds on a saving throw",
+       "Alternatively, you can choose to extend the duration of an effect created by a wizard at-will spell (such as cloud of daggers or ray of frost) that would otherwise end at the end of your current turn",
+       "The effect instead ends at the end of your next turn"
+      ],
+      "text": {
+       "effect": "On your turn, you can use your orb to gain one of the following two effects.\rYou can designate one creature you have cast a wizard spell upon that has an effect that lasts until the subject succeeds on a saving throw. That creature takes a penalty to its next saving throw against that effect equal to your Wisdom modifier.\rAlternatively, you can choose to extend the duration of an effect created by a wizard at-will spell (such as cloud of daggers or ray of frost) that would otherwise end at the end of your current turn. The effect instead ends at the end of your next turn."
+      }
+     },
+     {
+      "id": "synth-mba",
+      "name": "Melee Basic Attack",
+      "action": "standard",
+      "usage": {
+       "kind": "atWill"
+      },
+      "keywords": [
+       "weapon"
+      ],
+      "kind": "attack",
+      "area": {
+       "kind": "melee",
+       "reach": 1,
+       "weapon": true
+      },
+      "targets": {
+       "count": "one",
+       "filter": "creature",
+       "text": "One creature"
+      },
+      "attack": {
+       "vs": "ac",
+       "bonus": -1,
+       "kind": "melee",
+       "weapon": true
+      },
+      "hit": [
+       {
+        "kind": "damage",
+        "damage": {
+         "dice": "1d8-1",
+         "type": []
+        }
+       }
+      ],
+      "miss": [],
+      "effect": [],
+      "basic": "melee",
+      "chargeable": true,
+      "synthesized": true,
+      "text": {
+       "attack": "Strength vs. AC",
+       "hit": "1[W] + Strength modifier damage.",
+       "target": "One creature",
+       "range": "Melee weapon"
+      }
+     }
+    ],
+    "weapon": null,
+    "offHand": null,
+    "implement": null,
+    "implementResolved": true
+   },
+   "sheetPowerNames": [
+    "Arc Lightning",
+    "Cloud of Daggers",
+    "Burning Hands",
+    "Flaming Sphere",
+    "Acid Arrow",
+    "Heroic Effort",
+    "Orb of Imposition",
+    "Melee Basic Attack"
+   ],
+   "powerIndex": [
+    {
+     "id": "bcfd28eb-2116-42cc-8dcc-16b516ad25db",
+     "name": "Arc Lightning",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "ranged",
+      "range": 20
+     },
+     "targets": {
+      "count": "two",
+      "filter": "creature",
+      "text": "One or two creatures"
+     },
+     "basic": null
+    },
+    {
+     "id": "d3fecc5b-2b21-4044-ad57-5ab4e694b419",
+     "name": "Cloud of Daggers",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "areaBurst",
+      "size": 1,
+      "within": 10
+     },
+     "targets": {
+      "count": "each",
+      "filter": "creature",
+      "text": "Each creature in square"
+     },
+     "basic": null
+    },
+    {
+     "id": "07403f22-80f4-45e6-9fb6-d106abf5604a",
+     "name": "Burning Hands",
+     "action": "standard",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "closeBlast",
+      "size": 5
+     },
+     "targets": {
+      "count": "each",
+      "filter": "creature",
+      "text": "Each creature in the blast"
+     },
+     "basic": null
+    },
+    {
+     "id": "0bb6d4cf-f312-42aa-9825-643e4489f305",
+     "name": "Flaming Sphere",
+     "action": "standard",
+     "usage": {
+      "kind": "daily"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "ranged",
+      "range": 1,
+      "origin": "conjuration"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature adjacent to the flaming sphere"
+     },
+     "basic": null
+    },
+    {
+     "id": "42e9befb-27c6-4c2d-9e5e-b7247fc67b2a",
+     "name": "Acid Arrow",
+     "action": "standard",
+     "usage": {
+      "kind": "daily"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "ranged",
+      "range": 20
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_13213",
+     "name": "Heroic Effort",
+     "action": "none",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "personal"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "self"
+     },
+     "basic": null
+    },
+    {
+     "id": "ID_FMP_POWER_5594",
+     "name": "Orb of Imposition",
+     "action": "free",
+     "usage": {
+      "kind": "encounter"
+     },
+     "kind": "utility",
+     "area": {
+      "kind": "personal"
+     },
+     "targets": {
+      "count": "one",
+      "filter": "self"
+     },
+     "basic": null
+    },
+    {
+     "id": "synth-mba",
+     "name": "Melee Basic Attack",
+     "action": "standard",
+     "usage": {
+      "kind": "atWill"
+     },
+     "kind": "attack",
+     "area": {
+      "kind": "melee",
+      "reach": 1,
+      "weapon": true
+     },
+     "targets": {
+      "count": "one",
+      "filter": "creature",
+      "text": "One creature"
+     },
+     "basic": "melee"
+    }
+   ],
+   "features": [],
+   "notAutomated": [
+    "The power's area becomes a zone that lasts until the end of your next turn or until you end it as a minor action",
+    "secondary attack: the burst is centered on the primary target square (Area burst 1 centered on the primary target)",
+    "to primary target",
+    "On your turn, you can use your orb to gain one of the following two effects",
+    "You can designate one creature you have cast a wizard spell upon that has an effect that lasts until the subject succeeds on a saving throw",
+    "The effect instead ends at the end of your next turn"
+   ],
+   "warnings": []
+  }
+ ]
+}

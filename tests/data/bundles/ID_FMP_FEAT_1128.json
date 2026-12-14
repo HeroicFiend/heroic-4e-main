@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_1128","name":"Eladrin Sword Wizardry","elementType":"Feat","rules":[{"tag":"modify","attrs":{"name":"Longsword","type":"Weapon","Field":"_ImplementForPower","value":"ID_FMP_CLASS_9"}},{"tag":"modify","attrs":{"name":"Longsword","type":"Weapon","Field":"_PowerstatKeywords","list-addition":"wand implement?ID_FMP_CLASS_9"}}]}]}

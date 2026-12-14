@@ -1,0 +1,12 @@
+{
+  "description": "Level 1 Human Hybrid Fighter / Hybrid Warlord — martial/martial pairing. Locks correct hybrid half-point math as of 2026-07-07 (WotC stores halves as '+N and a half': Fighter 15 HP → +7 half-point = 7.5, Warlord 12 → +6 exact): hpBase 13 = floor(7.5+6), hpPerLevel 5 = floor(3+2.5), surges 8 = 4.5+3.5. The old snapshot's 9/4/3 came from halving the already-halved values (statadd half-point bug). hybridClassName = 'Fighter|Warlord'.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_INTERNAL_CLASS_HYBRID",
+  "choiceBundleIds": [
+    "ID_FMP_HYBRID_CLASS_353",
+    "ID_FMP_HYBRID_CLASS_359"
+  ],
+  "featIds": [],
+  "abilities": {}
+}

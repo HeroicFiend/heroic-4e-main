@@ -1,0 +1,15 @@
+{
+  "name": "@heroic4e/importer",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@heroic4e/shared": "file:../shared",
+    "@heroic4e/db": "file:../db",
+    "pg": "^8.13.0",
+    "sax": "^1.4.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.0",
+    "@types/sax": "^1.2.7"
+  }
+}

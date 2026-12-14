@@ -1,0 +1,103 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_PARAGON_PATH_29",
+   "name": "Battle Mage",
+   "elementType": "Paragon Path",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_456",
+      "type": "Class Feature",
+      "Level": "16"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_505",
+      "type": "Class Feature",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_684",
+      "type": "Class Feature",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1613",
+      "type": "Power",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1614",
+      "type": "Power",
+      "Level": "12"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1615",
+      "type": "Power",
+      "Level": "20"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_456",
+   "name": "Battle Edge",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_505",
+   "name": "Arcane Riposte",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_684",
+   "name": "Battle Mage Action",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Action Point",
+      "value": "Battle Mage Action:When you spend an action point to take an extra action, you also gain a +4 bonus to attack rolls until the start of your next turn."
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_1613",
+   "name": "Forceful Retort",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_1614",
+   "name": "Arcane Rejuvenation",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_1615",
+   "name": "Closing Spell",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

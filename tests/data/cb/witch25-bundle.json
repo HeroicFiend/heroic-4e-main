@@ -1,0 +1,1113 @@
+{
+ "ID_FMP_RACE_7": {
+  "internalId": "ID_FMP_RACE_7",
+  "name": "Human",
+  "elementType": "Race",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_GRANTS_HUMAN",
+     "type": "Grants"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Speed",
+     "value": "+6"
+    }
+   },
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "Average Height",
+     "value": "5' 6\"-6'2\""
+    }
+   },
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "Average Weight",
+     "value": "135-220 lb."
+    }
+   },
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "Size",
+     "value": "Medium"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Race Ability Bonus",
+     "number": "1"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Language",
+     "number": "1",
+     "Category": "Starting"
+    }
+   }
+  ]
+ },
+ "ID_INTERNAL_GRANTS_HUMAN": {
+  "internalId": "ID_INTERNAL_GRANTS_HUMAN",
+  "name": "Human",
+  "elementType": "Grants",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_SIZE_MEDIUM",
+     "type": "Size"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_VISION_NORMAL",
+     "type": "Vision"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_RACIAL_TRAIT_29",
+     "type": "Racial Trait"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_RACIAL_TRAIT_34",
+     "type": "Racial Trait"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_RACIAL_TRAIT_646",
+     "type": "Racial Trait"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_RACIAL_TRAIT_2966",
+     "type": "Racial Trait"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_LANGUAGE_1",
+     "type": "Language"
+    }
+   }
+  ]
+ },
+ "ID_FMP_LANGUAGE_1": {
+  "internalId": "ID_FMP_LANGUAGE_1",
+  "name": "Common",
+  "elementType": "Language",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Language Count",
+     "value": "+1"
+    }
+   }
+  ]
+ },
+ "ID_FMP_RACIAL_TRAIT_29": {
+  "internalId": "ID_FMP_RACIAL_TRAIT_29",
+  "name": "Bonus Feat",
+  "elementType": "Racial Trait",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Feat",
+     "number": "1"
+    }
+   }
+  ]
+ },
+ "ID_FMP_RACIAL_TRAIT_2966": {
+  "internalId": "ID_FMP_RACIAL_TRAIT_2966",
+  "name": "Human Power Selection",
+  "elementType": "Racial Trait",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Racial Trait",
+     "number": "1",
+     "Category": "Human Power Selection"
+    }
+   }
+  ]
+ },
+ "ID_FMP_RACIAL_TRAIT_34": {
+  "internalId": "ID_FMP_RACIAL_TRAIT_34",
+  "name": "Bonus Skill",
+  "elementType": "Racial Trait",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "$$CLASS",
+     "requires": "!Binder|Blackguard|Cavalier|Hexblade|Knight"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_821",
+     "requires": "Binder"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_813",
+     "requires": "Blackguard"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_784",
+     "requires": "Cavalier"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_793",
+     "requires": "Hexblade"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_713",
+     "requires": "Knight"
+    }
+   }
+  ]
+ },
+ "ID_FMP_RACIAL_TRAIT_646": {
+  "internalId": "ID_FMP_RACIAL_TRAIT_646",
+  "name": "Human Defense Bonuses",
+  "elementType": "Racial Trait",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Human Defense Bonuses",
+     "value": "+1"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Fortitude Defense",
+     "type": "Racial",
+     "value": "+Human Defense Bonuses"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Reflex Defense",
+     "type": "Racial",
+     "value": "+Human Defense Bonuses"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Will Defense",
+     "type": "Racial",
+     "value": "+Human Defense Bonuses"
+    }
+   }
+  ]
+ },
+ "ID_INTERNAL_SIZE_MEDIUM": {
+  "internalId": "ID_INTERNAL_SIZE_MEDIUM",
+  "name": "Medium",
+  "elementType": "Size",
+  "rules": []
+ },
+ "ID_INTERNAL_VISION_NORMAL": {
+  "internalId": "ID_INTERNAL_VISION_NORMAL",
+  "name": "Normal",
+  "elementType": "Vision",
+  "rules": []
+ },
+ "ID_FMP_CLASS_908": {
+  "internalId": "ID_FMP_CLASS_908",
+  "name": "Witch",
+  "elementType": "Class",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_GRANTS_WITCH",
+     "type": "Grants"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Power",
+     "number": "2",
+     "Category": "$$Class,at-will,1"
+    }
+   },
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "_CLASSNAME",
+     "value": "ID_FMP_CLASS_908"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "_LEVEL-ONE-HPS",
+     "value": "+10"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "_PER-LEVEL-HPS",
+     "value": "+4"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Healing Surges",
+     "value": "+6"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Will Defense Class Bonus",
+     "value": "+2"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Skill Training",
+     "number": "3",
+     "Category": "ID_FMP_CLASS_9"
+    }
+   }
+  ]
+ },
+ "ID_INTERNAL_GRANTS_WITCH": {
+  "internalId": "ID_INTERNAL_GRANTS_WITCH",
+  "name": "Witch",
+  "elementType": "Grants",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_COUNTSASCLASS_WIZARD",
+     "type": "CountsAsClass"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_ROLE_1",
+     "type": "Role"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_SOURCE_2",
+     "type": "Power Source"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)",
+     "type": "Proficiency"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)",
+     "type": "Proficiency"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)",
+     "type": "Proficiency"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_SKILL_TRAINING_ARCANA",
+     "type": "Skill Training"
+    }
+   },
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "PowersAsClass",
+     "value": "ID_FMP_CLASS_9"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER",
+     "type": "Internal"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER",
+     "type": "Internal"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_GRANTS_WITCH_IMPLEMENTS",
+     "type": "Grants"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4151",
+     "type": "Class Feature"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4148",
+     "type": "Class Feature"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4147",
+     "type": "Class Feature"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4145",
+     "type": "Class Feature"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_WITCH-13",
+     "type": "Class Feature",
+     "Level": "13"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_4145": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4145",
+  "name": "Witch's Familiar",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_FEAT_738",
+     "type": "Feat"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_4147": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4147",
+  "name": "Witch Cantrips",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_12731",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1217",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1225",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1227",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1930",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_13970",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_13971",
+     "type": "Power",
+     "Field": "Power Type",
+     "value": "Utility"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1217",
+     "type": "Power",
+     "Field": "Class",
+     "value": "ID_FMP_CLASS_9",
+     "requires": "ID_FMP_RACE_20"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1217",
+     "type": "Power",
+     "Field": "Power Usage",
+     "value": "At-Will",
+     "requires": "ID_FMP_RACE_20"
+    }
+   },
+   {
+    "tag": "modify",
+    "attrs": {
+     "name": "ID_FMP_POWER_1217",
+     "type": "Power",
+     "Field": "Action Type",
+     "value": "Standard Action",
+     "requires": "ID_FMP_RACE_20"
+    }
+   },
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Power",
+     "number": "3",
+     "Category": "ID_FMP_CLASS_FEATURE_2870"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_4148": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4148",
+  "name": "Moon Coven",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Class Feature",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_FEATURE_4148"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_4151": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4151",
+  "name": "Augury",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_15850",
+     "type": "Power"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_WITCH-13": {
+  "internalId": "ID_FMP_CLASS_FEATURE_WITCH-13",
+  "name": "Witch Encounter 13",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "name": "Witch Encounter 13",
+     "type": "Power",
+     "number": "1",
+     "Category": "$$CLASS,encounter,13"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_SOURCE_2": {
+  "internalId": "ID_FMP_POWER_SOURCE_2",
+  "name": "Arcane",
+  "elementType": "Power Source",
+  "rules": []
+ },
+ "ID_FMP_ROLE_1": {
+  "internalId": "ID_FMP_ROLE_1",
+  "name": "Controller",
+  "elementType": "Role",
+  "rules": []
+ },
+ "ID_INTERNAL_COUNTSASCLASS_WIZARD": {
+  "internalId": "ID_INTERNAL_COUNTSASCLASS_WIZARD",
+  "name": "Wizard",
+  "elementType": "CountsAsClass",
+  "rules": []
+ },
+ "ID_INTERNAL_GRANTS_WITCH_IMPLEMENTS": {
+  "internalId": "ID_INTERNAL_GRANTS_WITCH_IMPLEMENTS",
+  "name": "Witch Implements",
+  "elementType": "Grants",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(ORB)",
+     "type": "Proficiency"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(STAFF)",
+     "type": "Proficiency"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(WAND)",
+     "type": "Proficiency"
+    }
+   }
+  ]
+ },
+ "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER": {
+  "internalId": "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER",
+  "name": "No Level 13 Encounter Power",
+  "elementType": "Internal",
+  "rules": []
+ },
+ "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER": {
+  "internalId": "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER",
+  "name": "No Level 1 Encounter Power",
+  "elementType": "Internal",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)",
+  "name": "Armor Proficiency (Cloth)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)",
+  "name": "Weapon Proficiency (Dagger)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)",
+  "name": "Weapon Proficiency (Quarterstaff)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_INTERNAL_SKILL_TRAINING_ARCANA": {
+  "internalId": "ID_INTERNAL_SKILL_TRAINING_ARCANA",
+  "name": "Arcana",
+  "elementType": "Skill Training",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Arcana Trained",
+     "type": "trained",
+     "value": "+5"
+    }
+   }
+  ]
+ },
+ "ID_FMP_FEAT_738": {
+  "internalId": "ID_FMP_FEAT_738",
+  "name": "Arcane Familiar",
+  "elementType": "Feat",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Familiar",
+     "number": "1"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_15850": {
+  "internalId": "ID_FMP_POWER_15850",
+  "name": "Augury",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(ORB)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(ORB)",
+  "name": "Implement Proficiency (Orb)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(STAFF)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(STAFF)",
+  "name": "Implement Proficiency (Staff)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(WAND)": {
+  "internalId": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(WAND)",
+  "name": "Implement Proficiency (Wand)",
+  "elementType": "Proficiency",
+  "rules": []
+ },
+ "ID_FMP_PARAGON_PATH_351": {
+  "internalId": "ID_FMP_PARAGON_PATH_351",
+  "name": "Academy Master",
+  "elementType": "Paragon Path",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1519",
+     "type": "Class Feature",
+     "Level": "11"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1520",
+     "type": "Class Feature",
+     "Level": "11"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1521",
+     "type": "Class Feature",
+     "Level": "16"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_7430",
+     "type": "Power",
+     "Level": "11"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_7431",
+     "type": "Power",
+     "Level": "12"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_7432",
+     "type": "Power",
+     "Level": "20"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1519": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1519",
+  "name": "Educated Action",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "textstring",
+    "attrs": {
+     "name": "Action Point",
+     "value": "Educated Action:When you spend an action point to take an extra action, you can also reroll the next attack roll you make that misses before the end of your next turn."
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1520": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1520",
+  "name": "Arcane Underpinning",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Arcana Misc",
+     "value": "+2"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1521": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1521",
+  "name": "Fundamental Mastery",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Fundamental Mastery",
+     "value": "+3"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Fundamental Mastery",
+     "value": "+2",
+     "requires": "25 level"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "arcane,at-will:damage",
+     "value": "+Fundamental Mastery"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_7430": {
+  "internalId": "ID_FMP_POWER_7430",
+  "name": "Learned Boost",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_POWER_7431": {
+  "internalId": "ID_FMP_POWER_7431",
+  "name": "Refined Recall",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_POWER_7432": {
+  "internalId": "ID_FMP_POWER_7432",
+  "name": "Master's Surge",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_EPIC_DESTINY_336": {
+  "internalId": "ID_FMP_EPIC_DESTINY_336",
+  "name": "Archlich",
+  "elementType": "Epic Destiny",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1456",
+     "type": "Class Feature",
+     "Level": "21"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1454",
+     "type": "Class Feature",
+     "Level": "21"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1455",
+     "type": "Class Feature",
+     "Level": "21"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1457",
+     "type": "Class Feature",
+     "Level": "21"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1458",
+     "type": "Class Feature",
+     "Level": "24"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_1459",
+     "type": "Class Feature",
+     "Level": "30"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_6925",
+     "type": "Power",
+     "Level": "26"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1454": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1454",
+  "name": "Archlich Knowledge",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Intelligence",
+     "value": "+2"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1455": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1455",
+  "name": "Archlich Phylactery",
+  "elementType": "Class Feature",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_1456": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1456",
+  "name": "Shroud of Life and Death",
+  "elementType": "Class Feature",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_1457": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1457",
+  "name": "Lich Resistances",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "_lich resist",
+     "value": "+5"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "_lich resist",
+     "value": "+HALF-LEVEL"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "resist:necrotic",
+     "type": "resist",
+     "value": "+_lich resist"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "resist:poison",
+     "type": "resist",
+     "value": "+_lich resist"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_1458": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1458",
+  "name": "Mastery over Death",
+  "elementType": "Class Feature",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_1459": {
+  "internalId": "ID_FMP_CLASS_FEATURE_1459",
+  "name": "Essence of Undeath",
+  "elementType": "Class Feature",
+  "rules": []
+ },
+ "ID_FMP_POWER_6925": {
+  "internalId": "ID_FMP_POWER_6925",
+  "name": "Archlich Potency",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_RACIAL_TRAIT_356": {
+  "internalId": "ID_FMP_RACIAL_TRAIT_356",
+  "name": "Bonus At-Will Power",
+  "elementType": "Racial Trait",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "name": "Human Bonus At-Will",
+     "type": "Power",
+     "number": "1",
+     "Category": "$$CLASS,at-will,1"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_4149": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4149",
+  "name": "Dark Moon Coven",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_INTERNAL_SKILL_TRAINING_INTIMIDATE",
+     "type": "Skill Training"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_14542",
+     "type": "Power",
+     "Level": "1-12"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Intimidate Misc",
+     "value": "+2",
+     "requires": "5 level"
+    }
+   },
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Stealth Misc",
+     "value": "+2",
+     "requires": "5 level"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_14542": {
+  "internalId": "ID_FMP_POWER_14542",
+  "name": "Dread Presence",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_INTERNAL_SKILL_TRAINING_INTIMIDATE": {
+  "internalId": "ID_INTERNAL_SKILL_TRAINING_INTIMIDATE",
+  "name": "Intimidate",
+  "elementType": "Skill Training",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Intimidate Trained",
+     "type": "trained",
+     "value": "+5"
+    }
+   }
+  ]
+ },
+ "ID_INTERNAL_BACKGROUND_CHOICE_+2_TO_ACROBATICS": {
+  "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_+2_TO_ACROBATICS",
+  "name": "+2 to Acrobatics",
+  "elementType": "Background Choice",
+  "rules": [
+   {
+    "tag": "statadd",
+    "attrs": {
+     "name": "Acrobatics Misc",
+     "value": "+2"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+.git
+.pg-data
+node_modules
+packages/client
+packages/importer
+data
+reference
+scripts
+*.md
+.env
+.env.*
+.firebaserc
+firebase.json

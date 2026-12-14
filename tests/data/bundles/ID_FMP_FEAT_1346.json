@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_1346","name":"Battle Intuition","elementType":"Feat","rules":[{"tag":"statadd","attrs":{"name":"Initiative","type":"Ability","value":"+Wisdom modifier"}},{"tag":"statadd","attrs":{"name":"Initiative Misc","type":"Feat","value":"+2"}}]}]}

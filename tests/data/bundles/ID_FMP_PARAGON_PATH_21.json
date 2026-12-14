@@ -1,0 +1,112 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_PARAGON_PATH_21",
+   "name": "Kensei",
+   "elementType": "Paragon Path",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_452",
+      "type": "Class Feature",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_453",
+      "type": "Class Feature",
+      "Level": "16"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_649",
+      "type": "Class Feature",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1603",
+      "type": "Power",
+      "Level": "11"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1604",
+      "type": "Power",
+      "Level": "12"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_1605",
+      "type": "Power",
+      "Level": "20"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_452",
+   "name": "Kensei Focus",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Class Feature",
+      "number": "1",
+      "Category": "Kensei Focus"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_453",
+   "name": "Kensei Mastery",
+   "elementType": "Class Feature",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_649",
+   "name": "Kensei Control Action",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Action Point",
+      "value": "Kensei Control Action:You can spend an action point to reroll one attack roll, damage roll, skill check, or ability check, instead of taking an extra action"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_1603",
+   "name": "Masterstroke",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_1604",
+   "name": "Ultimate Parry",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_1605",
+   "name": "Weaponsoul Dance",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

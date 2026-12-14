@@ -1,0 +1,278 @@
+{
+  "fetchedAt": "2026-09-11T14:19:30.304Z",
+  "via": "POST http://127.0.0.1:3015/api/builder/entry-details (read-only product API)",
+  "entries": [
+    {
+      "id": "11c5b8e0-2aaa-4e0d-9779-f4694e8beff8",
+      "internalId": "ID_FMP_POWER_1382",
+      "name": "Dazing Strike",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Martial",
+        "Weapon"
+      ],
+      "fields": {
+        "Hit": "1[W] + Dexterity modifier damage, and the target is dazed until the end of your next turn.",
+        "Class": "ID_FMP_CLASS_6",
+        "Level": "1",
+        "Attack": "Dexterity vs. AC",
+        "Target": "One creature",
+        "Display": "Rogue Attack 1",
+        "Keywords": "Martial, Weapon",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Melee weapon",
+        "Power Usage": "Encounter",
+        "Requirement": "You must be wielding a light blade."
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "2511b109-7542-41a3-8205-b2231b6d11b0",
+      "internalId": "ID_FMP_POWER_992",
+      "name": "Cleave",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Martial",
+        "Weapon"
+      ],
+      "fields": {
+        "Hit": "1[W] + Strength modifier damage, and an enemy adjacent to you other than the target takes damage equal to your Strength modifier.\rLevel 21: 2[W] + Strength modifier damage.",
+        "Class": "ID_FMP_CLASS_3",
+        "Level": "1",
+        "Attack": "Strength vs. AC",
+        "Display": "Fighter Attack 1",
+        "Targets": "One creature",
+        "Keywords": "Martial, Weapon",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Melee weapon",
+        "Power Usage": "At-Will"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "42e9befb-27c6-4c2d-9e5e-b7247fc67b2a",
+      "internalId": "ID_FMP_POWER_464",
+      "name": "Acid Arrow",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Acid",
+        "Arcane",
+        "Evocation",
+        "Implement"
+      ],
+      "fields": {
+        "Hit": "2d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends).",
+        " Hit": "1d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends).",
+        "Miss": "Half damage, and ongoing 2 acid damage to primary target (save ends).",
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "1",
+        "Attack": "Intelligence vs. Reflex",
+        "Effect": "Make a secondary attack.",
+        "Display": "Wizard Attack 1",
+        "Keywords": "Acid, Arcane, Evocation, Implement",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 20",
+        "Power Usage": "Daily",
+        "Primary Target": "One creature",
+        " Secondary Attack": "Intelligence vs. Reflex",
+        " Secondary Target": "Each enemy other than the primary target",
+        " Secondary Attack Type": "Area burst 1 centered on the primary target"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "94bd1fca-5e6c-477d-a254-a46607f66262",
+      "internalId": "ID_FMP_POWER_1004",
+      "name": "Spinning Sweep",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Martial",
+        "Weapon"
+      ],
+      "fields": {
+        "Hit": "1[W] + Strength modifier damage, and you knock the target prone.",
+        "Class": "ID_FMP_CLASS_3",
+        "Level": "1",
+        "Attack": "Strength vs. AC",
+        "Target": "One creature",
+        "Display": "Fighter Attack 1",
+        "Keywords": "Martial, Weapon",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Melee weapon",
+        "Power Usage": "Encounter"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "d3fbe558-9ec5-4b5e-a1b5-6c9435334cc7",
+      "internalId": "ID_FMP_POWER_435",
+      "name": "Icy Rays",
+      "category": "power",
+      "level": 3,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Arcane",
+        "Cold",
+        "Evocation",
+        "Implement"
+      ],
+      "fields": {
+        "Hit": "1d10 + Intelligence modifier cold damage, and the target is immobilized until the end of your next turn.",
+        "Miss": "The target is slowed until the end of your next turn.",
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "3",
+        "Attack": "Intelligence vs. Reflex",
+        "Display": "Wizard Attack 3",
+        "Targets": "One or two creatures",
+        "Keywords": "Arcane, Cold, Evocation, Implement",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 10",
+        "Power Usage": "Encounter"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "d5fd88af-0bc0-490d-9d67-a9d797545266",
+      "internalId": "ID_FMP_POWER_416",
+      "name": "Ray of Enfeeblement",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Arcane",
+        "Implement",
+        "Necromancy",
+        "Necrotic"
+      ],
+      "fields": {
+        "Hit": "1d10 + Intelligence modifier necrotic damage, and the target is weakened until the end of your next turn.",
+        "Miss": "Half damage.",
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "1",
+        "Attack": "Intelligence vs. Fortitude",
+        "Target": "One creature",
+        "Display": "Wizard Attack 1",
+        "Keywords": "Arcane, Implement, Necromancy, Necrotic",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 10",
+        "Power Usage": "Encounter"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "e0741675-0904-4e15-b93f-60cd184bc0bf",
+      "internalId": "ID_FMP_POWER_921",
+      "name": "Excruciating Shot",
+      "category": "power",
+      "level": 5,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Martial",
+        "Weapon"
+      ],
+      "fields": {
+        "Hit": "3[W] + Dexterity modifier damage, and the target is weakened (save ends).",
+        "Miss": "Half damage, and the target is not weakened.",
+        "Class": "ID_FMP_CLASS_5",
+        "Level": "5",
+        "Attack": "Dexterity vs. AC",
+        "Target": "One creature",
+        "Display": "Ranger Attack 5",
+        "Keywords": "Martial, Weapon",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged weapon",
+        "Power Usage": "Daily"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "e086e613-cb48-4116-bc2d-2f010a814367",
+      "internalId": "ID_FMP_POWER_1167",
+      "name": "Ray of Frost",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Arcane",
+        "Cold",
+        "Evocation",
+        "Implement"
+      ],
+      "fields": {
+        "Hit": "1d6 + Intelligence modifier cold damage, and the target is slowed until the end of your next turn.\rIncrease damage to 2d6 + Intelligence modifier at 21st level.",
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "1",
+        "Attack": "Intelligence vs. Fortitude",
+        "Target": "One creature",
+        "Display": "Wizard Attack 1",
+        "Keywords": "Arcane, Cold, Evocation, Implement",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 10",
+        "Power Usage": "At-Will"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    },
+    {
+      "id": "e4af86c5-ee12-4371-aa7a-5fffee5bd2df",
+      "internalId": "ID_FMP_POWER_1456",
+      "name": "Eyebite",
+      "category": "power",
+      "level": 1,
+      "sourceBook": "Player's Handbook",
+      "keywords": [
+        "Arcane",
+        "Charm",
+        "Implement",
+        "Psychic"
+      ],
+      "fields": {
+        "Hit": "1d6 + Charisma modifier psychic damage, and you are invisible to the target until the start of your next turn.\rIncrease damage to 2d6 + Charisma modifier at 21st level.",
+        "Class": "ID_FMP_CLASS_7",
+        "Level": "1",
+        "Attack": "Charisma vs. Will",
+        "Target": "One creature",
+        "Display": "Warlock Attack 1",
+        "Keywords": "Arcane, Charm, Implement, Psychic",
+        "Power Type": "Attack",
+        "Action Type": "Standard action",
+        "Attack Type": "Ranged 10",
+        "Power Usage": "At-Will"
+      },
+      "description": null,
+      "enhancement": null,
+      "goldCost": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Fighter — simplest sanity fixture. Locks in the shape of pendingSelections (Human ability bonus, Human bonus skill, Human bonus feat, Human bonus at-will, Fighter weapon talent + skills) so any interpreter regression on the happy path fails loudly. Ability scores are the base 10s the interpreter creates; racial / class / level / equipment bonuses stack on top via the same pipeline the UI uses.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_3",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

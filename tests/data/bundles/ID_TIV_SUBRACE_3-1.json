@@ -1,0 +1,157 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_TIV_SUBRACE_3-1",
+   "name": "Standard Dragonborn Racial Traits",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACE_ABILITY_BONUS_STRENGTH",
+      "type": "Race Ability Bonus"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Race Ability Bonus",
+      "number": "1",
+      "Category": "Charisma|Dexterity"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_HISTORY_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_INTIMIDATE_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_379",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_631",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_3162",
+      "type": "Racial Trait"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_3162",
+   "name": "Dragonborn Racial Power",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "Dragonborn Racial Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_379",
+   "name": "Dragonborn Fury",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Dragonborn Fury Bonus",
+      "value": "+1"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "attack rolls",
+      "type": "Racial",
+      "value": "+Dragonborn Fury Bonus",
+      "condition": "when you're bloodied"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_631",
+   "name": "Draconic Heritage",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Healing Surge Value",
+      "value": "+ABILITYMOD(con)"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACE_ABILITY_BONUS_STRENGTH",
+   "name": "Strength",
+   "elementType": "Race Ability Bonus",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Strength",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_HISTORY_BONUS",
+   "name": "History Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "History Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_INTIMIDATE_BONUS",
+   "name": "Intimidate Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Intimidate Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  }
+ ]
+}

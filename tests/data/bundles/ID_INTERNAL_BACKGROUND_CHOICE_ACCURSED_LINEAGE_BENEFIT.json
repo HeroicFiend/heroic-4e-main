@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_ACCURSED_LINEAGE_BENEFIT",
+   "name": "Accursed Lineage Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Diplomacy Misc",
+      "value": "+2",
+      "condition": "when interacting with undead creatures"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Intimidate Misc",
+      "value": "+2",
+      "condition": "when interacting with undead creatures"
+     }
+    }
+   ]
+  }
+ ]
+}

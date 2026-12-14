@@ -1,0 +1,82 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_WOG_COMPANION_2",
+   "name": "Bear Companion",
+   "elementType": "Companion",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Strength",
+      "value": "+20"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Constitution",
+      "value": "+17"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Dexterity",
+      "value": "+12"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Intelligence",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Wisdom",
+      "value": "+16"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Charisma",
+      "value": "+6"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_WOG_ANIMAL_ATTACK_2",
+      "type": "Power"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "BEAST.Healing Surges",
+      "value": "-2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_WOG_ANIMAL_ATTACK_2",
+   "name": "Animal Attack (Bear)",
+   "elementType": "Power",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "this",
+      "Field": "_BasicAttack",
+      "value": "Melee"
+     }
+    }
+   ]
+  }
+ ]
+}

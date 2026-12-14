@@ -1,0 +1,640 @@
+{
+ "source": "POST https://heroic4e.com/api/interpreter/entry-bundles {ids:[ID_FMP_CLASS_716]} 2026-11-06 (lane E-EXPORT3), each row narrowed to internalId, name, elementType",
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_716",
+   "name": "Slayer",
+   "elementType": "Class"
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_SLAYER",
+   "name": "Slayer",
+   "elementType": "Grants"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2752",
+   "name": "Level 3 Improved Power Strike",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2768",
+   "name": "Spirit of War",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2769",
+   "name": "Heroic Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2770",
+   "name": "Weapon Talent",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2771",
+   "name": "Quick Swap",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2772",
+   "name": "Mighty Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2776",
+   "name": "Inexorable Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2779",
+   "name": "Paragon Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2781",
+   "name": "Armored Mobility",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2783",
+   "name": "Relentless Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2784",
+   "name": "Unfettered Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2785",
+   "name": "Epic Slayer",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2851",
+   "name": "Power Strike",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2852",
+   "name": "Level 7 Extra Slayer Stance",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2854",
+   "name": "Slayer Fighter Stances",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_2856",
+   "name": "Slayer Weapon Specialization",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3010",
+   "name": "Level 13 Improved Power Strike",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3015",
+   "name": "Level 2 Slayer Utility Power",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3016",
+   "name": "Level 6 Slayer Utility Power",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3018",
+   "name": "Level 10 Slayer Utility Power",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3025",
+   "name": "Relentless Advance",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3026",
+   "name": "Level 17 Extra Slayer Stance",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3027",
+   "name": "Slayer's Defiance",
+   "elementType": "Class Feature"
+  },
+  {
+   "internalId": "ID_FMP_POWER_SOURCE_1",
+   "name": "Martial",
+   "elementType": "Power Source"
+  },
+  {
+   "internalId": "ID_FMP_ROLE_3",
+   "name": "Striker",
+   "elementType": "Role"
+  },
+  {
+   "internalId": "ID_INTERNAL_COUNTSASCLASS_FIGHTER",
+   "name": "Fighter",
+   "elementType": "CountsAsClass"
+  },
+  {
+   "internalId": "ID_INTERNAL_COUNTSASCLASS_SLAYER",
+   "name": "Slayer",
+   "elementType": "CountsAsClass"
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_SLAYER_IMPLEMENTS",
+   "name": "Slayer Implements",
+   "elementType": "Grants"
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_ESSENTIALS_CLASS",
+   "name": "Essentials Class",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)",
+   "name": "Armor Proficiency (Chainmail)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)",
+   "name": "Armor Proficiency (Cloth)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)",
+   "name": "Armor Proficiency (Hide)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)",
+   "name": "Armor Proficiency (Leather)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(SCALE)",
+   "name": "Armor Proficiency (Scale)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_MILITARY_MELEE",
+   "name": "Military Melee",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_MILITARY_RANGED",
+   "name": "Military Ranged",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SIMPLE_MELEE",
+   "name": "Simple Melee",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SIMPLE_RANGED",
+   "name": "Simple Ranged",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_FMP_POWER_12668",
+   "name": "Power Strike",
+   "elementType": "Power"
+  },
+  {
+   "internalId": "ID_FMP_POWER_12708",
+   "name": "Relentless Advance",
+   "elementType": "Power"
+  },
+  {
+   "internalId": "ID_FMP_POWER_12709",
+   "name": "Slayer's Defiance",
+   "elementType": "Power"
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_DAILY_POWERS",
+   "name": "No Daily Powers",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS",
+   "name": "No Encounter Powers",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_INTERNAL_NO_UTILITY_POWERS",
+   "name": "No Utility Powers",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ALHULAK)",
+   "name": "Weapon Proficiency (Alhulak)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BATTLEAXE)",
+   "name": "Weapon Proficiency (Battleaxe)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(BROADSWORD)",
+   "name": "Weapon Proficiency (Broadsword)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CARRIKAL)",
+   "name": "Weapon Proficiency (Carrikal)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CHATKCHA)",
+   "name": "Weapon Proficiency (Chatkcha)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLAW_FIGHTER_CLAW)",
+   "name": "Weapon Proficiency (Claw Fighter Claw)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLIMBING_CLAW)",
+   "name": "Weapon Proficiency (Climbing Claw)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLUB)",
+   "name": "Weapon Proficiency (Club)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CROSSBOW)",
+   "name": "Weapon Proficiency (Crossbow)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)",
+   "name": "Weapon Proficiency (Dagger)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DEJADA)",
+   "name": "Weapon Proficiency (Dejada)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DRAGONTOOTH_SHIELD_(HEROIC_TIER))",
+   "name": "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FALCHION)",
+   "name": "Weapon Proficiency (Falchion)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FERAL_ARMOR_CLAW)",
+   "name": "Weapon Proficiency (Feral Armor Claw)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FIGHTING_SHIELD_(HEROIC_TIER))",
+   "name": "Weapon Proficiency (Fighting Shield (heroic tier))",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FLAIL)",
+   "name": "Weapon Proficiency (Flail)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GLAIVE)",
+   "name": "Weapon Proficiency (Glaive)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATAXE)",
+   "name": "Weapon Proficiency (Greataxe)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATCLUB)",
+   "name": "Weapon Proficiency (Greatclub)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATSWORD)",
+   "name": "Weapon Proficiency (Greatsword)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HALBERD)",
+   "name": "Weapon Proficiency (Halberd)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HANDAXE)",
+   "name": "Weapon Proficiency (Handaxe)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HAND_CROSSBOW)",
+   "name": "Weapon Proficiency (Hand Crossbow)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_FLAIL)",
+   "name": "Weapon Proficiency (Heavy flail)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HEAVY_WAR_PICK)",
+   "name": "Weapon Proficiency (Heavy war pick)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(JAVELIN)",
+   "name": "Weapon Proficiency (Javelin)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(KHOPESH)",
+   "name": "Weapon Proficiency (Khopesh)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LANCE)",
+   "name": "Weapon Proficiency (Lance)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_MACE)",
+   "name": "Weapon Proficiency (Light Mace)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_WAR_PICK)",
+   "name": "Weapon Proficiency (Light war pick)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGBOW)",
+   "name": "Weapon Proficiency (Longbow)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSPEAR)",
+   "name": "Weapon Proficiency (Longspear)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LONGSWORD)",
+   "name": "Weapon Proficiency (Longsword)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MACE)",
+   "name": "Weapon Proficiency (Mace)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MAUL)",
+   "name": "Weapon Proficiency (Maul)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MORNINGSTAR)",
+   "name": "Weapon Proficiency (Morningstar)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(PIKE)",
+   "name": "Weapon Proficiency (Pike)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)",
+   "name": "Weapon Proficiency (Quarterstaff)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(RAPIER)",
+   "name": "Weapon Proficiency (Rapier)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(REPEATING_CROSSBOW)",
+   "name": "Weapon Proficiency (Repeating crossbow)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ROD_OF_SEVEN_PARTS_(WEAPON))",
+   "name": "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCIMITAR)",
+   "name": "Weapon Proficiency (Scimitar)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCOURGE)",
+   "name": "Weapon Proficiency (Scourge)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCYTHE)",
+   "name": "Weapon Proficiency (Scythe)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHADOWBLADE)",
+   "name": "Weapon Proficiency (Shadowblade)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORTBOW)",
+   "name": "Weapon Proficiency (Shortbow)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SPEAR)",
+   "name": "Weapon Proficiency (Short Spear)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SWORD)",
+   "name": "Weapon Proficiency (Short sword)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SICKLE)",
+   "name": "Weapon Proficiency (Sickle)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SLING)",
+   "name": "Weapon Proficiency (Sling)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SOUL_SHIELD_(PARAGON_TIER))",
+   "name": "Weapon Proficiency (Soul Shield (paragon tier))",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPEAR)",
+   "name": "Weapon Proficiency (Spear)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPIKED_GAUNTLET)",
+   "name": "Weapon Proficiency (Spiked gauntlet)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SUN_SHIELD_(PARAGON_TIER))",
+   "name": "Weapon Proficiency (Sun Shield (paragon tier))",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TALID)",
+   "name": "Weapon Proficiency (Talid)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(THROWING_HAMMER)",
+   "name": "Weapon Proficiency (Throwing hammer)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIDENT)",
+   "name": "Weapon Proficiency (Trident)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TRIKAL)",
+   "name": "Weapon Proficiency (Trikal)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WARHAMMER)",
+   "name": "Weapon Proficiency (Warhammer)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WAR_PICK)",
+   "name": "Weapon Proficiency (War Pick)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WIDOW'S_KNIFE)",
+   "name": "Weapon Proficiency (Widow's Knife)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WRIST_RAZORS)",
+   "name": "Weapon Proficiency (Wrist Razors)",
+   "elementType": "Proficiency"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV10_UTILITY_POWER",
+   "name": "No Level 10 Utility Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV13_ENCOUNTER_POWER",
+   "name": "No Level 13 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV15_DAILY_POWER",
+   "name": "No Level 15 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV16_UTILITY_POWER",
+   "name": "No Level 16 Utility Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV17_ENCOUNTER_POWER",
+   "name": "No Level 17 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV19_DAILY_POWER",
+   "name": "No Level 19 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV1_DAILY_POWER",
+   "name": "No Level 1 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV1_ENCOUNTER_POWER",
+   "name": "No Level 1 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV22_UTILITY_POWER",
+   "name": "No Level 22 Utility Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV23_ENCOUNTER_POWER",
+   "name": "No Level 23 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV25_DAILY_POWER",
+   "name": "No Level 25 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV27_ENCOUNTER_POWER",
+   "name": "No Level 27 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV29_DAILY_POWER",
+   "name": "No Level 29 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV2_UTILITY_POWER",
+   "name": "No Level 2 Utility Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV3_ENCOUNTER_POWER",
+   "name": "No Level 3 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV5_DAILY_POWER",
+   "name": "No Level 5 Daily Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV6_UTILITY_POWER",
+   "name": "No Level 6 Utility Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV7_ENCOUNTER_POWER",
+   "name": "No Level 7 Encounter Power",
+   "elementType": "Internal"
+  },
+  {
+   "internalId": "ID_INTERNAL_NO_LV9_DAILY_POWER",
+   "name": "No Level 9 Daily Power",
+   "elementType": "Internal"
+  }
+ ]
+}

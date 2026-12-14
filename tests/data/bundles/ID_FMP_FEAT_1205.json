@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_1205","name":"Quickened Spellcasting","elementType":"Feat","rules":[{"tag":"select","attrs":{"type":"Power","number":"1","Category":"arcane,at-will,standard action","existing":"true"}},{"tag":"modify","attrs":{"Field":"Action Type","value":"Standard Action"}}]}]}

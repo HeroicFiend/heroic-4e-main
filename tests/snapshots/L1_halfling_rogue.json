@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "race": "Halfling",
+    "class": "Rogue",
+    "hybridClassName": null,
+    "level": 1
+  },
+  "abilities": {
+    "Str": 10,
+    "Con": 10,
+    "Dex": 12,
+    "Int": 10,
+    "Wis": 10,
+    "Cha": 10
+  },
+  "vitals": {
+    "hpBase": 12,
+    "hpPerLevel": 5,
+    "surges": 6,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 11,
+    "fortitude": 10,
+    "reflex": 13,
+    "will": 10
+  },
+  "pendingSelectionCount": 19,
+  "pendingSelections": [
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Build",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_CLASS_6"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_547",
+      "count": 1,
+      "source": "ID_FMP_CLASS_FEATURE_547"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_391|ID_FMP_CLASS_FEATURE_2238",
+      "count": 1,
+      "source": "ID_INTERNAL_GRANTS_ROGUE"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 1,
+      "source": "ID_FMP_RACE_5"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 2,
+      "source": "ID_FMP_CLASS_6"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": "Charisma|Constitution",
+      "count": 1,
+      "source": "ID_FMP_RACE_5"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_6",
+      "count": 4,
+      "source": "ID_FMP_CLASS_6"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Rogue",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Rogue",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [],
+  "grantedIdsCount": 60,
+  "grantedNames": [
+    "1",
+    "Acrobatics",
+    "Acrobatics Bonus",
+    "Arcana",
+    "Armor Proficiency (Cloth)",
+    "Armor Proficiency (Leather)",
+    "Athletics",
+    "Background Benefit",
+    "Bluff",
+    "Bold",
+    "Bull Rush Attack",
+    "Common",
+    "DetailsRules",
+    "Dexterity",
+    "Diplomacy",
+    "Dungeoneering",
+    "Endurance",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "First Strike",
+    "Grab Attack",
+    "Halfling",
+    "Heal",
+    "Heroic",
+    "History",
+    "Insight",
+    "Intimidate",
+    "Level1Rules",
+    "Martial",
+    "Melee Basic Attack",
+    "Nature",
+    "Nimble Reaction",
+    "Normal",
+    "Opportunity Attack",
+    "Perception",
+    "Ranged Basic Attack",
+    "Religion",
+    "Rogue",
+    "Rogue Implements",
+    "Rogue Tactics",
+    "Second Chance",
+    "Second Wind",
+    "SkillRules",
+    "Small",
+    "Sneak Attack",
+    "Stealth",
+    "Streetwise",
+    "Striker",
+    "Thievery",
+    "Thievery Bonus",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Hand Crossbow)",
+    "Weapon Proficiency (Short sword)",
+    "Weapon Proficiency (Shuriken)",
+    "Weapon Proficiency (Sling)"
+  ]
+}

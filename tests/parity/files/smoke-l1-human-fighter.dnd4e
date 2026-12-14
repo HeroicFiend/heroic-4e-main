@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!--
+  Parity harness smoke fixture: L1 Human Fighter with all-10 abilities.
+  The StatBlock values below mirror the golden snapshot
+  (tests/snapshots/L1_human_fighter_baseline.json), which was PHB-verified
+  when the goldens were created: HP 25 (15 base + 10 Con score),
+  surges 9 + 0 Con mod, AC 10, Fort 13 (10 + Str/Con 0 + class 2 + human 1),
+  Ref/Will 11 (10 + human 1), Init 0, Speed 6.
+  A REAL Character Builder export should replace this once one is donated —
+  this file exists so the harness always has something executable in CI paths.
+-->
+<D20Character game-system="D&amp;D4E" Version="0.07a" legality="rules-legal">
+   <CharacterSheet>
+      <Details>
+         <name>Parity Smoke Fighter</name>
+         <Level>1</Level>
+      </Details>
+      <AbilityScores legality="rules-legal">
+         <Strength score="10" /><Constitution score="10" /><Dexterity score="10" />
+         <Intelligence score="10" /><Wisdom score="10" /><Charisma score="10" />
+      </AbilityScores>
+      <StatBlock>
+         <Stat value="10"><alias name="Strength" /></Stat>
+         <Stat value="10"><alias name="Constitution" /></Stat>
+         <Stat value="10"><alias name="Dexterity" /></Stat>
+         <Stat value="10"><alias name="Intelligence" /></Stat>
+         <Stat value="10"><alias name="Wisdom" /></Stat>
+         <Stat value="10"><alias name="Charisma" /></Stat>
+         <Stat value="10"><alias name="AC" /></Stat>
+         <Stat value="13"><alias name="Fortitude Defense" /></Stat>
+         <Stat value="11"><alias name="Reflex Defense" /></Stat>
+         <Stat value="11"><alias name="Will Defense" /></Stat>
+         <Stat value="25"><alias name="Hit Points" /></Stat>
+         <Stat value="9"><alias name="Healing Surges" /></Stat>
+         <Stat value="0"><alias name="Initiative" /></Stat>
+         <Stat value="6"><alias name="Speed" /></Stat>
+      </StatBlock>
+      <RulesElementTally>
+         <RulesElement name="Human" type="Race" internal-id="ID_FMP_RACE_7" />
+         <RulesElement name="Fighter" type="Class" internal-id="ID_FMP_CLASS_3" />
+      </RulesElementTally>
+   </CharacterSheet>
+</D20Character>

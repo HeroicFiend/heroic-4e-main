@@ -1,0 +1,296 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_RACE_62",
+   "name": "Satyr",
+   "elementType": "Race",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_GRANTS_SATYR",
+      "type": "Grants"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Speed",
+      "value": "+6"
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Height",
+      "value": "5'2\"-5'10\""
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Average Weight",
+      "value": "120-190 lb."
+     }
+    },
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Size",
+      "value": "Medium"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Race Ability Bonus",
+      "number": "1",
+      "Category": "Constitution|Dexterity"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_GRANTS_SATYR",
+   "name": "Satyr",
+   "elementType": "Grants",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_SIZE_MEDIUM",
+      "type": "Size"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_VISION_LOW-LIGHT",
+      "type": "Vision"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_4122",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_641",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_4123",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_4124",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_4125",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_RACIAL_TRAIT_4126",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACE_ABILITY_BONUS_CHARISMA",
+      "type": "Race Ability Bonus"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_1",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_4",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_NATURE_BONUS",
+      "type": "Racial Trait"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_RACIAL_TRAIT_THIEVERY_BONUS",
+      "type": "Racial Trait"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_1",
+   "name": "Common",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_4",
+   "name": "Elven",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_4122",
+   "name": "Male Only",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_4123",
+   "name": "Light of Heart",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_4124",
+   "name": "Pleasant Recovery",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_4125",
+   "name": "Sly Words",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Bluff",
+      "type": "Skill Training",
+      "Field": "UniversalClassSkill",
+      "value": "true"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_4126",
+   "name": "Lure of Enchantment",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_15842",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_RACIAL_TRAIT_641",
+   "name": "Fey Origin",
+   "elementType": "Racial Trait",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_RACE_ABILITY_BONUS_CHARISMA",
+   "name": "Charisma",
+   "elementType": "Race Ability Bonus",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Charisma",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_NATURE_BONUS",
+   "name": "Nature Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Nature Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_RACIAL_TRAIT_THIEVERY_BONUS",
+   "name": "Thievery Bonus",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Thievery Misc",
+      "type": "Racial",
+      "value": "+2"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_SIZE_MEDIUM",
+   "name": "Medium",
+   "elementType": "Size",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_VISION_LOW-LIGHT",
+   "name": "Low-light",
+   "elementType": "Vision",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_15842",
+   "name": "Lure of Enchantment",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

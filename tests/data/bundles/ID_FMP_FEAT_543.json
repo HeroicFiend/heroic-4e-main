@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_543",
+   "name": "Opportune Reflexes",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Reflex Defense",
+      "type": "Feat",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Saving Throws",
+      "type": "Feat",
+      "value": "+2",
+      "condition": "against ongoing damage"
+     }
+    }
+   ]
+  }
+ ]
+}

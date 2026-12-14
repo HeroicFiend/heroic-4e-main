@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Monk — locks Flurry of Blows + Unarmed Combatant + monastic tradition pending selection. Source: compendium-errors ledger items on hybrid Monk FoB architecture.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_362",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

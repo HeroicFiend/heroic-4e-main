@@ -1,0 +1,26 @@
+[Unit]
+Description=Heroic 4e Discord status bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Token fetched fresh from Secret Manager on every (re)start — never on disk
+# beyond tmpfs. fetch-env.sh uses the metadata-server token + REST (no gcloud
+# dependency). EnvironmentFile is dash-optional: systemd reads it before
+# ExecStartPre exists on first boot, then re-reads it for ExecStart.
+#
+# The site's own settings live on the machine, not in the repository:
+# /etc/heroic-bot/site.env, one KEY=value per line, with FIREBASE_PROJECT_ID
+# and SITE_ORIGIN (both required) and, if wanted, SITE_NAME and HOME_GUILD_ID.
+# Without that file fetch-env.sh stops and says which setting is missing.
+EnvironmentFile=-/etc/heroic-bot/site.env
+ExecStartPre=/opt/heroic-bot/fetch-env.sh
+EnvironmentFile=-/run/heroic-bot.env
+ExecStart=/usr/bin/node /opt/heroic-bot/bot.mjs
+Restart=always
+RestartSec=15
+User=root
+
+[Install]
+WantedBy=multi-user.target

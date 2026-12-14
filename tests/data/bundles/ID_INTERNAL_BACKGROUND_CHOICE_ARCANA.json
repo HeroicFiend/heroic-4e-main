@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_ARCANA",
+   "name": "Arcana",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Arcana",
+      "type": "Skill Training",
+      "Field": "UniversalClassSkill",
+      "value": "true"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Arcana Misc",
+      "value": "+2"
+     }
+    }
+   ]
+  }
+ ]
+}

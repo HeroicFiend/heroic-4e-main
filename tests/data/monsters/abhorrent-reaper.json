@@ -1,0 +1,43 @@
+{
+ "id": "fd3fe707-c795-4f0e-a73c-528100ed8a84",
+ "internalId": "sheepy_monster_monster1990",
+ "category": "monster",
+ "name": "Abhorrent Reaper",
+ "level": 23,
+ "tier": "epic",
+ "combatRole": null,
+ "groupRole": null,
+ "sourceBook": "Open Grave, DD, Dun171, Dun170",
+ "keywords": [
+  "undead"
+ ],
+ "actionType": null,
+ "powerUsage": null,
+ "powerType": null,
+ "attackType": null,
+ "className": null,
+ "displayText": null,
+ "magicItemType": null,
+ "rarity": null,
+ "itemSlot": null,
+ "goldCost": null,
+ "shortDescription": null,
+ "printPrereqs": null,
+ "flavor": null,
+ "isHomebrew": false,
+ "homebrewSource": null,
+ "attackTypeDetail": null,
+ "prereqs": null,
+ "fields": {
+  "ID": "monster1990",
+  "Name": "Abhorrent Reaper",
+  "Size": "Large",
+  "Level": "23",
+  "GroupRole": "Elite",
+  "CombatRole": "Soldier, Leader",
+  "SourceBook": "Open Grave, DD, Dun171, Dun170",
+  "CreatureType": "Humanoid, Shadow, Undead"
+ },
+ "description": "<h1 class=monster>Abhorrent Reaper<br><span class=type>Large shadow humanoid (undead)</span><br><span class=level>Level 23 Elite Soldier (Leader)<span class=xp> XP 10200</span></span> </h1> <p class=flavor><b>Initiative</b> +18        <b>Senses</b> Perception +14; Darkvision<br><b>Aura of Ruin</b> aura 5; any ally within the aura deals 1d6 extra necrotic damage with melee attacks.<br><b>HP</b> 424; <b>Bloodied</b> 212<br><b>AC</b> 40; <b>Fortitude</b> 37, <b>Reflex</b> 34, <b>Will</b> 36<br><b>Immune</b> disease, fear, poison; <b>Resist</b> 10 necrotic; <b>Vulnerable</b> 10 radiant<br><b>Saving Throws</b> +2<br><b>Speed</b> 8, fly 12 (hover)<br><b>Action Points</b> 1</p><p class='flavor alt'>(⚔) <b>Abhorrent Sickle</b> (standard, at-will) ✦ <b>Necrotic, Weapon</b></p><p class=flavorIndent>Reach 2; +30 vs AC; 3d6+8 necrotic damage. </p><p class='flavor alt'>⚔ <b>Hateful Charge</b> (standard; requires sickle; usable only when charging, at-will) ✦ <b>Necrotic, Weapon</b></p><p class=flavorIndent>+30 vs AC; 3d6+8 necrotic damage, and the target is knocked prone and is immobilized until the end of the abhorrent reaper's next turn. </p><p class='flavor alt'>ᗕ <b>Hate's Cleave</b> (standard; requires sickle, at-will) ✦ <b>Necrotic, Weapon</b></p><p class=flavorIndent>close burst 2; +28 vs AC; 6d6+8 necrotic damage. </p><p class='flavor alt'> <b>Bloodthirst</b></p><p class=flavorIndent>When an abhorrent reaper bloodies an enemy, one of the abhorrent reaper's allies can make a melee basic attack against the bloodied creature as a free action.</p><p class='flavor alt'> <b>Umbral Phantasm</b> (immediate interrupt, when the abhorrent reaper would take damage; recharge ⚄⚅) </p><p class=flavorIndent>The abhorrent reaper becomes insubstantial until it attacks or until the end of its next turn.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Common<br><b>Skills</b> Intimidate +23<br><b>Str</b> 27 (+19)      <b>Dex</b> 21 (+16)      <b>Wis</b> 16 (+14)<br><b>Con</b> 20 (+16)      <b>Int</b> 18 (+15)      <b>Cha</b> 24 (+18)</p><p class='flavor alt'><b>Equipment</b>: robes, sickle .</p><br><p class=publishedIn>Published in Open Grave, page(s) 179, Dungeon Delve, page(s) 137, Dungeon Magazine 171, page(s) 58, Dungeon Magazine 170, page(s) 38.</p>",
+ "rulesText": null
+}

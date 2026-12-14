@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_BACKGROUND_88",
+   "name": "Birth - Among Another Race",
+   "elementType": "Background",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Background Choice",
+      "number": "1",
+      "Category": "Birth - Among Another Race"
+     }
+    }
+   ]
+  }
+ ]
+}

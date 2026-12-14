@@ -1,0 +1,2687 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // A username is shown to other people (rosters, profiles, the tracker), so a profile may carry only a name its
+    // account has claimed: usernames/{lowercased name} names this uid. getAfter() sees a claim written in the same
+    // transaction (claimUsername claims the name and sets the profile together). Empty or null means no name yet.
+    function holdsUsername(name) {
+      return name == null || name == ''
+        || (name is string && name.size() <= 40
+            && getAfter(/databases/$(database)/documents/usernames/$(name.lower())).data.get('uid', '') == request.auth.uid);
+    }
+
+    // Users: owner can read/write own profile. The username on it must be one the owner has claimed (holdsUsername);
+    // other writes to a profile are checked only when they change the username.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && holdsUsername(request.resource.data.get('username', null));
+      allow update: if request.auth != null && request.auth.uid == uid
+        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['username'])
+            || holdsUsername(request.resource.data.get('username', null)));
+
+      // Notifications: written server-side (Functions/API via admin SDK);
+      // the owner reads, marks read, and deletes.
+      match /notifications/{notifId} {
+        allow read, update, delete: if request.auth != null && request.auth.uid == uid;
+        // Server (admin SDK) writes most notifications; the owner may also
+        // write their own (client-side level-up nudges).
+        allow create: if request.auth != null && request.auth.uid == uid;
+      }
+
+      // Campaign messaging conversation list (users/{uid}/inbox/{cid}__{tid}):
+      // the Cloud Functions create, update and delete rows (admin SDK). The
+      // owner reads them and may change only muted / hidden / pushMuted
+      // (0.8.351: no device alerts for this conversation), and clear the
+      // unread count and the mention flag (never raise them).
+      match /inbox/{rowId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['muted', 'hidden', 'pushMuted', 'unread', 'mentioned'])
+          && request.resource.data.get('muted', false) is bool
+          && request.resource.data.get('hidden', false) is bool
+          && request.resource.data.get('pushMuted', false) is bool
+          && (request.resource.data.get('unread', 0) == resource.data.get('unread', 0)
+              || request.resource.data.get('unread', 0) == 0)
+          && (request.resource.data.get('mentioned', false) == resource.data.get('mentioned', false)
+              || request.resource.data.get('mentioned', false) == false);
+      }
+
+      // Web push for campaign messages (0.8.349): one doc per device that
+      // opted in, keyed by its FCM registration token. The owner registers,
+      // refreshes and removes their own; the Cloud Functions read them to
+      // send and delete dead ones (admin SDK). Nobody else reads a token.
+      match /pushTokens/{tokenId} {
+        allow read, delete: if request.auth != null && request.auth.uid == uid;
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['token', 'createdAt', 'updatedAt', 'userAgent'])
+          && request.resource.data.token is string
+          && request.resource.data.token == tokenId
+          && request.resource.data.token.size() <= 4096
+          && request.resource.data.get('userAgent', '') is string
+          && request.resource.data.get('userAgent', '').size() <= 200
+          && request.resource.data.updatedAt == request.time
+          && (request.resource.data.createdAt == request.time
+              || (resource != null && request.resource.data.createdAt == resource.data.createdAt));
+      }
+
+      // Map stamps/prefabs: owner-only CRUD (reusable map chunks)
+      match /mapStamps/{stampId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+
+      // Editor maps: owner can CRUD, shared users and public can read
+      match /editorMaps/{mapId} {
+        // ── 0.8.351 (V-PERM): a map shared with a campaign follows the campaign's membership ──────────────────────
+        // `meta.sharedWith` lists the members AT SHARE TIME (plus the API join route's additions), so a player who
+        // joined another way, or whose join-route grant failed, read the table's map as "Missing or insufficient
+        // permissions" until the DM shared it again. The owner's client now stamps `meta.campaignIds` (shareMap, and
+        // the owner's table on open for maps shared before); any CURRENT member of one of those campaigns may read the
+        // map, and a member who leaves stops reading it through the campaign. The stamp IS the share: it is written
+        // only by shareMap (and the owner's table for the maps in sharedMapIds and the one in play) and removed by
+        // unshareMap, so `meta.visibility` is not consulted — 21 maps in prod campaigns' sharedMapIds read 'private'
+        // (an editor save before 0.8.311 rewrote the whole meta), which is what made players' tables need a re-share.
+        // Four campaigns unrolled (rules cannot loop; one get() per campaign — a map shared with a fifth still reads
+        // through sharedWith). Map.get with defaults throughout: a map saved before the field, or with no meta,
+        // simply does not match. A DELETED map still answers DENY to a non-owner (resource is null; the arms
+        // error), which VttPage.loadMap reads as "map unavailable" (C-PERM).
+        function mapMeta() {
+          return resource.data.get('meta', {});
+        }
+        function memberOfCampaign(cid) {
+          return request.auth.uid in get(/databases/$(database)/documents/campaigns/$(cid)).data.get('memberUids', []);
+        }
+        function sharedViaCampaign() {
+          let cids = mapMeta().get('campaignIds', []);
+          return cids is list && (
+            (cids.size() > 0 && memberOfCampaign(cids[0]))
+            || (cids.size() > 1 && memberOfCampaign(cids[1]))
+            || (cids.size() > 2 && memberOfCampaign(cids[2]))
+            || (cids.size() > 3 && memberOfCampaign(cids[3]))
+          );
+        }
+        // ── end 0.8.351 (V-PERM) ────────────────────────────────────────────────────────────────────────────────
+        allow write: if request.auth != null && request.auth.uid == uid;
+        allow read: if request.auth != null && (
+          request.auth.uid == uid
+          || resource.data.meta.visibility == 'public'
+          || (resource.data.meta.visibility == 'shared'
+              && request.auth.uid in resource.data.meta.sharedWith)
+          || sharedViaCampaign()
+        );
+      }
+    }
+
+    // Community map browsing: collection-group queries across all users'
+    // editorMaps. STRICTLY public-only — owner/shared access stays on the
+    // per-user path above (single-doc match rules don't authorize
+    // collection-group queries, so this match is required for browsing).
+    match /{path=**}/editorMaps/{mapId} {
+      allow read: if resource.data.meta.visibility == 'public';
+    }
+
+    // Discord account links: OAuth-verified by the API server, which is the
+    // only writer. Owner may read their own link (profile page display).
+    // discordLinkStates has no rules on purpose — server-only, default deny. So (0.8.363, lane F) have
+    // discordLinkCodes (a campaign's one-time link code, by hash), discordChannels (channel → campaign index),
+    // discordTurns (the turn last pinged and its reminder) and discordOutbox (mirrored lines waiting for their batch).
+    match /discordLinks/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Contributor badges: cosmetic thank-yous shown next to names site-wide.
+    // Anyone can read; grants are written ONLY by the admin SDK
+    // (scripts/grant-badge.mjs). The owner may set exactly one thing: which
+    // of their own badges leads ('primary') — never the badges list itself.
+    match /userBadges/{uid} {
+      allow read: if true;
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['primary'])
+        && (request.resource.data.primary == null
+            || request.resource.data.primary in resource.data.badges);
+    }
+
+    // Usernames: anyone can look one name up (get), only the claiming user can create/delete. No list: the client
+    // only ever reads a name it already has, and a list would hand out every name with its account id.
+    // A claim is the lowercased name (the sign-up and username forms allow 3–20 letters, digits, underscores) and
+    // carries only the claimant's uid.
+    match /usernames/{username} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid
+        && username.matches('^[a-z0-9_]{3,20}$');
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid;
+    }
+
+    // Characters: owner can CRUD, shared users / campaign members / public can read
+    match /characters/{charId} {
+      // Campaign co-members can read characters LINKED to a shared campaign
+      // (campaignIds stamped at link time). Rules can't loop — the first
+      // three linked campaigns are checked, which covers real usage.
+      // A DM's private NPC (Discord #site-help) is hidden by
+      // stamping the campaign onto the character's hiddenInCampaigns. The
+      // campaign link then stops granting co-members a read THROUGH that
+      // campaign — otherwise "hidden" would only mean "left off the roster
+      // list", and any player could still fetch the doc by id.
+      // The DM of the campaign is the character's owner in this case, so
+      // the owner arm of `allow read` keeps their own access.
+      // Map.get with a default, NOT `resource.data.hiddenInCampaigns` — a
+      // missing key ERRORS in rules and denies the whole request (same trap
+      // isGrantedController documents below). No character in the corpus
+      // carries this field yet, so the direct read turned every co-member
+      // read of every existing character into a DENY.
+      //
+      // 0.8.315: the character-side stamp is written by the character's
+      // OWNER, so it only ever exists for the private-NPC case (the DM owns
+      // the NPC). Hiding a character somebody ELSE owns wrote nothing on the
+      // character at all, which left "hidden" meaning "off the roster list"
+      // while any co-member could still fetch the document by id. The
+      // campaign document's own `hiddenCharacterIds` — DM-writable, and the
+      // list every roster surface already filters on — is now read here too,
+      // so both kinds of hiding land on the document.
+      //
+      // The people RUNNING the table keep their read: the campaign's dmUid
+      // owner and any member holding a 'dm'/'co-dm' role, which is the same
+      // test isDMorCoDM() uses in the campaigns block. Otherwise a co-DM
+      // could not open the NPC they are supposed to be running, and a DM who
+      // hid a player's character would lock themselves out of it.
+      //
+      // Budget: two document reads per linked campaign (the campaign and the
+      // reader's member row), FOUR campaigns unrolled, short-circuited at the
+      // first campaign that grants — eight worst case, against the rules'
+      // limit of ten for a single-document request. Four, not three: a
+      // campaign the character is hidden in now BURNS a slot rather than
+      // being filtered out of the list first, so three arms denied a
+      // character whose granting campaign happened to sit fourth.
+      //
+      // That limit is the SINGLE-DOCUMENT one. No LIST QUERY may reach this
+      // branch: a query is evaluated without the documents in hand, and
+      // `resource.data.campaignIds` denies it outright. Every caller fetches
+      // characters by id (the campaign library's per-id loop exists for
+      // exactly this reason). If a collection query is ever pointed here it
+      // will fail, and the fix is the query, not this rule.
+      function campaignRes(cid) {
+        return get(/databases/$(database)/documents/campaigns/$(cid));
+      }
+      function memberRes(cid) {
+        return get(/databases/$(database)/documents/campaigns/$(cid)/members/$(request.auth.uid));
+      }
+      // Map.get with a default on BOTH lists: a missing key ERRORS in rules
+      // and denies the whole request, and neither field is on every document.
+      function hiddenVia(cid, camp) {
+        return cid in resource.data.get('hiddenInCampaigns', [])
+          || charId in camp.data.get('hiddenCharacterIds', []);
+      }
+      function runsTable(camp, member) {
+        return camp.data.get('dmUid', '') == request.auth.uid
+          || member.data.get('role', 'player') in ['dm', 'co-dm'];
+      }
+      function readableVia(cid, camp, member) {
+        return camp != null && member != null
+          && (!hiddenVia(cid, camp) || runsTable(camp, member));
+      }
+      function linkedVia(cid) {
+        return readableVia(cid, campaignRes(cid), memberRes(cid));
+      }
+      function isLinkedCampaignMember() {
+        return resource.data.campaignIds is list && (
+          (resource.data.campaignIds.size() > 0 && linkedVia(resource.data.campaignIds[0]))
+          || (resource.data.campaignIds.size() > 1 && linkedVia(resource.data.campaignIds[1]))
+          || (resource.data.campaignIds.size() > 2 && linkedVia(resource.data.campaignIds[2]))
+          || (resource.data.campaignIds.size() > 3 && linkedVia(resource.data.campaignIds[3]))
+        );
+      }
+      // 'unlisted' means "anyone with the link": a get by id opens it, a query never does. `get` and `list` carry
+      // the same arms except that one — list asks for 'public' only, so a query has to say
+      // where('visibility', '==', 'public') or where('ownerUid', '==', <own uid>) to pass.
+      allow get: if request.auth != null && request.auth.uid == resource.data.ownerUid
+        || resource.data.visibility in ['public', 'unlisted']
+        // Map.get with a default: `resource.data.sharedWith` ERRORS on a
+        // document that has no such key, and an error denies the whole
+        // request. The OR chain has been masking that for documents another
+        // arm already allowed; it would not mask it for one no arm did.
+        || (resource.data.get('sharedWith', null) != null
+            && request.auth.uid in resource.data.get('sharedWith', []))
+        || (request.auth != null && isLinkedCampaignMember());
+      allow list: if request.auth != null && request.auth.uid == resource.data.ownerUid
+        || resource.data.visibility == 'public'
+        || (resource.data.get('sharedWith', null) != null
+            && request.auth.uid in resource.data.get('sharedWith', []))
+        || (request.auth != null && isLinkedCampaignMember());
+      // 0.8.365: asking for a character that does not exist answers "not found" to a signed-in reader instead of a
+      // permission error. A campaign member row still listing a character deleted before 0.8.363 (deleteCharacter now
+      // unlinks it first) made every DM and player opening that campaign log "Party state: failed to read character";
+      // the party reader skips a missing character quietly. Only `get`, and only when there is no document: nothing
+      // that exists is opened, and no query can use it.
+      allow get: if request.auth != null && resource == null;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+
+      // Live session state (Phase 1): owner read/write
+      match /live/{docId} {
+        // Owner always; the DM of a campaign this character is LINKED to
+        // may also read/write — including CREATE: before this, a DM's
+        // damage/heal/conditions on a freshly linked character silently
+        // vanished until the owner's client had bootstrapped the live doc
+        // (builder→VTT net catch, 2026-08-04). Same unrolled campaignIds
+        // pattern as isLinkedCampaignMember above (rules can't loop).
+        function liveCharData() {
+          return get(/databases/$(database)/documents/characters/$(charId)).data;
+        }
+        // DM or co-DM of a linked campaign (member-doc role check mirrors
+        // isDMorCoDM in the campaigns block).
+        function isDmOfCampaign(cid) {
+          return get(/databases/$(database)/documents/campaigns/$(cid)).data.dmUid == request.auth.uid
+            || get(/databases/$(database)/documents/campaigns/$(cid)/members/$(request.auth.uid)).data.role in ['dm', 'co-dm'];
+        }
+        function isLinkedCampaignDm() {
+          return liveCharData().campaignIds is list && (
+            (liveCharData().campaignIds.size() > 0 && isDmOfCampaign(liveCharData().campaignIds[0]))
+            || (liveCharData().campaignIds.size() > 1 && isDmOfCampaign(liveCharData().campaignIds[1]))
+            || (liveCharData().campaignIds.size() > 2 && isDmOfCampaign(liveCharData().campaignIds[2]))
+          );
+        }
+        // DM-granted controller (campaign doc controlGrants: charId → uid):
+        // a member the DM handed this character to — companions, covering
+        // an absent player — may run its live vitals. Same unrolled
+        // campaignIds pattern; the grant lives on the DM-writable campaign
+        // doc, so scope and revocation are the DM's alone.
+        function isGrantedController(cid) {
+          // Map.get with defaults — direct [key] access on a missing map
+          // or key ERRORS in rules (denies the whole request).
+          return get(/databases/$(database)/documents/campaigns/$(cid))
+            .data.get('controlGrants', {}).get(charId, '') == request.auth.uid;
+        }
+        function isLinkedGrantedController() {
+          return liveCharData().campaignIds is list && (
+            (liveCharData().campaignIds.size() > 0 && isGrantedController(liveCharData().campaignIds[0]))
+            || (liveCharData().campaignIds.size() > 1 && isGrantedController(liveCharData().campaignIds[1]))
+            || (liveCharData().campaignIds.size() > 2 && isGrantedController(liveCharData().campaignIds[2]))
+          );
+        }
+        // 0.8.353 (V-PERM-C, plan decision 7): a co-DM (or a non-owner 'dm' row) of the campaign the live doc names
+        // (`campaignId`, which the player's table stamps) — the same reach the owner already had through the arm
+        // above. A co-DM hosting "Run with the engine", landing a player's heal or a surge change, may now write
+        // exactly the live docs the owner's tab may: before, a character linked to the campaign fourth or later (or
+        // not yet linked, played at this table) was the owner's alone, so a co-DM running the table alone could not
+        // mirror it and the change waited.
+        function isDmOfLiveCampaign() {
+          return resource != null && resource.data.get('campaignId', null) is string
+            && resource.data.campaignId != ''
+            && isDmOfCampaign(resource.data.campaignId);
+        }
+        allow read, write: if request.auth != null && (
+          request.auth.uid == liveCharData().ownerUid
+          || (resource != null && resource.data.campaignId != null
+              && request.auth.uid == get(/databases/$(database)/documents/campaigns/$(resource.data.campaignId)).data.dmUid)
+          || isDmOfLiveCampaign()
+          || isLinkedCampaignDm()
+          || isLinkedGrantedController()
+        );
+      }
+    }
+
+    // Power card decks: owner-only CRUD (private saved card collections)
+    match /powerCardDecks/{deckId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+    }
+
+    // Compendium pinboard: one doc per user, doc id = uid (owner-only)
+    match /pinboards/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Release metadata (stamped by the deploy pipeline via admin SDK).
+    // Public read: the Discord status bot and any "what's live" surface.
+    match /meta/{docId} {
+      allow read: if true;
+    }
+
+    // Public-profile mirror: the sanitized subset of users/{uid} that
+    // visitor-facing pages read (users/{uid} stays owner-only — email).
+    // A username written here must be one this account has claimed (holdsUsername, above); a save that leaves the
+    // name as it was is not checked again.
+    match /publicProfiles/{uid} {
+      allow read: if true;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(
+             ['username', 'displayName', 'bio', 'publicProfile', 'createdAt', 'updatedAt'])
+        && (!('bio' in request.resource.data)
+            || (request.resource.data.bio is string && request.resource.data.bio.size() <= 300))
+        && ((resource != null
+             && request.resource.data.get('username', null) == resource.data.get('username', null))
+            || holdsUsername(request.resource.data.get('username', null)));
+    }
+
+    // Collections: named shareable lists of compendium entries. Private
+    // by default; 'unlisted' = anyone with the link can read (the
+    // homebrewPacks pattern). Owner-only writes, capped entry array.
+    match /collections/{collectionId} {
+      function validCollection() {
+        return request.resource.data.name is string
+          && request.resource.data.name.size() <= 80
+          && request.resource.data.description is string
+          && request.resource.data.description.size() <= 500
+          && request.resource.data.visibility in ['private', 'unlisted']
+          && request.resource.data.entries is list
+          && request.resource.data.entries.size() <= 300;
+      }
+      // 'unlisted' opens a collection to whoever has its id (a get); a query lists only the owner's own.
+      allow get: if resource.data.visibility == 'unlisted'
+        || (request.auth != null && request.auth.uid == resource.data.ownerUid);
+      allow list: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid
+        && validCollection();
+      allow update: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid
+        && request.resource.data.ownerUid == resource.data.ownerUid
+        && validCollection();
+      allow delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+    }
+
+    // DM prep documents: saved encounters + skill challenges (owner-only)
+    match /encounters/{encId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+    }
+    match /skillChallenges/{scId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+    }
+    // Trap/hazard designs (roadmap B4) — same owner-only prep-doc shape.
+    match /traps/{trapId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+    }
+
+    // Homebrew packs: owner CRUD, shared users + public/unlisted read
+    match /homebrewPacks/{packId} {
+      // 0.8.317 round 2 — the subscriber count follows ONE document per
+      // subscriber, homebrewPacks/{packId}/subscribers/{uid}, which only that
+      // uid creates or deletes, and only together with the count in the same
+      // batch (the subscribers rules below). +1 only when the reader's
+      // subscriber document does not exist before the batch and does after,
+      // -1 only the reverse. A list toggle (users/{uid}.subscribedPackIds)
+      // no longer moves the count at all, and one reader counts once.
+      function subscribedBefore() {
+        return exists(/databases/$(database)/documents/homebrewPacks/$(packId)/subscribers/$(request.auth.uid));
+      }
+      function subscribedAfter() {
+        return existsAfter(/databases/$(database)/documents/homebrewPacks/$(packId)/subscribers/$(request.auth.uid));
+      }
+      function subscriptionMovesBy(delta) {
+        return (delta == 1 && subscribedAfter() && !subscribedBefore())
+          || (delta == -1 && !subscribedAfter() && subscribedBefore());
+      }
+
+      // 'unlisted' opens a pack to whoever has its id (a get); a query sees only public packs, the caller's own, and
+      // packs shared with the caller.
+      allow get: if resource.data.visibility in ['public', 'unlisted']
+        || (request.auth != null && request.auth.uid == resource.data.ownerUid)
+        || (request.auth != null && request.auth.uid in resource.data.sharedWith);
+      allow list: if resource.data.visibility == 'public'
+        || (request.auth != null && request.auth.uid == resource.data.ownerUid)
+        || (request.auth != null && request.auth.uid in resource.data.sharedWith);
+      // The endorsement count follows the endorsement documents the same way: +1 only in the batch where the
+      // caller's own endorsements/{uid} appears, -1 only where it goes.
+      function endorsedBefore() {
+        return exists(/databases/$(database)/documents/homebrewPacks/$(packId)/endorsements/$(request.auth.uid));
+      }
+      function endorsedAfter() {
+        return existsAfter(/databases/$(database)/documents/homebrewPacks/$(packId)/endorsements/$(request.auth.uid));
+      }
+      function endorsementMovesBy(delta) {
+        return (delta == 1 && endorsedAfter() && !endorsedBefore())
+          || (delta == -1 && !endorsedAfter() && endorsedBefore());
+      }
+      // A pack the caller may read: public or unlisted, shared with them, or their own.
+      function readsThisPack() {
+        return resource.data.visibility in ['public', 'unlisted']
+          || request.auth.uid in resource.data.get('sharedWith', [])
+          || resource.data.ownerUid == request.auth.uid;
+      }
+      // Counts other people's actions move, and the site's own 'featured' mark: a pack's owner never sets them.
+      // ratingCount / ratingAverage are written only by the Cloud Function that recounts a pack's ratings.
+      function sitePackFields() {
+        return ['featured', 'ratingCount', 'ratingAverage', 'endorseCount', 'subscriberCount', 'ownerUid'];
+      }
+
+      // A new pack is the caller's own and starts with nothing counted and no 'featured' mark.
+      allow create: if request.auth != null
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.get('featured', false) == false
+        && request.resource.data.get('ratingCount', 0) == 0
+        && request.resource.data.get('ratingAverage', 0) == 0
+        && request.resource.data.get('endorseCount', 0) == 0
+        && request.resource.data.get('subscriberCount', 0) == 0
+        && request.resource.data.get('entryCount', 0) == 0
+        && request.resource.data.get('hiddenEntryCount', 0) == 0;
+      allow update: if request.auth != null
+        && ((resource.data.ownerUid == request.auth.uid
+             && !request.resource.data.diff(resource.data).affectedKeys().hasAny(sitePackFields()))
+            // Site owner curation: 'featured' flag only (roadmap C3).
+            || (isOwner()
+                && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['featured'])
+                && request.resource.data.featured is bool)
+            // Endorsement count: moves by one, only with the caller's own endorsement document appearing or going in
+            // the same batch (endorsementMovesBy, above), on a pack the caller can read.
+            || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['endorseCount'])
+                && readsThisPack()
+                && request.resource.data.endorseCount is int
+                && request.resource.data.endorseCount >= 0
+                && endorsementMovesBy(request.resource.data.endorseCount - resource.data.get('endorseCount', 0)))
+            // Subscriber count (0.8.317 round 2): moves by one, and only in
+            // the same batch as the reader's own subscriber document appearing
+            // (+1) or going (-1) (subscriptionMovesBy, above), on a pack the
+            // reader can read. There was no arm at all before, so every
+            // subscribe to somebody else's pack was refused at the count
+            // (telemetry: HomebrewPackDetailPage, /homebrew) and it never moved.
+            || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['subscriberCount'])
+                && (resource.data.visibility in ['public', 'unlisted']
+                    || request.auth.uid in resource.data.get('sharedWith', [])
+                    || resource.data.ownerUid == request.auth.uid)
+                && request.resource.data.subscriberCount is int
+                && request.resource.data.subscriberCount >= 0
+                && subscriptionMovesBy(request.resource.data.subscriberCount - resource.data.get('subscriberCount', 0))));
+      allow delete: if request.auth != null
+        && resource.data.ownerUid == request.auth.uid;
+
+      // 0.8.351 (H-GIFT2, decision 20): DM-only homebrew is a LOCK, not only a display filter. Every entry carries
+      // its resolved `visibility` ('players' | 'dm'; scripts/backfill-homebrew-visibility-1105.mjs stamped
+      // the old ones). A 'dm' entry reads only for the pack's owner and the holders of a reader document
+      // (hiddenReaders/{uid}, below): `all == true` opens every hidden entry (a list query too), `entryIds` single
+      // entries by get. Anyone else lists with `where('visibility', '==', 'players')` — an unfiltered list by a
+      // reader without `all` is refused, because it could return a hidden entry. An entry with no `visibility`
+      // (not yet backfilled) reads as before for a get; a list query never returns it to a non-owner.
+      // A reader document also opens the pack's entries to a member the pack was never shared with (a revealed
+      // item of the DM's private pack).
+      match /entries/{entryId} {
+        function packData() {
+          return get(/databases/$(database)/documents/homebrewPacks/$(packId)).data;
+        }
+        function readerPath() {
+          return /databases/$(database)/documents/homebrewPacks/$(packId)/hiddenReaders/$(request.auth.uid);
+        }
+        function hasReaderDoc() {
+          return request.auth != null && exists(readerPath());
+        }
+        function readsPack() {
+          return packData().visibility in ['public', 'unlisted']
+            || (request.auth != null && request.auth.uid == packData().ownerUid)
+            || (request.auth != null && request.auth.uid in packData().sharedWith)
+            || hasReaderDoc();
+        }
+        function seesAllHidden() {
+          return request.auth != null
+            && (request.auth.uid == packData().ownerUid
+                || (hasReaderDoc() && get(readerPath()).data.get('all', false) == true));
+        }
+        function seesThisHidden() {
+          return hasReaderDoc() && entryId in get(readerPath()).data.get('entryIds', []);
+        }
+        // A list must be PROVABLY free of hidden entries from its own filter, so it reads `== 'players'` (a `!=`
+        // test let an unfiltered query through in the emulator); a get judges the one document it reads.
+        allow get: if readsPack()
+          && (!('visibility' in resource.data) || resource.data.visibility != 'dm'
+              || seesAllHidden() || seesThisHidden());
+        allow list: if readsPack()
+          && (resource.data.visibility == 'players' || seesAllHidden());
+        allow write: if request.auth != null
+          && request.auth.uid == get(/databases/$(database)/documents/homebrewPacks/$(packId)).data.ownerUid;
+      }
+
+      // 0.8.351 (H-GIFT2): who besides the owner may read the pack's DM-only entries (packages/shared/src/
+      // homebrewReaders.ts). Written by the pack's owner alone (the owner's client syncs them from the campaigns
+      // the owner runs; the server's join route writes a joining player's through the admin SDK). The reader may
+      // read their own document (the client reads it to know how to list); nobody else sees who holds one.
+      match /hiddenReaders/{uid} {
+        function packOwnerUid() {
+          return get(/databases/$(database)/documents/homebrewPacks/$(packId)).data.ownerUid;
+        }
+        allow read: if request.auth != null && (request.auth.uid == uid || request.auth.uid == packOwnerUid());
+        allow create, update: if request.auth != null && request.auth.uid == packOwnerUid()
+          && request.resource.data.keys().hasOnly(['all', 'entryIds', 'campaignIds', 'updatedAt'])
+          && request.resource.data.all is bool
+          && request.resource.data.entryIds is list
+          && request.resource.data.entryIds.size() <= 500
+          && request.resource.data.campaignIds is list;
+        allow delete: if request.auth != null && request.auth.uid == packOwnerUid();
+      }
+
+      // One document per subscriber (0.8.317 round 2) — what subscriberCount
+      // counts. Only that uid creates or deletes it, and only in the same
+      // batch as the pack's count moving by exactly one (+1 with the create,
+      // -1 with the delete; get() is the count before the batch, getAfter()
+      // after it). The subscriber's own list stays in users/{uid}.
+      match /subscribers/{uid} {
+        function packCountBefore() {
+          return get(/databases/$(database)/documents/homebrewPacks/$(packId)).data.get('subscriberCount', 0);
+        }
+        function packCountAfter() {
+          return getAfter(/databases/$(database)/documents/homebrewPacks/$(packId)).data.get('subscriberCount', 0);
+        }
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow create: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['uid', 'createdAt'])
+          && request.resource.data.uid == uid
+          && packCountAfter() == packCountBefore() + 1;
+        allow delete: if request.auth != null && request.auth.uid == uid
+          && packCountAfter() == packCountBefore() - 1;
+      }
+
+      // Pack ratings: anyone can read; a signed-in user writes their own, the shape ratePack writes (1–5 whole
+      // stars, a short review), on a pack they can read and do not own. The pack's ratingCount / ratingAverage are
+      // recounted from these documents by a Cloud Function (functions/packRatings.js), never by a client.
+      match /ratings/{uid} {
+        function ratedPack() {
+          return get(/databases/$(database)/documents/homebrewPacks/$(packId)).data;
+        }
+        allow read: if true;
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['uid', 'username', 'stars', 'review', 'createdAt', 'updatedAt'])
+          && request.resource.data.uid == uid
+          && request.resource.data.stars is int
+          && request.resource.data.stars >= 1
+          && request.resource.data.stars <= 5
+          && request.resource.data.username is string
+          && request.resource.data.username.size() <= 40
+          && request.resource.data.review is string
+          && request.resource.data.review.size() <= 2000
+          && request.resource.data.updatedAt == request.time
+          && (request.resource.data.createdAt == request.time
+              || (resource != null && request.resource.data.createdAt == resource.data.get('createdAt', null)))
+          && ratedPack().ownerUid != request.auth.uid
+          && (ratedPack().visibility in ['public', 'unlisted']
+              || request.auth.uid in ratedPack().get('sharedWith', []));
+        allow delete: if request.auth != null && request.auth.uid == uid;
+      }
+
+      // "Worked at my table" endorsements (roadmap C3): the structured,
+      // cheap-to-moderate trust signal — one per user, no free text.
+      // Created and deleted only in the same batch as the pack's endorseCount moving by one (+1 with the create,
+      // -1 with the delete), the subscribers pattern above.
+      match /endorsements/{uid} {
+        function endorseCountBefore() {
+          return get(/databases/$(database)/documents/homebrewPacks/$(packId)).data.get('endorseCount', 0);
+        }
+        function endorseCountAfter() {
+          return getAfter(/databases/$(database)/documents/homebrewPacks/$(packId)).data.get('endorseCount', 0);
+        }
+        allow read: if true;
+        allow create: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.uid == uid
+          && request.resource.data.keys().hasOnly(['uid', 'username', 'createdAt'])
+          && request.resource.data.get('username', '') is string
+          && request.resource.data.get('username', '').size() <= 40
+          && endorseCountAfter() == endorseCountBefore() + 1;
+        // Taking one back moves the count down by one. A pack whose count fell out of step before these rules and
+        // already reads 0 still lets a reader take theirs back: the count stays at 0, it never goes below.
+        allow delete: if request.auth != null && request.auth.uid == uid
+          && (endorseCountAfter() == endorseCountBefore() - 1
+              || (endorseCountBefore() <= 0 && endorseCountAfter() == endorseCountBefore()));
+      }
+    }
+
+    // Community stats, likes and comments: no page writes them (the client helper that did was never imported and
+    // has been removed), so new writes are closed — a publicly readable comment collection and counters any
+    // signed-in user could move would serve no one. What exists stays readable, and a user may still remove their
+    // own like or comment. Reopen with validated shapes when a page needs them.
+    match /communityStats/{docId} {
+      allow read: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Community likes: doc id is {contentType}:{contentId}:{uid} — a user
+    // may only remove THEIR OWN like.
+    match /communityLikes/{docId} {
+      allow read: if true;
+      allow create: if false;
+      allow delete: if request.auth != null
+        && docId.split(':').size() == 3
+        && docId.split(':')[2] == request.auth.uid;
+    }
+
+    // Community comments: anyone can read, the author may delete their own.
+    match /communityComments/{docId}/comments/{commentId} {
+      allow read: if true;
+      allow create: if false;
+      allow delete: if request.auth != null
+        && resource.data.uid == request.auth.uid;
+    }
+
+    // Who runs the site: ONE document, meta/site { ownerUid, adminUids, qaViewerUids }, written only with the
+    // Admin SDK (scripts/set-site-identity.mjs; the meta block has no client writes). The API's admin routes and
+    // the client's owner controls read the same document. No document, or no ownerUid in it, means nobody is the
+    // site owner: every owner-only arm denies.
+    function siteIdentityPath() {
+      return /databases/$(database)/documents/meta/site;
+    }
+    function isOwner() {
+      return request.auth != null
+        && exists(siteIdentityPath())
+        && get(siteIdentityPath()).data.get('ownerUid', '') == request.auth.uid;
+    }
+
+    // Read-only QA viewer (the tester account, 2026-08-28): may READ the
+    // admin dashboards' collections so the admin page can be QA'd. Never
+    // grants update/delete — pair it with isOwner on reads only.
+    // The viewers are meta/site's qaViewerUids.
+    function isQaViewer() {
+      return request.auth != null
+        && exists(siteIdentityPath())
+        && request.auth.uid in get(siteIdentityPath()).data.get('qaViewerUids', []);
+    }
+
+    // Bug reports (human-submitted, the old report form): the form is no longer reachable from any page
+    // (AppLayout never opens BugReportModal; reports go to the public tracker, /bugs), so nothing creates these
+    // any more and creation is closed. The site owner still reads, updates and deletes the ones that exist.
+    match /bug_reports/{reportId} {
+      allow create: if false;
+      allow read, update, delete: if isOwner();
+    }
+
+    // Error reports (automatic crash telemetry from main.ts): anyone can
+    // create a well-formed auto report, owner can read/update/delete.
+    // Signed-out visitors' crashes count too, so creation stays open to them; every field has the type and the
+    // size main.ts writes (reportError trims each one), so a report stays a few kilobytes.
+    function optString(field, max) {
+      return !(field in request.resource.data)
+        || request.resource.data[field] == null
+        || (request.resource.data[field] is string && request.resource.data[field].size() <= max);
+    }
+    function optTrailItem(i) {
+      return request.resource.data.trail.size() <= i
+        || (request.resource.data.trail[i] is string && request.resource.data.trail[i].size() <= 200);
+    }
+    match /error_reports/{reportId} {
+      allow create: if request.resource.data.type == 'auto'
+        && request.resource.data.message is string
+        && request.resource.data.message.size() <= 500
+        && request.resource.data.keys().hasOnly(
+             ['type', 'message', 'source', 'stack', 'url', 'userAgent', 'appVersion', 'timestamp',
+              'component', 'uid',
+              // Environment snapshot (2026-08-28): screen/route/network
+              // context so triage sees what the user was on. trail holds
+              // route PATTERNS only (no ids), sessionId is per-page-load.
+              'errorName', 'route', 'trail', 'sessionId', 'viewport', 'screen',
+              'dpr', 'deviceClass', 'online', 'connection', 'memMb'])
+        && optString('source', 200)
+        && optString('stack', 1000)
+        && optString('url', 500)
+        && optString('userAgent', 200)
+        && optString('appVersion', 40)
+        && optString('component', 100)
+        && optString('errorName', 60)
+        && optString('route', 200)
+        && optString('sessionId', 40)
+        && optString('viewport', 40)
+        && optString('screen', 40)
+        && optString('deviceClass', 20)
+        && optString('connection', 40)
+        && (!('dpr' in request.resource.data) || request.resource.data.dpr == null || request.resource.data.dpr is number)
+        && (!('memMb' in request.resource.data) || request.resource.data.memMb == null || request.resource.data.memMb is number)
+        && (!('online' in request.resource.data) || request.resource.data.online == null || request.resource.data.online is bool)
+        && (!('timestamp' in request.resource.data) || request.resource.data.timestamp == request.time)
+        // trail: the last 8 route patterns at most (main.ts keeps routeTrail.slice(-8)).
+        && (!('trail' in request.resource.data)
+            || (request.resource.data.trail is list
+                && request.resource.data.trail.size() <= 8
+                && optTrailItem(0) && optTrailItem(1) && optTrailItem(2) && optTrailItem(3)
+                && optTrailItem(4) && optTrailItem(5) && optTrailItem(6) && optTrailItem(7)))
+        // uid is self-reported for triage; it may only be the caller's own
+        && (!('uid' in request.resource.data)
+            || request.resource.data.uid == null
+            || (request.auth != null && request.resource.data.uid == request.auth.uid));
+      allow read: if isOwner() || isQaViewer();
+      allow update, delete: if isOwner();
+    }
+
+    // Proving Grounds telemetry (wave-4 shakedown): friction breadcrumbs
+    // from live runs — movement rejects, gate refusals, trap/challenge
+    // outcomes, run endings. Signed-in create only, size-capped; reads
+    // are admin-SDK only (scripts/proving-telemetry-digest.mjs).
+    match /provingTelemetry/{eventId} {
+      allow create: if request.auth != null
+        && request.resource.data.event is string
+        && request.resource.data.event.size() <= 60
+        && request.resource.data.size() <= 24;
+      allow read, update, delete: if isOwner();
+    }
+
+    // Content reports: authenticated users can create, owner can read/delete
+    // Campaign recruitment listings (roadmap C4): the ONLY public-readable
+    // campaign surface. Opt-in, DM-owned; the campaign doc stays private.
+    match /campaignListings/{campaignId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.dmUid == request.auth.uid
+        && request.resource.data.campaignId == campaignId
+        && request.resource.data.pitch is string
+        && request.resource.data.pitch.size() <= 2000
+        && get(/databases/$(database)/documents/campaigns/$(campaignId)).data.dmUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.dmUid == request.auth.uid;
+
+      // Seat requests: one per user (doc id = uid). The requester reads
+      // and withdraws their own; the DM reads the queue and answers.
+      // Acceptance places the invite code IN the request doc — the whole
+      // join loop completes with zero cross-user messaging surface.
+      match /requests/{uid} {
+        allow create: if request.auth != null
+          && request.auth.uid == uid
+          && request.resource.data.uid == uid
+          && request.resource.data.status == 'new'
+          && request.resource.data.message is string
+          && request.resource.data.message.size() <= 300
+          && request.resource.data.keys().hasOnly(
+               ['uid', 'username', 'message', 'status', 'inviteCode', 'createdAt']);
+        allow read, delete: if request.auth != null && (
+          request.auth.uid == uid
+          || get(/databases/$(database)/documents/campaignListings/$(campaignId)).data.dmUid == request.auth.uid
+        );
+        allow update: if request.auth != null
+          && get(/databases/$(database)/documents/campaignListings/$(campaignId)).data.dmUid == request.auth.uid;
+      }
+    }
+
+    // Item wishlists (roadmap A3): a wish is not a secret — any signed-in
+    // user may read (the DM aggregates the party's lists); only the owner
+    // writes. Doc id = compendium entry id, so one star per item.
+    match /wishlists/{uid}/items/{entryId} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 120
+        && request.resource.data.keys().hasOnly(
+             ['id', 'internalId', 'name', 'category', 'level', 'goldCost', 'addedAt']);
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // LFG board (roadmap C1): players looking for a game. ONE post per
+    // user (doc id = uid) — spam-resistant by construction. Public read;
+    // contact stays whatever the poster typed (Discord handle) — no
+    // in-app messaging surface. Owner (site) can delete for moderation.
+    match /lfg/{uid} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.uid == uid
+        && request.resource.data.note is string
+        && request.resource.data.note.size() <= 500
+        && request.resource.data.contact is string
+        && request.resource.data.contact.size() <= 60
+        && request.resource.data.timezone is string
+        && request.resource.data.timezone.size() <= 60
+        && request.resource.data.format in ['vtt', 'in-person', 'play-by-post', 'any']
+        && request.resource.data.experience in ['new', 'returning', 'veteran']
+        && request.resource.data.keys().hasOnly(
+             ['uid', 'username', 'note', 'contact', 'timezone', 'format',
+              'experience', 'createdAt', 'updatedAt']);
+      allow delete: if isOwner() || (request.auth != null && request.auth.uid == uid);
+    }
+
+    match /reports/{reportId} {
+      // A reported campaign message (targetType 'message') carries NO
+      // snapshot from the client: a client could type anything into one.
+      // onMessageReportCreated copies the real message into private/snapshot
+      // below, and only when the reporter is in that conversation.
+      // The shape submitContentReport writes, and nothing else: a report enters the queue as 'new' (only the site
+      // owner moves it on), and its free text is capped.
+      allow create: if request.auth != null
+        && request.resource.data.reporterUid == request.auth.uid
+        && !(request.resource.data.get('targetType', '') == 'message'
+             && 'snapshot' in request.resource.data)
+        && request.resource.data.keys().hasOnly(
+             ['reporterUid', 'reporterUsername', 'targetType', 'targetId', 'parentId', 'reason', 'description',
+              'contentUrl', 'status', 'createdAt'])
+        && request.resource.data.get('status', 'new') == 'new'
+        && request.resource.data.get('targetType', '') is string
+        && request.resource.data.get('targetType', '').size() <= 40
+        && request.resource.data.get('targetId', '') is string
+        && request.resource.data.get('targetId', '').size() <= 300
+        && (request.resource.data.get('parentId', null) == null
+            || (request.resource.data.parentId is string && request.resource.data.parentId.size() <= 300))
+        && request.resource.data.get('reporterUsername', '') is string
+        && request.resource.data.get('reporterUsername', '').size() <= 100
+        && request.resource.data.get('reason', '') is string
+        && request.resource.data.get('reason', '').size() <= 2000
+        && request.resource.data.get('description', '') is string
+        && request.resource.data.get('description', '').size() <= 2000
+        && (request.resource.data.get('contentUrl', null) == null
+            || (request.resource.data.contentUrl is string && request.resource.data.contentUrl.size() <= 1000));
+      // Owner reviews: resolve/dismiss updates the status in place.
+      // QA viewer sees the queue read-only.
+      allow read: if isOwner() || isQaViewer();
+      allow update, delete: if isOwner();
+
+      // The server-verified copy of a reported message (functions write it
+      // with the admin SDK). What a private conversation said: the site
+      // owner only — not the QA viewer, not the reporter, no client writes.
+      match /private/{docId} {
+        allow read: if isOwner();
+      }
+    }
+
+    // Screenshots on tracker issues and comments are links people open, so each one must be a download address of
+    // a file uploaded under THIS issue's folder in the site's storage bucket (issue-screenshots/{issueId}/…, as
+    // uploadScreenshot builds it: https://firebasestorage.googleapis.com/v0/b/<bucket>/o/issue-screenshots%2F
+    // <issueId>%2F…?alt=media&token=…). At most 5 (the submit and comment forms keep 5). Rules cannot loop, so the
+    // five places are checked one by one.
+    function screenshotUrlOk(u, issueId) {
+      return u is string && u.size() <= 1000
+        && issueId.matches('^[A-Za-z0-9_-]{1,64}$')
+        && u.matches('^https://firebasestorage[.]googleapis[.]com/v0/b/[a-z0-9._-]+/o/issue-screenshots%2F'
+                     + issueId + '%2F[A-Za-z0-9._%-]+[?]alt=media(&token=[A-Za-z0-9-]+)?$');
+    }
+    function screenshotsOk(list, issueId) {
+      return list is list && list.size() <= 5
+        && (list.size() < 1 || screenshotUrlOk(list[0], issueId))
+        && (list.size() < 2 || screenshotUrlOk(list[1], issueId))
+        && (list.size() < 3 || screenshotUrlOk(list[2], issueId))
+        && (list.size() < 4 || screenshotUrlOk(list[3], issueId))
+        && (list.size() < 5 || screenshotUrlOk(list[4], issueId));
+    }
+
+    // Issue tracker: anyone can read, authenticated users create + vote,
+    // site owner can update status. Comments are subcollection.
+    match /issues/{issueId} {
+      allow read: if true;
+      // A new issue is exactly what createIssue writes (IssueSubmitPage and the run screen's report both call it):
+      // filed by the caller, status 'reported' with no resolution, the reporter's own single vote, server clock.
+      // Fields the server keeps (discordMessageId) or the site owner sets (status changes, resolution) cannot be
+      // brought in on a new document.
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(
+             ['title', 'description', 'type', 'category', 'location', 'status', 'resolution', 'resolvedInVersion',
+              'reporterUid', 'reporterName', 'screenshots', 'votes', 'voters', 'diagnostics', 'createdAt', 'updatedAt'])
+        && request.resource.data.keys().hasAll(
+             ['title', 'description', 'type', 'category', 'location', 'status', 'reporterUid', 'reporterName',
+              'screenshots', 'votes', 'voters', 'createdAt', 'updatedAt'])
+        && request.resource.data.reporterUid == request.auth.uid
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 1
+        && request.resource.data.title.size() <= 200
+        && request.resource.data.description is string
+        && request.resource.data.description.size() >= 1
+        && request.resource.data.description.size() <= 20000
+        && request.resource.data.type in ['bug', 'feature', 'layout']
+        && request.resource.data.category in ['class', 'race', 'powers', 'feats', 'equipment', 'skills', 'abilities',
+             'defenses', 'layout', 'sheet', 'compendium', 'homebrew', 'monsters', 'maps', 'account', 'other']
+        && request.resource.data.location is string
+        && request.resource.data.location.size() <= 200
+        && request.resource.data.status == 'reported'
+        && request.resource.data.get('resolution', null) == null
+        && request.resource.data.get('resolvedInVersion', null) == null
+        && request.resource.data.reporterName is string
+        && request.resource.data.reporterName.size() <= 100
+        && screenshotsOk(request.resource.data.screenshots, issueId)
+        && request.resource.data.votes == 1
+        && request.resource.data.voters == [request.auth.uid]
+        && (request.resource.data.get('diagnostics', null) == null
+            || (request.resource.data.diagnostics is map
+                && request.resource.data.diagnostics.keys().hasOnly(
+                     ['appVersion', 'buildTimestamp', 'userAgent', 'viewport', 'currentRoute', 'characterPayload',
+                      'computedStats', 'computedDefenses', 'grantedNames', 'appliedEntriesCount', 'recentErrors',
+                      'failedRequests'])))
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+      // Allow voters to update votes/voters fields, owner can update anything.
+      // Voting is add-or-remove-YOURSELF only, with the count staying in
+      // sync — the old rule let any user write arbitrary vote totals.
+      // Any signed-in user may REOPEN a resolved/closed issue (status back to
+      // 'reported') — fixes marked resolved that didn't actually fix it.
+      allow update: if isOwner()
+        || (request.auth != null
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes', 'voters'])
+            && request.resource.data.votes == request.resource.data.voters.size()
+            && (
+              // upvote: voters gains exactly your uid
+              (request.resource.data.voters.size() == resource.data.voters.size() + 1
+                && request.resource.data.voters.hasAll(resource.data.voters)
+                && request.auth.uid in request.resource.data.voters
+                && !(request.auth.uid in resource.data.voters))
+              ||
+              // unvote: voters loses exactly your uid
+              (request.resource.data.voters.size() == resource.data.voters.size() - 1
+                && resource.data.voters.hasAll(request.resource.data.voters)
+                && request.auth.uid in resource.data.voters
+                && !(request.auth.uid in request.resource.data.voters))
+            ))
+        || (request.auth != null
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt'])
+            && resource.data.status in ['resolved', 'closed']
+            && request.resource.data.status == 'reported'
+            && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['updatedAt'])
+                || request.resource.data.updatedAt == request.time)
+            )
+        // Commenting bumps the parent's updatedAt so lists sort by real
+        // activity. Non-owner comments had this touch rejected — the
+        // comment itself landed, but the client logged a misleading
+        // "Comment failed" and the timestamp went stale (2026-08-27).
+        // Only to the server clock, so nobody pins an issue to the top of the "updated" sort.
+        || (request.auth != null
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['updatedAt'])
+            && request.resource.data.updatedAt == request.time
+            );
+      allow delete: if isOwner();
+
+      // A comment is exactly what addIssueComment writes. `isAdmin` puts the site's badge on it and changes what
+      // the Discord mirror does, so only the site owner may set it true. Screenshots as for issues (above).
+      match /comments/{commentId} {
+        allow read: if true;
+        allow create: if request.auth != null
+          && request.resource.data.keys().hasOnly(
+               ['authorUid', 'authorName', 'isAdmin', 'text', 'screenshots', 'action', 'createdAt'])
+          && request.resource.data.keys().hasAll(['authorUid', 'authorName', 'isAdmin', 'text', 'createdAt'])
+          && request.resource.data.authorUid == request.auth.uid
+          && request.resource.data.authorName is string
+          && request.resource.data.authorName.size() <= 100
+          && request.resource.data.isAdmin is bool
+          && (request.resource.data.isAdmin == false || isOwner())
+          && request.resource.data.text is string
+          && request.resource.data.text.size() >= 1
+          && request.resource.data.text.size() <= 10000
+          && screenshotsOk(request.resource.data.get('screenshots', []), issueId)
+          && request.resource.data.get('action', 'reopen') == 'reopen'
+          && request.resource.data.createdAt == request.time;
+        allow delete: if isOwner()
+          || (request.auth != null && resource.data.authorUid == request.auth.uid);
+      }
+    }
+
+    // ── Proving Grounds ─────────────────────────────────────
+    // Weekly Gauntlet leaderboards: anyone reads, ONLY the server writes
+    // (submission endpoint validates seed/band/roster with the admin SDK).
+    match /gauntletBoards/{weekId} {
+      allow read: if true;
+      match /entries/{runId} {
+        allow read: if true;
+      }
+    }
+    // Durable run summaries (outlive the run campaign's TTL sweep):
+    // server-written; readable by the run's participants.
+    match /provingResults/{runId} {
+      allow read: if request.auth != null
+        && request.auth.uid in resource.data.memberUids;
+    }
+
+    // Invite codes. Only the server's join route looks a code up (Admin SDK),
+    // and it accepts a code only when the campaign it names currently shows
+    // that same code — so a code document by itself opens nothing.
+    //  - Nobody lists codes, and an existing code is not readable from a
+    //    page: what it holds (a campaign id, its owner) is the server's to
+    //    match. A read of a code that does not exist is allowed and answers
+    //    "free"; pages from before this change check that before creating.
+    //  - A code is created only by the owner (dmUid) of the campaign it
+    //    names, as themselves, with exactly the fields the client writes and
+    //    the server's clock. The campaign is written first (createCampaign,
+    //    createProvingRun), so the get() below sees it.
+    //  - A code is never rewritten: a create over an existing code is an
+    //    update, and there is no update grant. Its creator may delete it.
+    match /inviteCodes/{code} {
+      allow get: if request.auth != null && resource == null;
+      allow list: if false;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['campaignId', 'createdBy', 'createdAt'])
+        && request.resource.data.keys().hasAll(['campaignId', 'createdBy', 'createdAt'])
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.campaignId is string
+        && request.resource.data.campaignId.size() > 0
+        && request.resource.data.campaignId.size() <= 128
+        && !request.resource.data.campaignId.matches('.*/.*')
+        && code.size() <= 64
+        && exists(/databases/$(database)/documents/campaigns/$(request.resource.data.campaignId))
+        && get(/databases/$(database)/documents/campaigns/$(request.resource.data.campaignId)).data.dmUid == request.auth.uid;
+      allow delete: if request.auth != null
+        && resource.data.createdBy == request.auth.uid;
+    }
+
+    // Campaigns: members can read, DM/Co-DM can write, server handles join
+    match /campaigns/{campaignId} {
+      // Helper: check if user is a campaign member
+      function isMember() {
+        return request.auth != null
+          && request.auth.uid in resource.data.memberUids;
+      }
+      // Helper: check if user is DM
+      function isDM() {
+        return request.auth != null
+          && request.auth.uid == resource.data.dmUid;
+      }
+      // Helper: check if user is DM or Co-DM (reads member document)
+      function isDMorCoDM() {
+        return request.auth != null
+          && (request.auth.uid == get(/databases/$(database)/documents/campaigns/$(campaignId)).data.dmUid
+              || get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid)).data.role in ['dm', 'co-dm']);
+      }
+      // Helper: check membership via campaign doc
+      function isCampaignMember() {
+        return request.auth != null
+          && request.auth.uid in get(/databases/$(database)/documents/campaigns/$(campaignId)).data.memberUids;
+      }
+
+      // 0.8.317 round 2: a co-DM who takes a character off the campaign
+      // ("Remove from campaign") clears what the DM had set on it — its
+      // "Played by" hand-over (controlGrants) and the hidden flag
+      // (hiddenCharacterIds). Only the dmUid owner could write this document,
+      // so a co-DM's removal left both behind. Clearing only: entries may
+      // leave those two fields, none may be added or changed, and nothing
+      // else on the campaign moves. The hidden list after the write must be
+      // the list before it with every copy of the cleared ids taken out —
+      // `before.removeAll(before.removeAll(after))`: the order and any repeat
+      // already there are kept, so no NEW repeat can be padded in, and a list
+      // that already repeated an id can still be cleared (arrayRemove).
+      // updatedAt must be the server's clock (the client writes
+      // serverTimestamp()): members' campaign lists order by it, and a
+      // deleted or back-dated one drops the campaign out of every list.
+      // Handing over and hiding stay the owner's.
+      function clearsMarkersOnly() {
+        let hiddenBefore = resource.data.get('hiddenCharacterIds', []);
+        let hiddenAfter = request.resource.data.get('hiddenCharacterIds', []);
+        return request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['controlGrants', 'hiddenCharacterIds', 'updatedAt'])
+          && request.resource.data.updatedAt == request.time
+          && request.resource.data.get('controlGrants', {})
+               .diff(resource.data.get('controlGrants', {})).addedKeys().size() == 0
+          && request.resource.data.get('controlGrants', {})
+               .diff(resource.data.get('controlGrants', {})).changedKeys().size() == 0
+          && hiddenAfter == hiddenBefore.removeAll(hiddenBefore.removeAll(hiddenAfter));
+      }
+      // 0.8.317 round 2: leaving. "Leave Campaign" deleted the player's own
+      // member row, but taking their uid out of memberUids was the owner's
+      // write alone — refused — so a departed player kept reading the
+      // campaign and every member-gated sub-collection. A member may remove
+      // exactly their OWN uid from memberUids (every copy of it; the rest of
+      // the list untouched, in order) and stamp updatedAt with the server's
+      // clock. Nothing else moves. Their member row must be gone once the
+      // batch lands (leaveCampaign deletes it in the same batch): otherwise a
+      // co-DM could step out of memberUids and keep a 'co-dm' row, which is
+      // what isDMorCoDM() reads.
+      function leavesSelfOnly() {
+        return request.auth != null
+          && request.auth.uid in resource.data.memberUids
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['memberUids', 'updatedAt'])
+          && request.resource.data.updatedAt == request.time
+          && request.resource.data.memberUids == resource.data.memberUids.removeAll([request.auth.uid])
+          && !existsAfter(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid));
+      }
+      // A co-DM's kick (0.8.317 round 2): kickMember deleted the member row,
+      // then the memberUids write was refused for anyone but the owner, so a
+      // player a co-DM kicked kept reading the campaign. A co-DM may now take
+      // exactly ONE uid out of memberUids (every copy of it; the rest in
+      // order) with a server-clock updatedAt, nothing else — never the
+      // owner's, never their own (that is leaving, above), and never a
+      // member who runs the table (a 'dm'/'co-dm' role on their member row,
+      // the field isDMorCoDM reads; a uid with no row runs nothing).
+      // Removing a co-DM stays the owner's.
+      function runsTableHere(uid) {
+        return exists(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(uid))
+          && get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(uid))
+               .data.get('role', 'player') in ['dm', 'co-dm'];
+      }
+      function removesOneMember() {
+        let before = resource.data.memberUids;
+        let after = request.resource.data.memberUids;
+        let gone = before.removeAll(after);
+        return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['memberUids', 'updatedAt'])
+          && request.resource.data.updatedAt == request.time
+          && gone.size() > 0
+          && gone.toSet().size() == 1
+          && after == before.removeAll([gone[0]])
+          && gone[0] != resource.data.dmUid
+          && gone[0] != request.auth.uid
+          && !runsTableHere(gone[0])
+          // and their member row is gone once the batch lands (kickMember
+          // deletes it in the same batch; a uid with no row passes as is), so
+          // a kick cannot leave a row the kicked player keeps writing to
+          && !existsAfter(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(gone[0]));
+      }
+
+      allow read: if request.auth != null
+        && request.auth.uid in resource.data.memberUids;
+      // A new campaign (createCampaign, createProvingRun) is its creator's:
+      // they are dmUid and the only member. A place on somebody's campaign
+      // only ever comes from that person's own step — the server's join
+      // route, with the campaign's current code — so nobody can be listed on
+      // a campaign they did not join (and then see it among their own, be
+      // messaged through it, or have it pick up their homebrew or maps as if
+      // they ran it). The fields the join route reads later must have the
+      // shape the client writes.
+      function createsOwnCampaign() {
+        let d = request.resource.data;
+        return request.auth != null
+          && d.dmUid == request.auth.uid
+          && d.memberUids == [request.auth.uid]
+          && d.get('sharedMapIds', []) is list
+          && d.get('settings', {}) is map
+          && d.get('settings', {}).get('allowedPackIds', []) is list
+          && d.get('inviteCode', '') is string;
+      }
+      // Every write by the owner keeps the owner the owner, and never ADDS
+      // anyone to memberUids (taking people off stays allowed: kicks, and
+      // the narrower arms below). New members arrive only through the join
+      // route, which writes with the server's credentials.
+      function keepsOwnerAddsNoMember() {
+        return request.resource.data.dmUid == resource.data.dmUid
+          && request.resource.data.memberUids is list
+          && request.resource.data.memberUids.toSet()
+               .difference(resource.data.memberUids.toSet()).size() == 0;
+      }
+      allow create: if createsOwnCampaign();
+      // 0.8.351 (V-TABLE-B, plan decision 21): any DM of the campaign — the owner, or a member whose row says 'dm' or
+      // 'co-dm' (isDMorCoDM) — may host "Run with the engine" at the table. The run block (`tableEngine`: state, runId,
+      // hostUid, the host lease heartbeat, seed) lives on this document, which only the owner could write, so a co-DM
+      // could watch a run but never start, host, resume or end one. A DM who is still on the roster may now write that
+      // one field (and a server-clock updatedAt, which every client write stamps) — nothing else on the campaign moves.
+      // engine/*, intents, tokens, the encounter doc and a linked character's live doc already allow a co-DM.
+      function writesTableEngineOnly() {
+        return request.auth.uid in resource.data.memberUids
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['tableEngine', 'updatedAt'])
+          && request.resource.data.updatedAt == request.time
+          && request.resource.data.tableEngine is map;
+      }
+      // 0.8.353 (F-SCHED2): `nextSession` is now the write-through of the Sessions card — the mirror of the nearest
+      // confirmed sessions/ document, so a tab still on the 0.8.350 card shows the right date. The DM team's card
+      // writes it; a co-DM may write this one field, only as a mirror (`sessionId` naming a session that exists) or
+      // null, and never over an old session that has not been written forward (a field with no sessionId while
+      // sessions/legacy does not exist — that field IS the session; the owner's to change).
+      function writesNextSessionMirrorOnly() {
+        let n = request.resource.data.get('nextSession', null);
+        let was = resource.data.get('nextSession', null);
+        return request.auth.uid in resource.data.memberUids
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nextSession'])
+          && (was == null || !(was is map) || was.get('sessionId', null) != null || !was.keys().hasAny(['date'])
+              || exists(/databases/$(database)/documents/campaigns/$(campaignId)/sessions/legacy))
+          && (n == null
+              || (n is map
+                  && n.keys().hasOnly(['date', 'note', 'sessionId'])
+                  && n.keys().hasAll(['date', 'sessionId'])
+                  && n.date is string && n.date.size() > 0 && n.date.size() <= 40
+                  && n.get('note', '') is string && n.get('note', '').size() <= 400
+                  && n.sessionId is string
+                  && exists(/databases/$(database)/documents/campaigns/$(campaignId)/sessions/$(n.sessionId))));
+      }
+      allow update: if (isDM() && keepsOwnerAddsNoMember()) || leavesSelfOnly()
+        || (isDMorCoDM() && clearsMarkersOnly())
+        || (isDMorCoDM() && removesOneMember())
+        || (isDMorCoDM() && writesNextSessionMirrorOnly())
+        || (isDMorCoDM() && writesTableEngineOnly());
+      allow delete: if isDM();
+
+      // Members: DM/Co-DM manage the roster; a player may write exactly one
+      // field on their own row, and may leave.
+      match /members/{uid} {
+        // The campaign's owner, read from the CAMPAIGN document. isDM()
+        // above compares against `resource`, which inside this match is the
+        // MEMBER document rather than the campaign, so it cannot be reused
+        // here.
+        function isCampaignOwner() {
+          return request.auth != null
+            && request.auth.uid
+               == get(/databases/$(database)/documents/campaigns/$(campaignId)).data.dmUid;
+        }
+        // The one field a player writes on their own row: which of their
+        // characters they bring to this table (updateMemberCharacters, from
+        // useCampaign.shareCharacters). role, username, joinedAt and
+        // permissionOverrides are the DM's to set.
+        function onlyOwnCharacterIds() {
+          return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['characterIds'])
+            && request.resource.data.characterIds is list;
+        }
+        // What a co-DM writes on SOMEBODY ELSE's row: characterIds, and only
+        // to take ids out ("Remove from campaign",
+        // removeCharacterFromCampaign) — never role or permissionOverrides.
+        // The list after is the list before minus every copy of the removed
+        // ids (order kept, no new repeats — the hidden-list pattern).
+        function onlyRemovesCharacterIds() {
+          let before = resource.data.get('characterIds', []);
+          let after = request.resource.data.characterIds;
+          return onlyOwnCharacterIds()
+            && after == before.removeAll(before.removeAll(after));
+        }
+        function campaignDoc() {
+          return get(/databases/$(database)/documents/campaigns/$(campaignId));
+        }
+
+        allow read: if isCampaignMember();
+
+        // Create is the OWNER's, and only for somebody already on the
+        // campaign's roster. That covers the only client creates there are:
+        // createCampaign() and createProvingRun() write the campaign with
+        // memberUids [creator] and then seed the creator's own 'dm' row, and
+        // the creator is dmUid. Everyone else arrives through the server join
+        // route, which uses the Admin SDK and bypasses these rules, so no
+        // player ever needs create. The roster requirement matters because a
+        // row is what isDMorCoDM() reads: without it an outsider could be
+        // minted a 'co-dm' row. 0.8.317 round 2: it was `isDMorCoDM()`, so a
+        // co-DM could delete a player's row (allowed) and re-create it with
+        // role 'co-dm' — or mint one for a listed uid with no row — promoting
+        // them past every co-DM limit.
+        allow create: if isCampaignOwner()
+          && uid in get(/databases/$(database)/documents/campaigns/$(campaignId)).data.memberUids;
+
+        // 2026-09-11: `allow write: if ... || request.auth.uid == uid` let
+        // any player PATCH their own row to role 'co-dm' and thereby pass
+        // isDMorCoDM() for the ENTIRE campaign subtree - session, encounter,
+        // engine, maps, scenePlan, journal, materials. isDMorCoDM() decides
+        // authority by reading this very document, so letting its subject
+        // write it was the whole hole. Confirmed end to end against the
+        // live rules. Self-updates are characterIds and nothing else.
+        //
+        // 0.8.317 round 2: `isDMorCoDM() && !crownsSelf()` still let a co-DM
+        // set another co-DM's role to 'player' (and then kick them) or hand a
+        // player the 'dm' role. Roles and permission overrides are now the
+        // owner's alone (MemberManagementPanel shows them to the owner only);
+        // a co-DM may only take character ids off another member's row; a
+        // member writes their own characterIds. Those are every client write
+        // to a member row (the join route writes through the Admin SDK).
+        //
+        // A member's own row only while they are still in memberUids (a row
+        // left behind by an old kick must not keep taking character ids); a
+        // co-DM never touches the OWNER's row (the owner's private NPCs).
+        allow update: if isCampaignOwner()
+          || (request.auth != null && request.auth.uid == uid && onlyOwnCharacterIds()
+              && uid in campaignDoc().data.memberUids)
+          || (isDMorCoDM() && onlyRemovesCharacterIds()
+              && uid != campaignDoc().data.dmUid);
+
+        // Leaving the table is a self-delete (leaveCampaign); the owner
+        // deletes any row. 0.8.317 round 2: a co-DM deletes only a PLAYER's
+        // row — never one with a 'dm'/'co-dm' role and never the owner's
+        // (dmUid) — which matches what a co-DM may take out of memberUids
+        // (removesOneMember). It was `isDMorCoDM() || self`, so a co-DM
+        // could delete the DM's row or another co-DM's.
+        // A row that does not exist (resource == null) is a no-op delete —
+        // kickMember batches one for a uid left in memberUids without a row.
+        allow delete: if isCampaignOwner()
+          || (request.auth != null && request.auth.uid == uid)
+          || (isDMorCoDM()
+              && (resource == null || !(resource.data.get('role', 'player') in ['dm', 'co-dm']))
+              && uid != get(/databases/$(database)/documents/campaigns/$(campaignId)).data.dmUid);
+      }
+
+      // Encounter state: members read, DM/Co-DM writes
+      match /encounter/{docId} {
+        // 0.8.363 (tGwam74Z — "a player doesn't have the ability to end the turn"): a member may end the turn
+        // of a creature they run, with no DM tab open (a play-by-post table gives a player a day for a turn). The write
+        // is the DM's Next exactly (utils/encounterLifecycle `advanceTurnPatch`): the turn pointer, the round, the
+        // interrupt cleared, the surprise round's end, and the numbered boundary record — never the combatant list,
+        // which must come through unchanged (a rule cannot check a list item by item). Allowed only while a fight
+        // runs, one boundary at a time (turnSeq + 1), as themselves on the server's clock, and only when the creature
+        // whose turn it is was put in the order as theirs (`ownerId`, the DM's write), or its token or character is
+        // theirs. Pressed after the DM's Next, the turn is no longer theirs: refused.
+        function ownsCombatant(c) {
+          return c.get('ownerId', '') == request.auth.uid
+            || (c.get('tokenId', null) is string
+                && exists(/databases/$(database)/documents/campaigns/$(campaignId)/session/current/tokens/$(c.tokenId))
+                && get(/databases/$(database)/documents/campaigns/$(campaignId)/session/current/tokens/$(c.tokenId)).data.get('ownerId', '') == request.auth.uid)
+            || (c.get('charId', null) is string
+                && exists(/databases/$(database)/documents/characters/$(c.charId))
+                && get(/databases/$(database)/documents/characters/$(c.charId)).data.get('ownerUid', '') == request.auth.uid);
+        }
+        function endsOwnTurnOnly() {
+          let b = resource.data;
+          let a = request.resource.data;
+          return a.diff(b).affectedKeys().hasOnly(['turnIndex', 'round', 'interruptingCombatantId', 'surpriseRound',
+                 'turnSeq', 'turnEnds', 'turnStartedAt', 'updatedAt', 'updatedBy'])
+            && advancesOwnTurn(b, a);
+        }
+        // 0.8.363 (lane V1): Delay and Ready an action by the creature whose turn it is — End my turn's write, plus that
+        // one row marked delayed, or readied with a trigger of at most 200 characters (utils/encounterLifecycle
+        // `holdTurnPatch`). The rest of the order must come through as it was: the list with that row taken out is the
+        // old list with the old row taken out (`removeAll`), at the same length and the same place.
+        function holdsOwnTurnOnly() {
+          let b = resource.data;
+          let a = request.resource.data;
+          let ti = b.get('turnIndex', 0);
+          let o = b.combatants[ti];
+          let n = a.combatants[ti];
+          return a.diff(b).affectedKeys().hasOnly(['turnIndex', 'round', 'interruptingCombatantId', 'surpriseRound',
+                 'turnSeq', 'turnEnds', 'turnStartedAt', 'updatedAt', 'updatedBy', 'combatants'])
+            && advancesOwnTurn(b, a)
+            && a.combatants is list && a.combatants.size() == b.combatants.size()
+            && n.id == o.id
+            && a.combatants.removeAll([n]) == b.combatants.removeAll([o])
+            && n.diff(o).affectedKeys().hasOnly(['isDelayed', 'isReadied', 'readiedTrigger'])
+            && ((n.get('isDelayed', false) == true && n.get('isReadied', false) == false)
+              || (n.get('isReadied', false) == true && n.get('isDelayed', false) == false
+                  && (n.get('readiedTrigger', null) == null
+                      || (n.readiedTrigger is string && n.readiedTrigger.size() <= 200))));
+        }
+        // 0.8.363 (lane V1): a member's own delayed creature steps back in (it goes next: directly after the creature
+        // whose turn it is), or their own readied creature acts on its trigger (directly before it). That row alone
+        // moves, with the initiative of the creature whose turn it is and its mark taken off; the turn stays where it
+        // is. `heldMove` names the row and where it was and went, so the rule can find it (`returnFromDelayPatch`,
+        // `actOnReadiedPatch`).
+        function movesOwnHeldRow() {
+          let b = resource.data;
+          let a = request.resource.data;
+          let m = a.heldMove;
+          return b.get('active', false) == true
+            && a.diff(b).affectedKeys().hasOnly(['combatants', 'turnIndex', 'heldMove', 'updatedAt', 'updatedBy'])
+            && m is map && m.keys().hasOnly(['id', 'kind', 'from', 'to', 'atSeq'])
+            && m.from is int && m.to is int && a.turnIndex is int
+            && m.from >= 0 && m.from < b.combatants.size() && m.from != b.get('turnIndex', 0)
+            && a.combatants is list && a.combatants.size() == b.combatants.size()
+            && m.to >= 0 && m.to < a.combatants.size()
+            && a.turnIndex >= 0 && a.turnIndex < a.combatants.size()
+            && m.atSeq == b.get('turnSeq', 0)
+            && a.combatants[a.turnIndex].id == b.combatants[b.get('turnIndex', 0)].id
+            && b.combatants[m.from].id == m.id && a.combatants[m.to].id == m.id
+            && a.combatants.removeAll([a.combatants[m.to]]) == b.combatants.removeAll([b.combatants[m.from]])
+            && a.combatants[m.to].get('initiative', null) == b.combatants[b.get('turnIndex', 0)].get('initiative', null)
+            && ((m.kind == 'return' && m.to == a.turnIndex + 1
+                 && b.combatants[m.from].get('isDelayed', false) == true
+                 && a.combatants[m.to].get('isDelayed', false) == false
+                 && a.combatants[m.to].diff(b.combatants[m.from]).affectedKeys().hasOnly(['isDelayed', 'initiative']))
+              || (m.kind == 'act' && m.to == a.turnIndex - 1
+                 && b.combatants[m.from].get('isReadied', false) == true
+                 && a.combatants[m.to].get('isReadied', false) == false
+                 && a.combatants[m.to].get('readiedTrigger', null) == null
+                 && a.combatants[m.to].diff(b.combatants[m.from]).affectedKeys().hasOnly(['isReadied', 'readiedTrigger', 'initiative'])))
+            && a.updatedBy == request.auth.uid
+            && a.updatedAt == request.time
+            && ownsCombatant(b.combatants[m.from]);
+        }
+        function advancesOwnTurn(b, a) {
+          return b.get('active', false) == true
+            && a.get('turnSeq', 0) == b.get('turnSeq', 0) + 1
+            // 0.8.363: the next turn's start, for the Turn Timer every seat shows — the SERVER's time of this write
+            // (the client sends serverTimestamp()), so a player cannot buy their next turn time or cut it short, and a
+            // device whose own clock is wrong can still end its turn.
+            && (!a.diff(b).affectedKeys().hasAny(['turnStartedAt']) || a.turnStartedAt == request.time)
+            && a.turnIndex is int && a.turnIndex >= 0 && a.turnIndex < b.combatants.size()
+            && a.round is int && (a.round == b.round || a.round == b.round + 1)
+            && a.get('turnEnds', []) is list && a.get('turnEnds', []).size() <= 12
+            && a.updatedBy == request.auth.uid
+            && a.updatedAt == request.time
+            && ownsCombatant(b.combatants[b.turnIndex]);
+        }
+        allow read: if isCampaignMember();
+        allow write: if isDMorCoDM();
+        allow update: if isCampaignMember() && (endsOwnTurnOnly() || holdsOwnTurnOnly() || movesOwnHeldRow());
+      }
+
+      // 4e Encounter Engine (Proving Grounds, ENCOUNTER-ENGINE-PLAN §3.16):
+      // the lease-holding host is the ONE writer of everything combat.
+      //   engine/state, engine/setup, engine/events/* — the full record
+      //     (monster HP, defenses, unseen rooms): host-only reads; the
+      //     server's replay-verify reads them with the admin SDK.
+      //   engine/view, engine/feed/* — the spoiler-safe party projection
+      //     and the redacted event feed: every member reads.
+      match /engine/{docId} {
+        allow read: if (docId == 'view' && isCampaignMember()) || isDMorCoDM();
+        allow write: if isDMorCoDM();
+        // engine/feed/batches/* (members) and engine/events/batches/* (host).
+        match /batches/{batchId} {
+          allow read: if (docId == 'feed' && isCampaignMember()) || isDMorCoDM();
+          allow write: if isDMorCoDM();
+        }
+      }
+
+      // Intents: a seat asks the host to run a command for its own
+      // combatant ("Move", "Attack", a decision answer, a hold). Members
+      // create as themselves; the host stamps `handled` (accepted or the
+      // engine's reasons) — nobody edits another seat's intent.
+      match /intents/{intentId} {
+        allow read: if isDMorCoDM()
+          || (request.auth != null && resource.data.uid == request.auth.uid);
+        allow create: if isCampaignMember()
+          && request.resource.data.uid == request.auth.uid;
+        allow update, delete: if isDMorCoDM();
+      }
+
+      // 0.8.351 (V-TABLE-B): one player's explored squares during a table run with the engine. At such a table each
+      // seat's fog is its own creatures' sight (V-SIGHT-SEAT), so the explored trail is that seat's and cannot ride the
+      // shared fog doc (every member reads it); it lived only in the tab and a reload started it again. The doc is
+      // keyed by the player's uid: they read and write their own (runId + the squares as one string — an array would
+      // index every square); a DM reads any (resume, support) and deletes them when a run ends. Nobody else reads one.
+      match /seatFog/{uid} {
+        allow read: if request.auth != null
+          && ((request.auth.uid == uid && isCampaignMember()) || isDMorCoDM());
+        allow create, update: if request.auth != null && request.auth.uid == uid && isCampaignMember()
+          && request.resource.data.keys().hasOnly(['runId', 'cells', 'updatedAt', 'brushSeq', 'seenIds'])
+          && request.resource.data.runId is string
+          && request.resource.data.cells is string
+          && request.resource.data.cells.size() <= 600000
+          // 0.8.353 (V-SIGHT-SEAT2): the DM brush ops already folded into the trail (a number), and the ids of the
+          // enemies this seat has had in its own sight (one string; a multi-player delve keeps its trail here too).
+          && (!('brushSeq' in request.resource.data) || request.resource.data.brushSeq is number)
+          && (!('seenIds' in request.resource.data) || (request.resource.data.seenIds is string
+            && request.resource.data.seenIds.size() <= 20000));
+        allow delete: if request.auth != null && (request.auth.uid == uid || isDMorCoDM());
+      }
+
+      // Combat log: the table's structured event record. Public entries
+      // are what the table would HEAR (power names, hit/miss, damage,
+      // conditions) — every member reads; any member may append (attacks
+      // resolve on the acting player's client). Edits are DM-side only.
+      match /combatLog/{entryId} {
+        allow read, create: if isCampaignMember();
+        allow update, delete: if isDMorCoDM();
+        // DM math (defense values, roll-vs-defense, monster intake) —
+        // written by the acting client, readable ONLY by DM/co-DM. A
+        // separate doc because Firestore cannot hide fields of a
+        // readable doc.
+        match /private/{docId} {
+          allow read, update, delete: if isDMorCoDM();
+          allow create: if isCampaignMember();
+        }
+      }
+
+      // Campaign continuity (roadmap A1): per-character running totals
+      // (XP now; gold/inventory later). Members read, DM/Co-DM writes.
+      match /characterState/{charId} {
+        allow read: if isCampaignMember();
+        allow write: if isDMorCoDM();
+      }
+
+      // XP award history: immutable entries — created and (for undo)
+      // deleted by the DM/Co-DM, never edited in place.
+      match /awards/{awardId} {
+        allow read: if isCampaignMember();
+        allow create, delete: if isDMorCoDM();
+      }
+
+      // 0.8.365 (t408qZfh): the campaign's source rules — the books switched off for the campaign and the
+      // entries it allows or bans (client utils/campaignSourceRules.ts). One document, `sources`. Every member reads it
+      // (each linked character's builder and sheet apply it); the DM team writes it. The shape is checked: three lists
+      // the client caps (300 books, 200 entries of each kind), a server-clock updatedAt, and updatedBy the writer.
+      match /settings/{docId} {
+        function validSourceRules() {
+          let d = request.resource.data;
+          return docId == 'sources'
+            && d.keys().hasOnly(['excludedBooks', 'allow', 'ban', 'updatedAt', 'updatedBy'])
+            && d.excludedBooks is list && d.excludedBooks.size() <= 300
+            && d.allow is list && d.allow.size() <= 200
+            && d.ban is list && d.ban.size() <= 200
+            && d.updatedAt == request.time
+            && d.updatedBy == request.auth.uid;
+        }
+        allow read: if isCampaignMember();
+        allow create, update: if isDMorCoDM() && validSourceRules();
+        allow delete: if isDMorCoDM();
+      }
+
+      // Scene planner (roadmap B1): the DM's script for the night.
+      // Spoilers — DM/Co-DM only, including reads.
+      match /scenePlan/{sceneId} {
+        allow read, write: if isDMorCoDM();
+      }
+
+      // Campaign log: members read, members create their own entries.
+      // Every member reads it, so the old private lines no longer land here:
+      // a /w whisper and a DM /note go into conversations (campaign
+      // messaging). A tab still running an older bundle is refused rather
+      // than writing a "private" line the whole table can read. The old /note
+      // writer never wrote a `tone` key and logDoorEvent always does (null
+      // when there is none), so a door or monster line from a user whose name
+      // is literally "DM" still lands.
+      match /log/{logId} {
+        allow read: if isCampaignMember();
+        allow create: if isCampaignMember()
+          && request.resource.data.actorUid == request.auth.uid
+          && !(request.resource.data.get('message', '') is string
+               && request.resource.data.get('message', '').matches('(?s)\\[Whisper to .*'))
+          && !(request.resource.data.get('type', '') == 'note'
+               && request.resource.data.get('actorName', '') == 'DM'
+               && !('tone' in request.resource.data));
+        // 0.8.363 (Discord Dec 1): the DM removes a line, or clears the log.
+        allow delete: if isDMorCoDM();
+      }
+
+      // 0.8.363 (Discord Dec 1 — "the activity log tells players what the DM placed"): the DM team's own
+      // lines (client: utils/logAudience). DM-side setup, anything about a creature hidden from the players, and the
+      // full form of a line the players read masked (same id as that public line, `replaces`). A separate collection
+      // rather than a field on /log: every member reads /log and a rule is not a filter, so a player's client must
+      // never be sent these at all. Only the DM and co-DMs read or write; a line is written as its writer.
+      match /dmLog/{logId} {
+        allow read, update, delete: if isDMorCoDM();
+        allow create: if isDMorCoDM() && request.resource.data.actorUid == request.auth.uid;
+      }
+      // The same for the structured combat log: an entry about a hidden creature, or the full form of a masked one.
+      match /dmCombatLog/{entryId} {
+        allow read, create, update, delete: if isDMorCoDM();
+      }
+
+      // 0.8.363 (f2hg2QAF, leD8SvPg): the table's one-shot prompts a member has dismissed or answered (a
+      // read-aloud, a DM's roll request, a granted attack, a rest), so a reload or another device does not ask again;
+      // and their answer to the roll request on the table now, which is how the DM sees who rolled what. One document
+      // per member, keyed by uid: they read and write their own; the DM team reads any (the answers) and may delete.
+      // Bounded: `seen` is a map of at most 300 ids, `answers` of at most 5.
+      match /promptsSeen/{uid} {
+        allow read: if request.auth != null
+          && ((request.auth.uid == uid && isCampaignMember()) || isDMorCoDM());
+        allow create, update: if request.auth != null && request.auth.uid == uid && isCampaignMember()
+          && request.resource.data.keys().hasOnly(['seen', 'answers', 'updatedAt'])
+          && (!('seen' in request.resource.data)
+              || (request.resource.data.seen is map && request.resource.data.seen.size() <= 300))
+          && (!('answers' in request.resource.data)
+              || (request.resource.data.answers is map && request.resource.data.answers.size() <= 5));
+        allow delete: if request.auth != null && (request.auth.uid == uid || isDMorCoDM());
+      }
+
+      // 0.8.363 (Discord Nov 30 — lane F): the campaign bound to the DM's own Discord server through the
+      // site's bot (functions/discordTable*.js post; packages/server/src/services/discordCampaign.ts binds).
+      //   binding  the server's and channels' ids, the DM's switches and what Discord last said. The DM team reads it,
+      //            changes only their switches (on/off, turn pings, the reminder's delay, which categories are
+      //            mirrored), asks for a test message (testRequestedAt on the server's clock), and unlinks by deleting
+      //            it. Only the server creates it or changes its channels (`/heroic link`, admin SDK).
+      //   public   connected / turn pings on / the turn channel's name — every member reads it (their ping card);
+      //            only the server writes it.
+      // Neither holds the bot's token or a link code (codes live hashed in discordLinkCodes, server-only).
+      match /discord/{docId} {
+        function bindingSwitchesOnly() {
+          let a = request.resource.data;
+          let changed = a.diff(resource.data).affectedKeys();
+          return changed.hasOnly(['enabled', 'turnPings', 'reminderHours', 'askPlayers', 'mirror', 'testRequestedAt', 'updatedAt', 'updatedBy'])
+            && a.get('enabled', true) is bool
+            && a.get('turnPings', true) is bool
+            && a.get('askPlayers', false) is bool
+            && a.get('reminderHours', 0) in [0, 1, 2, 4, 6, 8, 12, 18, 24, 36, 48]
+            && (!('mirror' in a) || (a.mirror is map
+                && a.mirror.keys().hasOnly(['dice', 'combat', 'events', 'chat'])
+                && a.mirror.get('dice', false) is bool && a.mirror.get('combat', false) is bool
+                && a.mirror.get('events', false) is bool && a.mirror.get('chat', false) is bool))
+            && (!changed.hasAny(['testRequestedAt']) || a.testRequestedAt == request.time)
+            && (!changed.hasAny(['updatedBy']) || a.updatedBy == request.auth.uid);
+        }
+        allow read: if (docId == 'public' && isCampaignMember()) || (docId == 'binding' && isDMorCoDM());
+        allow update: if docId == 'binding' && isDMorCoDM() && bindingSwitchesOnly();
+        allow delete: if (docId == 'binding' || docId == 'public') && isDMorCoDM();
+      }
+      // A member's own choice of how they hear their turn: 'name' (no mention — the default), 'mention' or 'dm'.
+      // `delivery` is the server's note of whether their last direct message got through; members do not write it.
+      match /discordPrefs/{uid} {
+        allow read: if request.auth != null && request.auth.uid == uid && isCampaignMember();
+        allow create: if request.auth != null && request.auth.uid == uid && isCampaignMember()
+          && request.resource.data.keys().hasOnly(['turnPing', 'updatedAt'])
+          && request.resource.data.turnPing in ['name', 'mention', 'dm'];
+        allow update: if request.auth != null && request.auth.uid == uid && isCampaignMember()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['turnPing', 'updatedAt'])
+          && request.resource.data.turnPing in ['name', 'mention', 'dm'];
+        allow delete: if request.auth != null && request.auth.uid == uid;
+      }
+
+      // 0.8.367 (lane X — bLaSAHwO): a question to a player whose hero's window waits in a fight the table runs
+      // (client composables/useDiscordAsks; the bot posts it with a button per choice). The DM team's hosting tab creates
+      // it (open, nothing answered or posted yet), closes it when the window closes at the table and writes the table's
+      // ruling (`result`); the functions write `post` and the API writes `answer` with the admin SDK — no client can.
+      // A Discord press travels as an intent (the API writes it as the presser's linked account); the host checks a DM's
+      // press against the server-written `answer`, so nobody can forge an answer for another player's hero.
+      // Players never read one: its options carry the engine commands of their own window only, but there is no need.
+      match /discordAsks/{askId} {
+        allow read, delete: if isDMorCoDM();
+        allow create: if isDMorCoDM()
+          && request.resource.data.keys().hasOnly(['runId', 'decisionId', 'forId', 'heroName', 'ownerUid', 'kind', 'text', 'options', 'more', 'state', 'createdAt', 'createdBy'])
+          && request.resource.data.state == 'open'
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.runId is string && request.resource.data.decisionId is string
+          && request.resource.data.forId is string && request.resource.data.ownerUid is string
+          && request.resource.data.text is string && request.resource.data.text.size() <= 1000
+          && request.resource.data.options is list && request.resource.data.options.size() <= 10
+          && askId.size() <= 60;
+        allow update: if isDMorCoDM()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['state', 'closedHow', 'result', 'updatedAt'])
+          && request.resource.data.state in ['open', 'answered', 'closed']
+          && (!('result' in request.resource.data) || request.resource.data.result is map);
+      }
+
+      // 0.8.363 (lane T1): the DM team's claims on work that exactly one of their tabs may do. `zones`: each zone hit
+      // (a creature entering, leaving, starting or ending its turn in a zone) settled — applied or skipped — by the one
+      // tab whose transaction lands first (client utils/zoneClaims). DM-only: its keys name creatures, hidden ones too.
+      // Bounded: `claims` is a map of at most 100.
+      match /dmClaims/{docId} {
+        allow read, delete: if isDMorCoDM();
+        allow create, update: if isDMorCoDM()
+          && request.resource.data.keys().hasOnly(['claims', 'updatedAt'])
+          && request.resource.data.claims is map && request.resource.data.claims.size() <= 100;
+      }
+
+      // VTT maps: members read, DM/Co-DM writes
+      match /maps/{mapId} {
+        allow read: if isCampaignMember();
+        allow write: if isDMorCoDM();
+      }
+
+      // Map runtime overlay (doors opened, traps sprung, zones, round):
+      // members read AND write — players open doors and spring traps too.
+      match /mapRuntime/{mapId} {
+        allow read, write: if isCampaignMember();
+      }
+
+      // VTT session state: members read, DM/Co-DM writes
+      match /session/{docId} {
+        // Presence list as it stands before the write. Session documents
+        // written before presence shipped can lack the field; an absent
+        // list reads as empty.
+        function presenceBefore() {
+          return resource.data.get('connectedUsers', []);
+        }
+        function presenceAfter() {
+          return request.resource.data.connectedUsers;
+        }
+        // Four conjuncts, each load-bearing — a member may move their own
+        // uid in or out and do nothing else:
+        //   C3a the set difference DOWN names nothing but the caller
+        //   C3b the set difference UP names nothing but the caller
+        //   C4  every other member's entry count survives the write, which
+        //       set comparison alone misses ([dm] -> [dm, dm] reads as no
+        //       change either way)
+        //   C5  the caller lands at most once. C4 strips every copy of the
+        //       caller before counting, so without this a member could
+        //       write [dm] -> [dm, me, me, me, me, me] and inflate the
+        //       connected count on their own (2026-09-11 review; the
+        //       harness confirmed that shape returning 200).
+        function presenceChangeIsOwnUidOnly() {
+          return 'connectedUsers' in request.resource.data
+            && presenceAfter() is list
+            && presenceBefore().removeAll(presenceAfter()).hasOnly([request.auth.uid])
+            && presenceAfter().removeAll(presenceBefore()).hasOnly([request.auth.uid])
+            && presenceAfter().removeAll([request.auth.uid]).size()
+               == presenceBefore().removeAll([request.auth.uid]).size()
+            && presenceAfter().size() - presenceAfter().removeAll([request.auth.uid]).size() <= 1;
+        }
+
+        allow read: if isCampaignMember();
+        allow write: if isDMorCoDM();
+        // Every player's presence heartbeat writes its own uid into
+        // connectedUsers, so DM-only writes meant each non-DM member got
+        // "Failed to join: permission-denied" and never appeared online
+        // (2026-09-11). A member may UPDATE only — never create the
+        // document, never delete it — and only when connectedUsers is the
+        // one key touched and only their own uid moves in or out. state,
+        // mapId, dmUid and the rest stay DM/Co-DM territory.
+        allow update: if isCampaignMember()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['connectedUsers'])
+          && presenceChangeIsOwnUidOnly();
+
+        // 0.8.349 (C-PERM, the 0.8.324 owed item): a map deleted from the owner's My Content left its id as the
+        // session's map in play, and only the DM/co-DM could clear it, so every player who opened the table landed on
+        // a map that was not there until the owner came back. A member may now null mapId/mapName — nothing else —
+        // when the map document the pointer names no longer exists under the campaign owner's editorMaps (the only
+        // place VttPage.loadMap reads it from). exists() is not subject to the editorMaps read rule. Map.get with
+        // defaults: a session written before the field, or a campaign without dmUid, must deny, not error.
+        function clearsDeadMapOnly() {
+          let before = resource.data.get('mapId', null);
+          let owner = get(/databases/$(database)/documents/campaigns/$(campaignId)).data.get('dmUid', '');
+          return before is string && before != '' && owner is string && owner != ''
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['mapId', 'mapName'])
+            && request.resource.data.get('mapId', null) == null
+            && request.resource.data.get('mapName', null) == null
+            && !exists(/databases/$(database)/documents/users/$(owner)/editorMaps/$(before));
+        }
+        allow update: if isCampaignMember() && clearsDeadMapOnly();
+
+        // Session tokens: DM/Co-DM full access, players can update own tokens
+        // 0.8.363 (lane T1, the gap lane D left): a token the DM has hidden — placed hidden, hidden later, or hidden
+        // with its character (hiddenCharacterIds writes `hidden: true` on its token) — is read by the DM team and by
+        // the token's own owner only. It used to be readable by every member, so its true name, stat block and picture
+        // reached every player's browser and only the page masked it. A player's client now listens with two queries
+        // the rule can prove (useTokenSync): `hidden == false`, and `ownerId == <their uid>`; an unfiltered list is
+        // refused to a player. The field is read strictly (`resource.data.hidden`, not `.get('hidden', false)`: with a
+        // default the query check let a player list `ownerId == dm` with hidden tokens in it). Every writer sets it, and
+        // the DM's tab fills it on any older document as the table opens; until then a player does not see that token.
+        // A hide drops the token from a player's listener (a `removed` change); a reveal adds it. Writes are unchanged.
+        match /tokens/{tokenId} {
+          allow read: if isDMorCoDM()
+            || (isCampaignMember()
+                && (resource.data.hidden == false
+                    || resource.data.get('ownerId', '') == request.auth.uid));
+          allow create, delete: if isDMorCoDM();
+          allow update: if isDMorCoDM()
+            || (isCampaignMember() && resource.data.ownerId == request.auth.uid
+                && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['summonOf']));
+          // 0.8.367 (lane S): a creature a player's Summoning power makes at a by-hand table ("Place the summoned
+          // creature") is that player's token: they may create it as their own, shown, with no character and the
+          // summoner's token id in `summonOf`, and remove it (dismissed, or the fight is over). The DM keeps every write.
+          allow create: if isCampaignMember()
+            && request.resource.data.get('summonOf', null) is string
+            && request.resource.data.summonOf.size() > 0 && request.resource.data.summonOf.size() <= 128
+            && request.resource.data.get('ownerId', '') == request.auth.uid
+            && request.resource.data.get('hidden', true) == false
+            && request.resource.data.get('characterId', null) == null;
+          allow delete: if isCampaignMember()
+            && resource.data.get('summonOf', null) is string
+            && resource.data.get('ownerId', '') == request.auth.uid;
+        }
+
+        // ── Update 2 (B1): the table's drawings ────────────────────────────────────────────────────────────────
+        // A mark someone made on the map (client model: packages/client/src/utils/drawings.ts — its DRAW_LIMITS and
+        // these bounds are kept in step; scripts/check-vtt-rules.mjs pins this block). Members read. A drawing is
+        // CREATED by a DM, or by any member as themselves while the session lets players draw (its `drawing` field
+        // is anything but 'dm' — absent means everyone); it is exactly the model's keys, bounded, stamped by the
+        // server clock. It is DELETED by its maker or a DM. It is never updated: a mark is made and removed.
+        match /drawings/{drawingId} {
+          function drawingBody() {
+            return request.resource.data;
+          }
+          function validDrawing() {
+            let d = drawingBody();
+            return d.keys().hasOnly(['tool', 'points', 'text', 'color', 'width', 'by', 'byName', 'mapId', 'floor', 'at'])
+              && d.keys().hasAll(['tool', 'points', 'color', 'width', 'by', 'mapId', 'floor', 'at'])
+              && d.tool in ['freehand', 'line', 'arrow', 'rectangle', 'circle', 'text']
+              && d.points is list && d.points.size() >= 4 && d.points.size() <= 800
+              && d.color is string && d.color.matches('^#[0-9a-f]{6}$')
+              && d.width is int && d.width >= 1 && d.width <= 3
+              && d.by == request.auth.uid
+              && (!('byName' in d) || (d.byName is string && d.byName.size() <= 60))
+              && (d.tool == 'text'
+                  ? ('text' in d && d.text is string && d.text.size() > 0 && d.text.size() <= 80)
+                  : !('text' in d))
+              && d.mapId is string && d.mapId.size() > 0 && d.mapId.size() <= 128
+              && d.floor is int && d.floor >= 0 && d.floor <= 50
+              && d.at == request.time;
+          }
+          function playersMayDraw() {
+            return get(/databases/$(database)/documents/campaigns/$(campaignId)/session/$(docId)).data.get('drawing', 'everyone') != 'dm';
+          }
+          allow read: if isCampaignMember();
+          allow create: if validDrawing() && (isDMorCoDM() || (isCampaignMember() && playersMayDraw()));
+          allow delete: if isDMorCoDM() || (isCampaignMember() && resource.data.by == request.auth.uid);
+        }
+
+        // Session map state
+        match /mapState/{doc} {
+          allow read: if isCampaignMember();
+          allow write: if isDMorCoDM();
+        }
+
+        // Chat messages
+        match /chat/{msgId} {
+          allow read: if isCampaignMember();
+          allow create: if isCampaignMember()
+            && request.resource.data.senderUid == request.auth.uid;
+        }
+
+        // Player prompts ("spend a healing surge from Kael's Healing
+        // Word"): any member sends as themselves; the recipient or the
+        // DM resolves (deletes).
+        match /prompts/{promptId} {
+          // ── 0.8.351 (V-PERM): relay prompts to every DM of the table (toUid 'table-dms') ───────────────────────
+          // A player's change to a token only the DM's table may write — a designation, a push/pull/slide, temporary
+          // hit points on a token with no character, a condition from their card — is sent to 'table-dms' instead of
+          // one uid, so a co-DM (or a non-owner 'dm' row) running the table receives it too; the first DM tab to claim
+          // it (a transaction: read + delete, allowed by the delete arm below) makes the token write itself. Such a
+          // prompt is accepted only in exactly these shapes (utils/tableRelay.ts RELAY_KEYS is the client mirror;
+          // scripts/check-vtt-rules.mjs pins both): the kind's keys and no others, a token that exists in this
+          // session, a server-clock createdAt, bounded strings and numbers. Prompts to a uid are unchanged.
+          function relayKeysOk(extra) {
+            return request.resource.data.keys().hasOnly(
+              ['kind', 'toUid', 'fromUid', 'fromName', 'label', 'tokenId', 'createdAt'].concat(extra));
+          }
+          function relayConditionIds() {
+            return ['blinded', 'dazed', 'deafened', 'dominated', 'dying', 'stabilized', 'grabbed', 'helpless',
+              'immobilized', 'marked', 'petrified', 'prone', 'restrained', 'slowed', 'stunned', 'surprised',
+              'unconscious', 'weakened', 'insubstantial', 'invisible', 'grantingAdvantage', 'quarry', 'curse', 'oath'];
+          }
+          function relayInt(v, lo, hi) {
+            return v is int && v >= lo && v <= hi;
+          }
+          function relayStr(v, max) {
+            return v is string && v.size() > 0 && v.size() <= max;
+          }
+          function validRelayBody(d) {
+            return (d.kind == 'designate' && relayKeysOk(['conditionId', 'source'])
+                && d.conditionId in relayConditionIds() && relayStr(d.source, 80))
+              || (d.kind == 'forced-move' && relayKeysOk(['x', 'y', 'fromX', 'fromY', 'moveType', 'distance'])
+                && relayInt(d.x, 0, 1000) && relayInt(d.y, 0, 1000)
+                && relayInt(d.fromX, 0, 1000) && relayInt(d.fromY, 0, 1000)
+                && d.moveType in ['push', 'pull', 'slide'] && relayInt(d.distance, 1, 20))
+              || (d.kind == 'temp-hp' && relayKeysOk(['amount']) && relayInt(d.amount, 1, 500))
+              || (d.kind == 'condition' && relayKeysOk(['conditionId', 'source', 'op', 'duration', 'whose'])
+                && d.op in ['add', 'remove'] && d.conditionId in relayConditionIds() && relayStr(d.source, 80)
+                && d.duration in ['saveEnds', 'untilEndOfNextTurn', 'untilStartOfNextTurn', 'encounter']
+                && (!('whose' in d) || relayStr(d.whose, 128)))
+              // 0.8.351 (V-PERM-B): hit points a player's card gives a creature only the table may write.
+              || (d.kind == 'heal' && relayKeysOk(['amount']) && relayInt(d.amount, 1, 999));
+          }
+          // ── 0.8.351 (V-PERM-B): a player's damage request and a DM's surge change go to every DM of the table ────
+          // 'apply-damage' (a player's resolved attack; a DM tab claims and applies it — utils/tableRelay.ts
+          // applyDamageRelay / applyTargetsLanding) and 'surge-adjust' (a DM's −1/+1 on a character that DM cannot
+          // write; the tab that may write the character's live doc claims it in the same transaction). They carry no
+          // tokenId: the rules bound the lists (they cannot look inside them) and the DM's tab checks every target.
+          // TABLE_DM_PROMPT_KEYS in utils/tableRelay.ts is the client mirror; scripts/check-vtt-rules.mjs pins both.
+          function relayList(d, key, lo, hi) {
+            return d.get(key, []) is list && d.get(key, []).size() >= lo && d.get(key, []).size() <= hi;
+          }
+          function validApplyDamageRelay(d) {
+            return d.kind == 'apply-damage'
+              && d.keys().hasOnly(['kind', 'toUid', 'fromUid', 'fromName', 'label', 'createdAt', 'applyTargets',
+                'damageType', 'applyEffects', 'alwaysEffects', 'missEffects', 'attackerTokenId', 'forcedMoveByPlayer', 'attackFx'])
+              && d.keys().hasAll(['applyTargets']) && relayList(d, 'applyTargets', 1, 30)
+              && relayList(d, 'applyEffects', 0, 20) && relayList(d, 'alwaysEffects', 0, 20)
+              && relayList(d, 'missEffects', 0, 20)
+              && (!('damageType' in d) || (d.damageType is string && d.damageType.size() <= 40))
+              && (!('attackerTokenId' in d) || d.attackerTokenId == null || relayStr(d.attackerTokenId, 128))
+              && (!('forcedMoveByPlayer' in d) || d.forcedMoveByPlayer is bool)
+              // 0.8.367 (lane P, cPqkTY5A): the attack's form, damage type and template, for the effect the DM's approval
+              // draws on the map — a small map (form / damageType strings of 40, area a map of 4 keys, a wall's 40 squares).
+              && (!('attackFx' in d) || (d.attackFx is map && d.attackFx.keys().hasOnly(['form', 'damageType', 'area'])
+                && (!('form' in d.attackFx) || (d.attackFx.form is string && d.attackFx.form.size() <= 40))
+                && (!('damageType' in d.attackFx) || (d.attackFx.damageType is string && d.attackFx.damageType.size() <= 40))
+                && (!('area' in d.attackFx) || (d.attackFx.area is map && d.attackFx.area.size() <= 4
+                  && (!('cells' in d.attackFx.area) || (d.attackFx.area.cells is list && d.attackFx.area.cells.size() <= 40))))));
+          }
+          function validSurgeAdjustRelay(d) {
+            return d.kind == 'surge-adjust'
+              && d.keys().hasOnly(['kind', 'toUid', 'fromUid', 'fromName', 'label', 'createdAt', 'charId', 'amount'])
+              && relayStr(d.get('charId', ''), 128) && d.amount is int && (d.amount == 1 || d.amount == -1)
+              // only a DM of the table asks another DM's tab to change a character's surges
+              && isDMorCoDM();
+          }
+          // ── end 0.8.351 (V-PERM-B) ─────────────────────────────────────────────────────────────────────────────
+          // ── 0.8.353 (V-PERM-C, plan decision 7): "can spend a healing surge" for a character the DMs run ────────
+          // A heal that lets a character spend a surge (Inspiring Word on a DM-run character) was addressed to the
+          // token's ownerId || the owner's uid, so a co-DM running the table alone never saw it. It now goes to
+          // 'table-dms' as a choice: the token it is for, and the extra hit points (0 = the surge value alone). A DM tab
+          // that spends it claims the prompt in the same transaction as the character's live-doc write
+          // (claimVttPromptWithLivePatch), so a tab the rules refuse leaves it for one they allow. Any member may send
+          // one (a player's card, or a DM's "spend a surge" for a character another DM runs). SURGE_RELAY_KEYS in
+          // utils/tableSurgeRelay.ts is the client mirror; scripts/check-vtt-rules.mjs pins both.
+          function validSurgeSpendRelay(d) {
+            return d.kind == 'surge'
+              && d.keys().hasOnly(['kind', 'toUid', 'fromUid', 'fromName', 'label', 'tokenId', 'createdAt', 'amount'])
+              && relayStr(d.get('tokenId', ''), 128)
+              && exists(/databases/$(database)/documents/campaigns/$(campaignId)/session/$(docId)/tokens/$(d.tokenId))
+              && relayInt(d.get('amount', -1), 0, 999);
+          }
+          // ── end 0.8.353 (V-PERM-C) ─────────────────────────────────────────────────────────────────────────────
+          // 0.8.363 (lane V1): a player's initiative roll goes to every DM of the table — it went to the campaign
+          // owner's uid alone, so a co-DM running the table never got it. The first DM tab to claim it adds the row.
+          function validJoinInitiativeRelay(d) {
+            return d.kind == 'join-initiative'
+              && d.keys().hasOnly(['kind', 'toUid', 'fromUid', 'fromName', 'label', 'createdAt', 'initiative',
+                'initiativeModifier', 'tokenId'])
+              && relayInt(d.get('initiative', -99), -20, 99) && relayInt(d.get('initiativeModifier', -99), -20, 60)
+              && (d.get('tokenId', null) == null || relayStr(d.tokenId, 128));
+          }
+          function validTableRelay() {
+            let d = request.resource.data;
+            return relayStr(d.fromName, 80) && d.label is string && d.label.size() <= 200
+              && d.createdAt == request.time
+              && ((d.kind in ['designate', 'forced-move', 'temp-hp', 'condition', 'heal']
+                  && relayStr(d.get('tokenId', ''), 128)
+                  && exists(/databases/$(database)/documents/campaigns/$(campaignId)/session/$(docId)/tokens/$(d.tokenId))
+                  && validRelayBody(d))
+                // 0.8.351 (V-PERM-B)
+                || validApplyDamageRelay(d) || validSurgeAdjustRelay(d)
+                // 0.8.353 (V-PERM-C)
+                || validSurgeSpendRelay(d)
+                // 0.8.363 (lane V1)
+                || validJoinInitiativeRelay(d));
+          }
+          // ── end 0.8.351 (V-PERM) ──────────────────────────────────────────────────────────────────────────────
+          // ── 0.8.363 (lane T2 item 1): a timed effect a player's power or feature lays on a creature they may not write
+          // ('effect' — utils/tableRelay.ts effectRelay / relayLanding; RELAY_KEYS.effect, EFFECT_BONUS_KEYS,
+          // EFFECT_RESIST_KEYS and RELAY_LIMITS are the client mirror). Token writes are NOT loosened: the prompt is landed
+          // by a DM tab, or by the token's own owner (the two who may write the token). Accepted only when
+          //   - the writer is a member with a character in this campaign (their member row's characterIds);
+          //   - the id is one of the writer's eight slots (`fx-<uid>-0` … `-7`): a create on an id that exists is refused,
+          //     so no player has more than eight waiting — the cap on pending prompts a rule can hold;
+          //   - the token exists and the writer can read it (lane T1: a hidden token is the DM team's and its owner's);
+          //   - it is addressed to the table's DMs or to that token's owner;
+          //   - it is exactly these keys: a named condition or a `custom:<slug>` effect with its name, a duration, a
+          //     source, at most a 300-character note, defense/attack numbers within ±10 and resistances within ±50.
+          //   - 0.8.365 (lane R2): damage/save/speed numbers within ±10, up to four conditions, ongoing damage and
+          //     regeneration 1..50, a next-attack rider (extra damage / temporary hit points 1..50, attack 1..10), and the
+          //     "until the end of your turn" clock (with whose turn).
+          function effectSlotIds() {
+            let u = request.auth.uid;
+            return ['fx-' + u + '-0', 'fx-' + u + '-1', 'fx-' + u + '-2', 'fx-' + u + '-3',
+              'fx-' + u + '-4', 'fx-' + u + '-5', 'fx-' + u + '-6', 'fx-' + u + '-7'];
+          }
+          function effectNum(m, key, bound) {
+            return !(key in m) || (m[key] is int && m[key] >= -bound && m[key] <= bound);
+          }
+          function effectBonusesOk(m) {
+            return m is map && m.size() >= 1
+              && m.keys().hasOnly(['all', 'ac', 'fortitude', 'reflex', 'will', 'attack', 'damage', 'save', 'speed'])
+              && effectNum(m, 'all', 10) && effectNum(m, 'ac', 10) && effectNum(m, 'fortitude', 10)
+              && effectNum(m, 'reflex', 10) && effectNum(m, 'will', 10) && effectNum(m, 'attack', 10)
+              && effectNum(m, 'damage', 10) && effectNum(m, 'save', 10) && effectNum(m, 'speed', 10);
+          }
+          // 0.8.365 (lane R2 item 6): the rest of what a power's line leaves (utils/riderEffect readLineEffects) —
+          // tableRelay.ts EFFECT_CONDITION_IDS, EFFECT_ONGOING_TYPES, RELAY_LIMITS.maxConditions / maxRider mirror these.
+          function effectRider(m, key, bound) {
+            return !(key in m) || (m[key] is int && m[key] >= 1 && m[key] <= bound);
+          }
+          function effectConditionsOk(l) {
+            return l is list && l.size() >= 1 && l.size() <= 4
+              && l.hasOnly(['blinded', 'dazed', 'deafened', 'dominated', 'grabbed', 'helpless', 'immobilized', 'marked',
+                'petrified', 'prone', 'restrained', 'slowed', 'stunned', 'surprised', 'unconscious', 'weakened',
+                'insubstantial', 'invisible', 'grantingAdvantage', 'partialConcealment', 'totalConcealment',
+                'noOpportunityAttacks', 'removedFromPlay']);
+          }
+          function effectOngoingOk(m) {
+            return m is map && m.size() == 2 && m.amount is int && m.amount >= 1 && m.amount <= 50
+              && m.type in ['untyped', 'acid', 'cold', 'fire', 'force', 'lightning', 'necrotic', 'poison', 'psychic',
+                'radiant', 'thunder'];
+          }
+          function effectNextAttackOk(m) {
+            return m is map && m.keys().hasOnly(['by', 'byTokenId', 'extraDamage', 'extraDice', 'attack', 'tempHp'])
+              && m.keys().hasAny(['extraDamage', 'extraDice', 'attack', 'tempHp'])
+              && m.by in ['ally', 'self', 'any']
+              && (!('byTokenId' in m) || relayStr(m.byTokenId, 128))
+              && effectRider(m, 'extraDamage', 50) && effectRider(m, 'attack', 10) && effectRider(m, 'tempHp', 50)
+              && (!('extraDice' in m) || (m.extraDice is string && m.extraDice.matches('^[0-9]{1,2}d[0-9]{1,3}([+][0-9]{1,3})?$')));
+          }
+          function effectResistOk(m) {
+            return m is map && m.size() >= 1 && m.size() <= 4
+              && m.keys().hasOnly(['all', 'acid', 'cold', 'fire', 'force', 'lightning', 'necrotic', 'poison', 'psychic',
+                'radiant', 'thunder'])
+              && effectNum(m, 'all', 50) && effectNum(m, 'acid', 50) && effectNum(m, 'cold', 50) && effectNum(m, 'fire', 50)
+              && effectNum(m, 'force', 50) && effectNum(m, 'lightning', 50) && effectNum(m, 'necrotic', 50)
+              && effectNum(m, 'poison', 50) && effectNum(m, 'psychic', 50) && effectNum(m, 'radiant', 50)
+              && effectNum(m, 'thunder', 50);
+          }
+          function effectTokenOk(d) {
+            let tok = get(/databases/$(database)/documents/campaigns/$(campaignId)/session/$(docId)/tokens/$(d.tokenId)).data;
+            return (isDMorCoDM() || tok.get('hidden', true) == false || tok.get('ownerId', '') == request.auth.uid)
+              && (d.toUid == 'table-dms' || (tok.get('ownerId', '') != '' && d.toUid == tok.get('ownerId', '')));
+          }
+          function effectRemoverOk(d) {
+            let mine = get(/databases/$(database)/documents/campaigns/$(campaignId)/session/$(docId)/tokens/$(d.whose)).data;
+            return 'whose' in d && relayStr(d.whose, 128)
+              && mine.get('ownerId', '') == request.auth.uid && mine.get('name', '') == d.source;
+          }
+          function writerHasCharacter() {
+            return get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid))
+              .data.get('characterIds', []).size() > 0;
+          }
+          function validEffectRelay() {
+            let d = request.resource.data;
+            return d.kind == 'effect'
+              && promptId in effectSlotIds()
+              && relayKeysOk(['conditionId', 'source', 'duration', 'whose', 'customLabel', 'note', 'bonuses', 'resist',
+                'conditions', 'ongoing', 'regeneration', 'nextAttack', 'op'])
+              // 0.8.365 (lane F): `op: 'remove'` takes off an effect the sender's own creature laid — `whose` is a token the
+              // writer owns and `source` is its name (tableRelay.ts effectRemoveRelay; the landing tab checks the rest).
+              && (!('op' in d) || (d.op == 'remove' && effectRemoverOk(d)))
+              && d.keys().hasAll(['kind', 'toUid', 'fromName', 'label', 'tokenId', 'createdAt', 'conditionId', 'source', 'duration'])
+              && relayStr(d.fromName, 80) && d.label is string && d.label.size() <= 200
+              && d.createdAt == request.time
+              && relayStr(d.tokenId, 128) && relayStr(d.toUid, 128)
+              && (d.conditionId in relayConditionIds()
+                  || (d.conditionId is string && d.conditionId.matches('^custom:[a-z0-9-]{1,60}$')
+                      && relayStr(d.get('customLabel', ''), 80)))
+              && (!('customLabel' in d) || relayStr(d.customLabel, 80))
+              && relayStr(d.source, 80)
+              && (d.duration in ['saveEnds', 'untilEndOfNextTurn', 'untilStartOfNextTurn', 'encounter']
+                  // 0.8.365 (lane R2 item 8): "until the end of your turn" — the sender's turn, so `whose` is required.
+                  || (d.duration == 'untilEndOfThisTurn' && 'whose' in d))
+              && (!('whose' in d) || relayStr(d.whose, 128))
+              && (!('note' in d) || (d.note is string && d.note.size() <= 300))
+              && (!('bonuses' in d) || effectBonusesOk(d.bonuses))
+              && (!('resist' in d) || effectResistOk(d.resist))
+              && (!('conditions' in d) || effectConditionsOk(d.conditions))
+              && (!('ongoing' in d) || effectOngoingOk(d.ongoing))
+              && (!('regeneration' in d) || (d.regeneration is int && d.regeneration >= 1 && d.regeneration <= 50))
+              && (!('nextAttack' in d) || effectNextAttackOk(d.nextAttack))
+              && writerHasCharacter()
+              && effectTokenOk(d);
+          }
+          // ── end 0.8.363 (T2) ───────────────────────────────────────────────────────────────────────────────────
+          allow read: if isCampaignMember();
+          allow create: if isCampaignMember()
+            && request.resource.data.fromUid == request.auth.uid
+            // 0.8.363 (T2): an 'effect' prompt, to the DMs or to a token's owner, is only ever the shape above.
+            && (request.resource.data.get('kind', '') != 'effect' || validEffectRelay())
+            // 0.8.351 (V-PERM): a prompt to the table's DMs must be one of the relay shapes above.
+            && (request.resource.data.get('toUid', '') != 'table-dms' || request.resource.data.get('kind', '') == 'effect'
+                || validTableRelay());
+          allow delete: if isDMorCoDM()
+            || (request.auth != null && resource.data.toUid == request.auth.uid);
+        }
+      }
+
+      // VTT dice log: members read, non-spectators create their own rolls.
+      // Every member reads this collection, so a private roll can't live in
+      // it: "Roll to DM" posts into a conversation instead (campaign
+      // messaging), and a create marked isPrivate is refused.
+      match /dice/{rollId} {
+        allow read: if isCampaignMember();
+        allow create: if isCampaignMember()
+          && request.auth.uid in get(/databases/$(database)/documents/campaigns/$(campaignId)).data.memberUids
+          && request.resource.data.rollerUid == request.auth.uid
+          && request.resource.data.get('isPrivate', false) == false;
+        // 0.8.363 (Discord Dec 1): the DM removes a roll from the log, or clears it.
+        allow delete: if isDMorCoDM();
+      }
+
+      // Campaign handouts: members read, DM/Co-DM create/delete
+      match /handouts/{handoutId} {
+        allow read: if isCampaignMember();
+        allow create, delete: if isDMorCoDM();
+      }
+
+      // Campaign materials (uploaded handouts with per-player sharing):
+      // DM/Co-DM full control; players see docs shared with everyone or
+      // with them specifically. Player list queries MUST constrain on
+      // sharedWith ('all' equality or array-contains own uid) — rules are
+      // not filters.
+      match /materials/{materialId} {
+        allow read: if isDMorCoDM()
+          || (isCampaignMember()
+              && (resource.data.sharedWith == 'all'
+                  || request.auth.uid in resource.data.sharedWith));
+        allow create, update, delete: if isDMorCoDM();
+      }
+
+      // 0.8.363 (D-1): the image the DM team chose for a monster in
+      // this campaign, keyed by the monster (id:<compendium id> or a name key), so
+      // every copy placed later wears it. The DM team alone reads and writes it;
+      // players see the picture through the token docs' imageUrl, as before. The
+      // url is https (the local emulators serve http on localhost, also allowed).
+      match /tokenImages/{monsterKey} {
+        allow read, delete: if isDMorCoDM();
+        allow create, update: if isDMorCoDM()
+          && request.resource.data.keys().hasOnly(['url', 'monsterName', 'setBy', 'updatedAt'])
+          && request.resource.data.url is string
+          && request.resource.data.url.matches('(https://|http://(localhost|127[.]0[.]0[.]1)[:/]).*')
+          && request.resource.data.url.size() < 2048
+          && request.resource.data.monsterName is string
+          && request.resource.data.monsterName.size() < 200
+          && request.resource.data.setBy == request.auth.uid;
+      }
+
+      // Session recaps: members read, DM/Co-DM write
+      match /recaps/{recapId} {
+        allow read: if isCampaignMember();
+        allow create, update, delete: if isDMorCoDM();
+      }
+
+      // 0.8.349 (NdH8swQOtLS0NNu8FLss): item gifts. The DM team offers one
+      // homebrew item to one character on a member's row; the recipient (the
+      // character's owner, who alone may write the character) accepts or declines.
+      // Read: the DM team, and the recipient while still a member (their list
+      // query constrains toUid == their uid — rules are not filters). Create: the
+      // DM team, as themselves, status 'offered', the server's clock, to a member
+      // whose row lists the character, with only the known fields. Update: the
+      // recipient alone, once, 'offered' -> 'accepted' | 'declined', with the
+      // server's clock in respondedAt and nothing else moved. Delete: the DM team
+      // (take an offer back, clear an answered one).
+      // 0.8.367 (lane L): a COIN AWARD is a gift of kind 'coins' — money for a character's coin purse (a share of a
+      // loot sale, a handed-out money row or treasury). It carries `coins` (whole, non-negative gp/sp/cp/pp/ad, not all
+      // zero) and no item; created, read, answered and deleted exactly as an item gift.
+      match /gifts/{giftId} {
+        function giftKeys() {
+          return ['itemRef', 'itemName', 'itemFields', 'itemSnapshot', 'toUid', 'toCharId',
+                  'toCharName', 'fromUid', 'fromName', 'note', 'status', 'createdAt', 'kind', 'coins'];
+        }
+        function coin(c, k) {
+          return c.get(k, 0) is int && c.get(k, 0) >= 0;
+        }
+        function validCoins(c) {
+          return c is map && c.keys().hasOnly(['gp', 'sp', 'cp', 'pp', 'ad'])
+            && coin(c, 'gp') && coin(c, 'sp') && coin(c, 'cp') && coin(c, 'pp') && coin(c, 'ad')
+            && c.get('gp', 0) + c.get('sp', 0) + c.get('cp', 0) + c.get('pp', 0) + c.get('ad', 0) > 0;
+        }
+        function giftBody(d) {
+          return (d.get('kind', 'item') == 'item' && d.keys().hasAll(['itemRef']) && !d.keys().hasAny(['coins']))
+            || (d.get('kind', 'item') == 'coins' && validCoins(d.get('coins', null))
+                && !d.keys().hasAny(['itemRef', 'itemFields', 'itemSnapshot']));
+        }
+        allow read: if isDMorCoDM()
+          || (request.auth != null && resource.data.toUid == request.auth.uid && isCampaignMember());
+        allow create: if isDMorCoDM()
+          && request.resource.data.keys().hasOnly(giftKeys())
+          && request.resource.data.keys().hasAll(['itemName', 'toUid', 'toCharId', 'fromUid', 'status', 'createdAt'])
+          && giftBody(request.resource.data)
+          && request.resource.data.fromUid == request.auth.uid
+          && request.resource.data.status == 'offered'
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.itemName is string
+          && request.resource.data.toUid is string
+          && request.resource.data.toCharId is string
+          && request.resource.data.toUid in get(/databases/$(database)/documents/campaigns/$(campaignId)).data.memberUids
+          && exists(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.resource.data.toUid))
+          && request.resource.data.toCharId in get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.resource.data.toUid)).data.get('characterIds', []);
+        allow update: if request.auth != null
+          && resource.data.toUid == request.auth.uid
+          && isCampaignMember()
+          && resource.data.status == 'offered'
+          && request.resource.data.status in ['accepted', 'declined']
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'respondedAt'])
+          && request.resource.data.respondedAt == request.time;
+        allow delete: if isDMorCoDM();
+      }
+
+      // 0.8.366 (AsHNh5sL): the campaign's loot pool. Members read. The DM team adds rows ('pool', as
+      // themselves, the server's clock, only the known fields), changes them (give, put back, sell) and deletes them.
+      // A member CLAIMS a row (0.8.367: an item or money): a row still in the pool, for a character on their own member row,
+      // while the campaign owner has not switched claiming off (settings.lootClaimsOff); only the claim fields move,
+      // with the server's clock. The claimer then marks it `landed` (on the sheet), and nothing else.
+      match /loot/{lootId} {
+        function lootKeys() {
+          return ['kind', 'name', 'value', 'entryId', 'internalId', 'level', 'rarity', 'note', 'wishOf', 'status',
+                  'addedBy', 'createdAt', 'claimedBy', 'claimedCharId', 'claimedCharName', 'claimedAt', 'landed',
+                  'soldFor', 'soldAt', 'count', 'unit', 'splitFrom', 'lastSplit', 'itemRef', 'itemFields', 'itemSnapshot'];
+        }
+        // 0.8.367 (lane L): a counted money row — `count` whole pieces (absent = one) of `unit`, `value` each.
+        function lootShape(d) {
+          return d.keys().hasOnly(lootKeys())
+            && d.kind in ['item', 'money']
+            && d.name is string && d.name.size() > 0 && d.name.size() <= 120
+            && d.value is number && d.value >= 0
+            && d.status in ['pool', 'claimed', 'given', 'sold']
+            && (d.get('count', null) == null || (d.count is int && d.count >= 1))
+            && (d.get('unit', null) == null || d.unit in ['cp', 'sp', 'gp', 'pp', 'ad', 'gem', 'art'])
+            // 0.8.367 (lane L): a homebrew item carries an item gift's payload — the pack entry it copies (rootId
+            // `homebrew:<pack>:<entry>`) and the entries a character's snapshot keeps; only items carry one.
+            && (d.get('itemRef', null) == null
+                || (d.kind == 'item' && d.itemRef is map && d.itemRef.packId is string && d.itemRef.rootId is string
+                    && d.get('itemFields', null) is map && d.get('itemSnapshot', null) is map));
+        }
+        function lootDoc(id) {
+          return /databases/$(database)/documents/campaigns/$(campaignId)/loot/$(id);
+        }
+        function myMemberRow() {
+          return /databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid);
+        }
+        // 0.8.367 (lane L): a member claims PART of a counted money row — in one transaction the row in the pool keeps
+        // the rest (count lowered, lastSplit naming the part) and the part is created, claimed, naming the row it came
+        // from; each side is checked against the other (getAfter), so neither can be written alone.
+        function partClaimCreate() {
+          let d = request.resource.data;
+          let src = get(lootDoc(d.splitFrom)).data;
+          let after = getAfter(lootDoc(d.splitFrom)).data;
+          return isCampaignMember() && claimsOn()
+            && d.keys().hasOnly(['kind', 'name', 'value', 'count', 'unit', 'entryId', 'internalId', 'level', 'rarity',
+                                 'note', 'wishOf', 'status', 'addedBy', 'createdAt', 'claimedBy', 'claimedCharId',
+                                 'claimedCharName', 'claimedAt', 'splitFrom'])
+            && lootShape(d) && d.kind == 'money' && d.status == 'claimed'
+            && d.claimedBy == request.auth.uid
+            && d.claimedCharId is string && d.claimedCharName is string && d.claimedCharName.size() <= 80
+            && d.claimedAt == request.time && d.createdAt == request.time
+            && exists(myMemberRow())
+            && d.claimedCharId in get(myMemberRow()).data.get('characterIds', [])
+            && src.status == 'pool' && src.kind == 'money'
+            && d.name == src.name && d.value == src.value && d.addedBy == src.addedBy
+            && d.get('unit', null) == src.get('unit', null)
+            && d.count is int && d.count >= 1
+            && after.get('count', 1) == src.get('count', 1) - d.count
+            && after.get('lastSplit', null) == lootId;
+        }
+        function partClaimRest() {
+          let d = request.resource.data;
+          let part = getAfter(lootDoc(d.lastSplit)).data;
+          return isCampaignMember() && claimsOn()
+            && resource.data.status == 'pool' && resource.data.kind == 'money'
+            && d.diff(resource.data).affectedKeys().hasOnly(['count', 'lastSplit'])
+            && d.count is int && d.count >= 1 && d.count < resource.data.get('count', 1)
+            && d.lastSplit is string
+            && d.lastSplit != resource.data.get('lastSplit', null)
+            && !exists(lootDoc(d.lastSplit))
+            && part.get('splitFrom', null) == lootId
+            && part.claimedBy == request.auth.uid
+            && part.count == resource.data.get('count', 1) - d.count;
+        }
+        function claimsOn() {
+          return get(/databases/$(database)/documents/campaigns/$(campaignId)).data
+            .get('settings', {}).get('lootClaimsOff', false) != true;
+        }
+        allow read: if isCampaignMember() || isDMorCoDM();
+        allow create: if (isDMorCoDM()
+          && lootShape(request.resource.data)
+          && request.resource.data.status == 'pool'
+          && request.resource.data.addedBy == request.auth.uid
+          && request.resource.data.createdAt == request.time)
+          || (request.resource.data.get('splitFrom', null) is string && partClaimCreate());
+        allow update: if (isDMorCoDM()
+            && lootShape(request.resource.data)
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+                 ['status', 'claimedBy', 'claimedCharId', 'claimedCharName', 'landed', 'soldFor', 'soldAt', 'note', 'name', 'value', 'count']))
+          || (isCampaignMember()
+            && claimsOn()
+            && resource.data.status == 'pool'
+            && resource.data.kind in ['item', 'money']
+            && request.resource.data.status == 'claimed'
+            && request.resource.data.claimedBy == request.auth.uid
+            && request.resource.data.claimedCharId is string
+            && request.resource.data.claimedCharName is string
+            && request.resource.data.claimedCharName.size() <= 80
+            && request.resource.data.claimedAt == request.time
+            && exists(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid))
+            && request.resource.data.claimedCharId in get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid)).data.get('characterIds', [])
+            && request.resource.data.diff(resource.data).affectedKeys()
+                 .hasOnly(['status', 'claimedBy', 'claimedCharId', 'claimedCharName', 'claimedAt']))
+          || (request.resource.data.get('lastSplit', null) is string && partClaimRest())
+          || (isCampaignMember()
+            && resource.data.status == 'claimed'
+            && resource.data.claimedBy == request.auth.uid
+            && request.resource.data.landed == true
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['landed']));
+        allow delete: if isDMorCoDM();
+      }
+
+      // Campaign journal (NPCs, places, quests): DM/Co-DM full control;
+      // players read entries marked visible.
+      match /journal/{entryId} {
+        allow read: if isDMorCoDM()
+          || (isCampaignMember() && resource.data.visibleToPlayers == true);
+        allow create, update, delete: if isDMorCoDM();
+      }
+
+      // Next-session RSVPs: each member manages their own doc
+      match /rsvp/{uid} {
+        allow read: if isCampaignMember();
+        allow write: if request.auth != null && request.auth.uid == uid && isCampaignMember();
+      }
+
+      // 0.8.351 (F-SCHED): the session scheduler — several sessions per campaign, each with its own
+      // proposed times (`options`: optionId -> { at, since? }) and one vote document per member. The old single session
+      // (`nextSession` on this document + rsvp/ above) is read as one session by the client and written here as
+      // sessions/legacy on the DM's first save; rsvp/ stays writable for it.
+      // Members read; the DM team (owner, dm, co-dm) creates, edits, confirms and deletes. An edit that changes the
+      // times must raise optionsVersion, one that does not must keep it, and a vote must carry the session's current
+      // version. Checked by scripts/check-session-rules.mjs on the emulator.
+      // 0.8.353 (F-SCHED2, plan decision 9): the reset is PER TIME. An option id's value never changes in place (the
+      // client stores an edited time under a new id), so a pick on an id is always a pick on the same time: changing
+      // one time resets the votes on that time only, an added time starts empty, a removed one takes its votes with it,
+      // and every other pick keeps counting (utils/sessionSchedule.ts pickCounts). A vote is refused after the
+      // session's `lockAt` (its confirmed time, else its latest time, plus 6 h — past sessions are read-only).
+      // `rev` goes up by exactly one on every write once a session has it, so a stale tab — or a 0.8.351 tab, which
+      // edits times in place and knows nothing of lockAt — cannot save over a session a 0.8.353 client wrote.
+      // `keepVotesFrom` (picks on a time written before 0.8.353 count from this version) is set once, to the version
+      // the session had then, and never moves.
+      match /sessions/{sessionId} {
+        function sessionKeys() {
+          return ['title', 'note', 'options', 'optionsVersion', 'chosenOptionId', 'createdBy', 'createdAt',
+                  'updatedAt', 'timesChangedAt', 'keepVotesFrom', 'rev', 'lockAt'];
+        }
+        function validSession(d) {
+          return d.keys().hasOnly(sessionKeys())
+            && d.keys().hasAll(['title', 'options', 'optionsVersion', 'createdBy', 'createdAt', 'updatedAt'])
+            && d.title is string && d.title.size() > 0 && d.title.size() <= 80
+            && d.get('note', '') is string && d.get('note', '').size() <= 280
+            && d.options is map && d.options.size() <= 12
+            && d.optionsVersion is int && d.optionsVersion >= 1
+            && (d.get('chosenOptionId', null) == null
+                || (d.chosenOptionId is string && d.chosenOptionId in d.options))
+            && d.get('keepVotesFrom', 1) is int && d.get('keepVotesFrom', 1) >= 1
+            && d.get('keepVotesFrom', 1) <= d.optionsVersion
+            && d.get('rev', 1) is int && d.get('rev', 1) >= 1
+            && (d.get('lockAt', null) == null || d.lockAt is timestamp)
+            && d.updatedAt == request.time;
+        }
+        allow read: if isCampaignMember();
+        allow create: if isDMorCoDM()
+          && validSession(request.resource.data)
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.get('timesChangedAt', request.time) == request.time
+          && request.resource.data.get('rev', 1) == 1;
+        allow update: if isDMorCoDM()
+          && validSession(request.resource.data)
+          && request.resource.data.createdBy == resource.data.createdBy
+          && request.resource.data.createdAt == resource.data.createdAt
+          && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['timesChangedAt'])
+              || request.resource.data.timesChangedAt == request.time)
+          && (request.resource.data.options == resource.data.options
+                ? request.resource.data.optionsVersion == resource.data.optionsVersion
+                : request.resource.data.optionsVersion > resource.data.optionsVersion)
+          // 0.8.353: no time changes in place (an edited time is a new option id)
+          && request.resource.data.options.diff(resource.data.options).changedKeys().size() == 0
+          // 0.8.353: one write, one rev (a session written before 0.8.353 has none: the first write may set 1)
+          && (resource.data.get('rev', 0) == 0
+                ? request.resource.data.get('rev', 1) == 1
+                : request.resource.data.get('rev', 0) == resource.data.rev + 1)
+          // 0.8.353: keepVotesFrom is set once, to the version the session had, and then kept
+          && (resource.data.keys().hasAny(['keepVotesFrom'])
+                ? request.resource.data.get('keepVotesFrom', 0) == resource.data.keepVotesFrom
+                : request.resource.data.get('keepVotesFrom', resource.data.optionsVersion) == resource.data.optionsVersion);
+        allow delete: if isDMorCoDM();
+
+        // A member's vote on this session: their own document only, picks only for times the session has, stamped
+        // with its current optionsVersion (and, 0.8.353, the voter's zone `tz` for the bell notice), and only while
+        // the session is not past (0.8.353: `lockAt`). The DM team may delete votes (deleting a session clears them).
+        match /votes/{uid} {
+          function sessionNow() {
+            return get(/databases/$(database)/documents/campaigns/$(campaignId)/sessions/$(sessionId)).data;
+          }
+          function votingOpen() {
+            return sessionNow().get('lockAt', null) == null || request.time < sessionNow().lockAt;
+          }
+          allow read: if isCampaignMember();
+          allow create, update: if request.auth != null && request.auth.uid == uid && isCampaignMember()
+            && request.resource.data.keys().hasOnly(['picks', 'optionsVersion', 'updatedAt', 'tz'])
+            && request.resource.data.picks is map
+            && request.resource.data.picks.size() <= 12
+            && request.resource.data.picks.keys().hasOnly(sessionNow().options.keys())
+            && request.resource.data.picks.values().hasOnly(['yes', 'maybe', 'no'])
+            && request.resource.data.optionsVersion == sessionNow().optionsVersion
+            && request.resource.data.get('tz', '') is string && request.resource.data.get('tz', '').size() <= 64
+            && request.resource.data.updatedAt == request.time
+            && votingOpen();
+          allow delete: if (request.auth != null && request.auth.uid == uid && isCampaignMember() && votingOpen())
+            || isDMorCoDM();
+        }
+      }
+
+      // ── Campaign messaging (plans/messaging/MESSAGING-PLAN.md) ──────────
+      // Private conversations between members of THIS campaign. Nobody outside
+      // a conversation reads it: not the DM (D2), not a co-DM who isn't in it,
+      // not an ex-member, not the site owner through the app. Every check
+      // below is exercised by scripts/check-messaging-rules.mjs against the
+      // emulator; packages/shared/src/messaging.ts holds the same matrix for
+      // the UI (messagingBlock, sendBlock, needsPlayerMessaging).
+      //
+      // The unused members-readable /messages block that stood here was
+      // removed with this release (no code ever wrote it).
+
+      // A member's messaging role: the owner (dmUid) is always 'dm'; a uid
+      // with no member row reads as 'player' (Map.get defaults throughout: a
+      // missing key ERRORS in rules and denies the whole request).
+      function roleOf(camp, uid) {
+        let row = get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(uid));
+        return camp.data.dmUid == uid ? 'dm' : (row == null ? 'player' : row.data.get('role', 'player'));
+      }
+      function isTeamRole(role) {
+        return role in ['dm', 'co-dm'];
+      }
+      // D5 / D4: the member row's permissionOverrides.canChat when the DM set
+      // one, else the role default (getDefaultPermissions: spectators false,
+      // everyone else true).
+      function canChatIn(camp) {
+        let row = get(/databases/$(database)/documents/campaigns/$(campaignId)/members/$(request.auth.uid));
+        let overrides = row == null ? null : row.data.get('permissionOverrides', null);
+        let override = overrides == null ? null : overrides.get('canChat', null);
+        return override != null ? override == true : roleOf(camp, request.auth.uid) != 'spectator';
+      }
+      // D1: the DM's "Players can message each other" switch.
+      function playerMessagingOn(camp) {
+        return camp.data.get('settings', {}).get('playerMessaging', false) == true;
+      }
+
+      match /threads/{threadId} {
+        function threadDoc() {
+          return get(/databases/$(database)/documents/campaigns/$(campaignId)/threads/$(threadId));
+        }
+        // Still a member AND in this conversation (the subcollections below).
+        function inThread() {
+          let t = threadDoc();
+          return isCampaignMember() && t != null && request.auth.uid in t.data.participantUids;
+        }
+        function campaignNow() {
+          return get(/databases/$(database)/documents/campaigns/$(campaignId));
+        }
+        // A client create: direct or group only. The DM team conversation
+        // ('dmteam') is created and kept in sync by onCampaignMemberWritten;
+        // system lines and the last-message fields are the functions' too.
+        function directOk(d, camp) {
+          let p = d.participantUids;
+          let r0 = roleOf(camp, p[0]);
+          let r1 = roleOf(camp, p[1]);
+          return d.kind == 'direct'
+            && d.title == null
+            && p.size() == 2
+            && p[0] < p[1]
+            && threadId == 'direct__' + p[0] + '__' + p[1]
+            && d.needsPlayerMessaging == !(isTeamRole(r0) || isTeamRole(r1))
+            // D4: a spectator is only ever in a direct conversation with the DM team
+            && ((r0 != 'spectator' && r1 != 'spectator') || isTeamRole(r0) || isTeamRole(r1));
+        }
+        function groupOk(d, camp) {
+          let creatorRole = roleOf(camp, request.auth.uid);
+          return d.kind == 'group'
+            && d.title is string && d.title.size() > 0 && d.title.size() <= 80
+            && d.participantUids.size() >= 2 && d.participantUids.size() <= 50
+            && !threadId.matches('(direct__|dmteam).*')
+            && d.needsPlayerMessaging == !isTeamRole(creatorRole)
+            && creatorRole != 'spectator';
+        }
+        function validNewThread() {
+          let d = request.resource.data;
+          let camp = campaignNow();
+          return d.keys().hasOnly(['campaignId', 'kind', 'participantUids', 'needsPlayerMessaging', 'title',
+                                   'createdBy', 'createdAt', 'lastMessageAt', 'lastMessage', 'messageCount'])
+            && d.keys().hasAll(['campaignId', 'kind', 'participantUids', 'needsPlayerMessaging', 'title',
+                                'createdBy', 'createdAt', 'lastMessageAt', 'lastMessage', 'messageCount'])
+            && d.campaignId == campaignId
+            && d.createdBy == request.auth.uid
+            && d.createdAt == request.time
+            && d.lastMessageAt == null && d.lastMessage == null && d.messageCount == 0
+            && d.participantUids is list
+            && request.auth.uid in d.participantUids
+            && d.participantUids.toSet().size() == d.participantUids.size()
+            && camp.data.memberUids.hasAll(d.participantUids)
+            && camp.data.get('kind', 'campaign') != 'proving'   // D6
+            && d.needsPlayerMessaging is bool
+            && (!d.needsPlayerMessaging || playerMessagingOn(camp))
+            && (directOk(d, camp) || groupOk(d, camp));
+        }
+        // Group management: its creator or the DM team — and only from INSIDE
+        // the group, so the DM can't add themself to a player-only group and
+        // read it (D2).
+        function managesGroup() {
+          return request.auth.uid in resource.data.participantUids
+            && (resource.data.createdBy == request.auth.uid || isDMorCoDM());
+        }
+        // C1: `changedBy` names who made a title / participant change, for the
+        // system line ("Dana added Kael"). The client writes its own uid with
+        // every such change. Whatever the write leaves there must be the
+        // writer: a forged uid is refused, and so is a change that leaves an
+        // earlier writer's uid in place (that would pin this change on them).
+        // Without it the write still passes; onThreadWritten clears changedBy
+        // after every change it acts on. departedNames (C2) is never a
+        // client's to write: neither list below names it.
+        function changedByOk() {
+          return request.resource.data.get('changedBy', null) == null
+            || request.resource.data.changedBy == request.auth.uid;
+        }
+        function groupEditOk() {
+          let d = request.resource.data;
+          return d.diff(resource.data).affectedKeys().hasOnly(['title', 'participantUids', 'changedBy'])
+            && changedByOk()
+            && d.title is string && d.title.size() > 0 && d.title.size() <= 80
+            && d.participantUids is list
+            && d.participantUids.size() >= 1 && d.participantUids.size() <= 50
+            && d.participantUids.toSet().size() == d.participantUids.size()
+            && campaignNow().data.memberUids.hasAll(d.participantUids.removeAll(resource.data.participantUids));
+        }
+        function leavesGroupSelf() {
+          return request.auth.uid in resource.data.participantUids
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['participantUids', 'changedBy'])
+            && changedByOk()
+            && request.resource.data.participantUids == resource.data.participantUids.removeAll([request.auth.uid]);
+        }
+
+        // Reading: a current member who is in the conversation. A MISSING
+        // direct thread reads as not-found only for one of its two uids, so
+        // the client can look its own up without the answer telling anyone
+        // else whether two other members talk.
+        // Lists must constrain on participantUids array-contains the caller.
+        allow list: if isCampaignMember() && request.auth.uid in resource.data.participantUids;
+        allow get: if isCampaignMember() && (
+          (resource != null && request.auth.uid in resource.data.participantUids)
+          || (resource == null && threadId.matches('direct__.*')
+              && request.auth.uid in threadId.split('__')));
+        allow create: if isCampaignMember() && validNewThread();
+        allow update: if isCampaignMember() && resource.data.kind == 'group'
+          && ((managesGroup() && groupEditOk()) || leavesGroupSelf());
+        allow delete: if isCampaignMember() && resource.data.kind == 'group' && managesGroup();
+
+        match /messages/{messageId} {
+          function attOk(a) {
+            return a is map
+              && a.keys().hasOnly(['path', 'name', 'contentType', 'size', 'width', 'height'])
+              && a.path is string
+              && a.path.matches('campaign-messages/' + campaignId + '/' + threadId + '/[^/]+/[^/]+')
+              && a.name is string && a.name.size() > 0 && a.name.size() <= 200
+              && a.contentType in ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'application/pdf']
+              && a.size is int && a.size > 0 && a.size <= 10485760;
+          }
+          function attachmentsOk(l) {
+            return l is list && l.size() <= 4
+              && (l.size() < 1 || attOk(l[0])) && (l.size() < 2 || attOk(l[1]))
+              && (l.size() < 3 || attOk(l[2])) && (l.size() < 4 || attOk(l[3]));
+          }
+          function shareOk(s) {
+            return s is map
+              && s.keys().hasOnly(['type', 'id', 'title', 'sub'])
+              && s.type in ['material', 'entry', 'character']
+              && s.id is string && s.id.size() > 0 && s.id.size() <= 200
+              && s.title is string && s.title.size() <= 200
+              && (s.get('sub', null) == null || (s.sub is string && s.sub.size() <= 200));
+          }
+          function rollOk(r) {
+            return r is map
+              && r.keys().hasOnly(['expression', 'dice', 'modifier', 'total', 'label'])
+              && r.expression is string && r.expression.size() > 0 && r.expression.size() <= 200
+              && r.dice is list && r.dice.size() <= 100
+              && r.modifier is number && r.total is number
+              && (r.get('label', null) == null || (r.label is string && r.label.size() <= 120));
+          }
+          function replyOk(r) {
+            return r is map
+              && r.keys().hasOnly(['id', 'senderName', 'preview'])
+              && r.id is string && r.id.size() > 0 && r.id.size() <= 100
+              && r.senderName is string && r.senderName.size() <= 80
+              && r.preview is string && r.preview.size() <= 140;
+          }
+          // The conditions for putting anything new into a conversation: a
+          // send, an edit (new text) and a reaction all need them; only the
+          // sender's soft delete doesn't (D7).
+          function mayPostIn(t, camp) {
+            return canChatIn(camp)                                           // D5 / D4
+              && (!t.data.needsPlayerMessaging || playerMessagingOn(camp))   // D1
+              // D4: a spectator never talks in a player-only conversation, even
+              // when a player group was given one (the rules can't loop over
+              // the added uids' roles, so the check is here)
+              && !(t.data.needsPlayerMessaging && roleOf(camp, request.auth.uid) == 'spectator');
+          }
+          // a direct conversation whose other member left is read-only
+          function notAlone(t) {
+            return !(t.data.kind == 'direct' && t.data.participantUids.size() < 2);
+          }
+          function validNewMessage() {
+            let d = request.resource.data;
+            let t = threadDoc();
+            let camp = campaignNow();
+            return t != null
+              && request.auth.uid in t.data.participantUids
+              && notAlone(t)
+              && mayPostIn(t, camp)
+              && d.keys().hasOnly(['senderUid', 'senderName', 'createdAt', 'kind', 'text', 'attachments', 'share',
+                                   'roll', 'replyTo', 'mentions', 'reactions', 'editedAt', 'deleted'])
+              && d.keys().hasAll(['senderUid', 'senderName', 'createdAt', 'kind', 'text', 'attachments', 'share',
+                                  'roll', 'replyTo', 'mentions', 'reactions', 'editedAt', 'deleted'])
+              && d.senderUid == request.auth.uid
+              && d.senderName is string && d.senderName.size() <= 80
+              && d.createdAt == request.time
+              && d.kind in ['text', 'roll', 'share']                         // never 'system'
+              && d.text is string && d.text.size() <= 4000
+              && d.deleted == false && d.editedAt == null
+              && d.reactions == {}
+              && d.mentions is list && d.mentions.size() <= 50
+              && t.data.participantUids.hasAll(d.mentions)
+              && attachmentsOk(d.attachments)
+              && (d.share == null || shareOk(d.share))
+              && (d.roll == null || rollOk(d.roll))
+              && (d.replyTo == null || replyOk(d.replyTo))
+              && (d.kind != 'share' || d.share != null)
+              && (d.kind != 'roll' || d.roll != null)
+              && (d.kind != 'text' || d.text.size() > 0 || d.attachments.size() > 0);
+          }
+          // (a) the sender edits the text (D7: at any time)
+          function editsOwn() {
+            let d = request.resource.data;
+            return resource.data.senderUid == request.auth.uid && resource.data.deleted == false
+              && d.diff(resource.data).affectedKeys().hasOnly(['text', 'editedAt', 'mentions'])
+              && d.text is string && d.text.size() <= 4000
+              && d.editedAt == request.time
+              && d.mentions is list && d.mentions.size() <= 50
+              && threadDoc().data.participantUids.hasAll(d.mentions);
+          }
+          // (b) the sender soft-deletes: the content goes, the row stays
+          function softDeletesOwn() {
+            let d = request.resource.data;
+            return resource.data.senderUid == request.auth.uid && resource.data.deleted == false
+              && d.diff(resource.data).affectedKeys().hasOnly(['deleted', 'text', 'attachments', 'share', 'roll',
+                                                               'mentions', 'replyTo'])
+              && d.deleted == true && d.text == '' && d.attachments == [] && d.share == null && d.roll == null
+              && d.mentions == [];
+          }
+          // (c) reactions: every entry other than the caller's own uid is
+          // unchanged, the caller appears at most once per reaction, and only
+          // the fixed six keys exist.
+          function ownReactionOnly(k) {
+            let before = resource.data.get('reactions', {}).get(k, []);
+            let after = request.resource.data.reactions.get(k, []);
+            return after is list
+              && after.removeAll([request.auth.uid]) == before.removeAll([request.auth.uid])
+              && after.size() - after.removeAll([request.auth.uid]).size() <= 1;
+          }
+          function reactsOwn() {
+            return resource.data.deleted == false
+              && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions'])
+              && request.resource.data.reactions is map
+              && request.resource.data.reactions.keys().hasOnly(['up', 'heart', 'laugh', 'wow', 'sad', 'd20'])
+              && ownReactionOnly('up') && ownReactionOnly('heart') && ownReactionOnly('laugh')
+              && ownReactionOnly('wow') && ownReactionOnly('sad') && ownReactionOnly('d20');
+          }
+
+          // An edit is a new text: the send conditions apply (a muted member,
+          // D1 off, a one-person direct all refuse it). A reaction the same,
+          // minus the one-person check. The sender's soft delete always goes
+          // through (D7).
+          function editOk() {
+            let t = threadDoc();
+            return editsOwn() && notAlone(t) && mayPostIn(t, campaignNow());
+          }
+          function reactionOk() {
+            return reactsOwn() && mayPostIn(threadDoc(), campaignNow());
+          }
+
+          allow read: if inThread();
+          allow create: if isCampaignMember() && validNewMessage();
+          allow update: if inThread() && (editOk() || softDeletesOwn() || reactionOk());
+          allow delete: if false;   // soft delete only; the functions clean up
+        }
+
+        // Read receipts and the typing signal: participants read them, each
+        // writes only their own.
+        match /reads/{uid} {
+          allow read: if inThread();
+          allow create, update: if request.auth != null && request.auth.uid == uid && inThread()
+            && request.resource.data.keys().hasOnly(['lastReadAt', 'lastReadMessageId'])
+            && request.resource.data.lastReadAt == request.time
+            && (request.resource.data.get('lastReadMessageId', null) == null
+                || (request.resource.data.lastReadMessageId is string
+                    && request.resource.data.lastReadMessageId.size() <= 100));
+        }
+        match /typing/{uid} {
+          allow read: if inThread();
+          allow create, update: if request.auth != null && request.auth.uid == uid && inThread()
+            && request.resource.data.keys().hasOnly(['at'])
+            && request.resource.data.at == request.time;
+          allow delete: if request.auth != null && request.auth.uid == uid;
+        }
+      }
+    }
+  }
+}

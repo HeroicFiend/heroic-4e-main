@@ -1,0 +1,43 @@
+{
+ "id": "d3a52c6c-0800-4bfe-aab4-fdb8fc94a0f4",
+ "internalId": "sheepy_monster_monster35",
+ "category": "monster",
+ "name": "Aboleth Overseer",
+ "level": 18,
+ "tier": "paragon",
+ "combatRole": null,
+ "groupRole": null,
+ "sourceBook": "MM, Dun170, E1",
+ "keywords": [
+  "aquatic"
+ ],
+ "actionType": null,
+ "powerUsage": null,
+ "powerType": null,
+ "attackType": null,
+ "className": null,
+ "displayText": null,
+ "magicItemType": null,
+ "rarity": null,
+ "itemSlot": null,
+ "goldCost": null,
+ "shortDescription": null,
+ "printPrereqs": null,
+ "flavor": null,
+ "isHomebrew": false,
+ "homebrewSource": null,
+ "attackTypeDetail": null,
+ "prereqs": null,
+ "fields": {
+  "ID": "monster35",
+  "Name": "Aboleth Overseer",
+  "Size": "Large",
+  "Level": "18",
+  "GroupRole": "Elite",
+  "CombatRole": "Leader, Controller",
+  "SourceBook": "MM, Dun170, E1",
+  "CreatureType": "Aberrant, Aquatic, Beast, Magical"
+ },
+ "description": "<h1 class=monster>Aboleth Overseer<br><span class=type>Large aberrant magical beast (aquatic)</span><br><span class=level>Level 18 Elite Controller (Leader)<span class=xp> XP 4000</span></span> </h1> <p class=flavor><b>Initiative</b> +12        <b>Senses</b> Perception +16; Darkvision<br><b>Mucus Haze</b> aura 5; enemies treat the area within the aura as difficult terrain.<br><b>HP</b> 348; <b>Bloodied</b> 174<br><b>AC</b> 35; <b>Fortitude</b> 33, <b>Reflex</b> 31, <b>Will</b> 33<br><b>Saving Throws</b> +2<br><b>Speed</b> 5, Swim 10<br><b>Action Points</b> 1</p><p class='flavor alt'>(⚔) <b>Tentacle</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +22 vs AC; 1d8+8 damage (3d8 + 8 damage against a dazed target), and the target is dazed (save ends).</p><p class='flavor alt'>ᗕ <b>Psychic Slime</b> (standard, recharges when first bloodied) ✦ <b>Psychic</b></p><p class=flavorIndent>Close burst 10; targets enemies; +20 vs Will; 2d8+8 psychic damage, and the target is dazed (save ends).</p><p class='flavor alt'>➶ <b>Dominate</b> (standard, at-will) ✦ <b>Charm</b></p><p class=flavorIndent>Range 10; targets a dazed humanoid; +20 vs Will; the target is dominated (save ends). An aboleth overseer can dominate only one creature at a time.</p><p class='flavor alt'>➶ <b>Enslave</b> (standard, at-will) ✦ <b>Charm, Psychic</b></p><p class=flavorIndent>Range 5; targets a dominated creature; +20 vs Reflex; 6d8+8 psychic damage. A target reduced to 0 hit points or fewer by this attack doesn't die but becomes enslaved in preparation for the Aboleth Servitor ritual. Enslaved targets are dominated, and only the death of the overseer can end this domination. Once a creature is enslaved, an aboleth overseer is free to dominate other creatures.</p><p class='flavor alt'> <b>Invisibility</b> (minor; encounter) ✦ <b>Illusion</b></p><p class=flavorIndent>The aboleth overseer and one ally within 10 squares of it turn invisible until the end of the aboleth overseer's next turn.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Deep Speech, telepathy 20<br><b>Skills</b> Arcana +20, Dungeoneering +21, Insight +21<br><b>Str</b> 26 (+17)      <b>Dex</b> 16 (+12)      <b>Wis</b> 25 (+16)<br><b>Con</b> 22 (+15)      <b>Int</b> 23 (+15)      <b>Cha</b> 22 (+15)</p><br><p class=publishedIn>Published in Monster Manual, page(s) 8, Dungeon Magazine 170, page(s) 72, E1 Death's Reach, page(s) 45.</p>",
+ "rulesText": null
+}

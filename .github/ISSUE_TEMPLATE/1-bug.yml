@@ -1,0 +1,74 @@
+name: A bug in the code
+description: Something in this repository does not work, or setting up your own copy fails.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. Three things first:
+
+        - **Playing on the hosted site?** Report the bug in the app, with the bug button. Those reports go to the site's own tracker.
+        - **A security problem?** Do not open an issue. `SECURITY.md` says how to report it privately.
+        - **A wrong entry in the game data?** Use the data correction form instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      description: The commands or clicks, in order. For a setup problem, start from a fresh clone.
+      placeholder: |
+        1. npm run setup
+        2. npm run local
+        3. Open the sample campaign as the DM and ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Setting up or running my own copy
+        - The tests
+        - The pages (client)
+        - The rules engine
+        - The API server
+        - Cloud Functions, Firestore rules or Storage rules
+        - The Discord bot
+        - The docs
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: The output of `git rev-parse --short HEAD`, or the version the app shows.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Your operating system, and the output of `node -v` and `java -version`.
+      placeholder: Windows 11, Node 22.11, Java 21
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The error text, or the last lines the command printed. Take out anything private first, such as keys, tokens and email addresses.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I looked through the open issues and did not find this one.
+          required: true
+        - label: This is not a security problem.
+          required: true

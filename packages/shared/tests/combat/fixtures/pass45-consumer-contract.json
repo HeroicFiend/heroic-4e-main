@@ -1,0 +1,281 @@
+{
+  "snapshotSha256": {
+    "entries.jsonl": "246b249a083b3185422e463f951543a92abf2a9609bba149ccf5a81d7ee91cf0",
+    "raw_elements.jsonl": "3d40a08bdde140275d41b442793743f7f9fccebf850b55d04ad1731c516a6429",
+    "local-entries.jsonl": "4894318212e62b36a83bd71e90050893d6c5d7fa40a64c6d0a1cd7d76eb4bc84",
+    "live-scaffolding.json": "bfb48ffed44da679ffe052ba704224472b370f1830ad601c68c503fa61912b69"
+  },
+  "binding": {
+    "wrapper": "ID_CDJ_POWER_40006",
+    "hybrid": "ID_CDJ_HYBRID_CLASS_40001",
+    "root": "ID_INTERNAL_CLASS_HYBRID",
+    "otherHybrid": "ID_FMP_HYBRID_CLASS_353",
+    "feature": "ID_CDJ_CLASS_FEATURE_40012",
+    "recipe": "ID_HOS_CLASS_FEATURE_BLOODROOT_RECIPE",
+    "poison": "ID_FMP_MAGIC_ITEM_10053",
+    "category": "Assassin Poison,1",
+    "expectedSelections": 1,
+    "withoutWrapperSelections": 0
+  },
+  "sources": [
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10053",
+      "name": "Bloodroot Poison (heroic tier)",
+      "sourceHash": "eebf16d7e08fda85424ddc249a43e1907853538e68ae6a3ca685a0b3f396fa8c",
+      "fields": {
+        "Level": "1",
+        "Power": "Power (Consumable * Poison): Minor Action. You apply the poison to your melee weapon or one piece of your ammunition. During this encounter, the next creature you hit with a weapon attack using the poisoned item takes 6 extra poison damage, and it is dazed (save ends).\rPower (Consumable * Poison): Minor Action. You pour the poison into a drink or onto a plate of food. The first creature to consume the food or drink within the next hour is dazed until the end of its next extended rest.",
+        "Rarity": "Uncommon",
+        "Property": "",
+        "Magic Item Type": "Alchemical"
+      }
+    },
+    {
+      "id": "ID_FMP_WEAPON_3",
+      "name": "Dagger",
+      "sourceHash": "f7319039c40768103ddceb40c94b9fa0390f2441f39db87c573aa13f7fd9b341",
+      "fields": {
+        "Gold": "1",
+        "Group": "Light Blade",
+        "Range": "5/10",
+        "Damage": "1d4",
+        "Weight": "1",
+        "Full Text": "Dagger\rSimple one-handed melee weapon\rCost: 1 gp\rDamage: 1d4\rProficient: +3\rRange: 5/10\rWeight: 1 lb.\r\rProperties: \rLight Thrown (A basic attack with a light thrown weapon uses your Dexterity. Light thrown weapons don't deal as much damage as heavy thrown weapons, but some powers let you hurl several of them at once or in rapid succession.).\rOff-Hand (An off-hand weapon is light enough that you can hold it and attack effectively with it while holding a weapon in your main hand. You can't attack with both weapons in the same turn, unless you have a power that lets you do so, but you can attack with either weapon.).\r\rGroup: \rLight blade (Light blades reward accuracy as much as force. Pinpoint attacks, lunges, and agile defenses are the strong points of these weapons.).",
+        "Item Slot": "Off-hand",
+        "Properties": "Light Thrown, Off-hand",
+        "Hands Required": "One-Handed",
+        "Weapon Category": "Simple Melee",
+        "Proficiency Bonus": "3"
+      }
+    },
+    {
+      "id": "ID_CDJ_POWER_40006",
+      "name": "Hybrid Poison Use 5",
+      "sourceHash": "8b740b3b9f0a810d7ff8212517abb2a11e887bc78402a17fde4b2aa1671c7598",
+      "fields": {
+        "Class": "ID_FMP_CLASS_466",
+        "Level": "5",
+        "Display": "Assassin Attack",
+        "Special": "This power grants access to the Level 5 Poison Use class feature for Hybrid Executioners. It has no other effect. Consider hiding it on your character sheet to avoid confusion.",
+        "Keywords": "Martial",
+        "Power Type": "Attack",
+        "Action Type": "No Action",
+        "Attack Type": "Personal",
+        "Power Usage": "Daily"
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_6",
+      "name": "Rogue",
+      "sourceHash": "87d8c8d21cab34824e0b4e7f8d428691f8aee5659d9947b4a9a6090ffb9abb26",
+      "fields": {
+        "Role": "Striker. You dart in to attack, do massive damage, and then retreat to safety. You do best when teamed with a defender to flank enemies.",
+        "Powers": "Your powers are daring exploits that draw on your personal cunning, agility, and expertise. Some powers reward a high Charisma and are well suited for the trickster rogue, and others reward a high Strength and appeal to the brawny rogue, but you are free to choose any power you like.",
+        "Creating": "The aerialist rogue, brawny rogue, cutthroat rogue, and trickster rogue are the four rogue builds. Dexterity, Charisma, and Strength are the rogue's most important ability scores.",
+        "Power Name": "Exploits",
+        "Class Skills": "Acrobatics (Dex), Athletics (Str), Bluff (Cha), Dungeoneering (Wis), Insight (Wis), Intimidate (Cha), Perception (Wis), Stealth (Dex), Streetwise (Cha), Thievery (Dex)",
+        "Power Source": "Martial. Your talents depend on extensive training and constant practice, innate skill, and natural coordination.",
+        "Build Options": "Aerialist Rogue, Brawny Rogue, Cutthroat Rogue, Shadowy Rogue, Trickster Rogue",
+        "Key Abilities": "Dexterity, Strength, Charisma",
+        "Class Features": "All rogues share these class features.",
+        "Healing Surges": "6+ Constitution Modifier",
+        "Trained Skills": "Stealth, Thievery. From the class skills list below, choose 4 more trained skills at 1st level.",
+        "Bonus to Defense": "+2 Reflex",
+        "Short Description": "Stealthy, cunning, and deadly\u2014you appear from out of nowhere to strike your enemies.",
+        "Armor Proficiencies": "Cloth, leather",
+        "Weapon Proficiencies": "Dagger, hand crossbow, short sword, shuriken, sling",
+        "Hit Points at 1st Level": "12+ Constitution Score",
+        "Hit Points per Level Gained": "5"
+      }
+    },
+    {
+      "id": "ID_FMP_WEAPON_19",
+      "name": "Longsword",
+      "sourceHash": "9f3b45684e1213c623ee969e6c315a4bbd6b18757e38468c49db252176125905",
+      "fields": {
+        "Gold": "15",
+        "Group": "Heavy Blade",
+        "Damage": "1d8",
+        "Weight": "4",
+        "Full Text": "Longsword\rMilitary one-handed melee weapon\rCost: 15 gp\rDamage: 1d8\rProficient: +3\rWeight: 4 lb.\r\rProperties: \rVersatile (Versatile weapons are one-handed, but you can use them two-handed. If you do, you deal an extra 1 point of damage when you roll damage for the weapon.\rA Small character such as a halfling must use a versatile weapon two-handed, and doesn't deal extra damage.).\r\rGroup: \rHeavy blade (Blades are balanced edged weapons. Heavy blades share some of the precision of light blades and some of the mass of axes. Heavy blades are used primarily for slashing cuts rather than stabs and thrusts.).",
+        "Item Slot": "One-hand",
+        "Properties": "Versatile",
+        "Hands Required": "One-Handed",
+        "Weapon Category": "Military Melee",
+        "Proficiency Bonus": "3"
+      }
+    },
+    {
+      "id": "ID_FMP_WEAPON_40",
+      "name": "Longbow",
+      "sourceHash": "90f7186e309d5f28d537d982533c22e17a97a2ff69343938acccd265f557fe9b",
+      "fields": {
+        "Gold": "30",
+        "Group": "Bow",
+        "Range": "20/40",
+        "Damage": "1d10",
+        "Weight": "3",
+        "Full Text": "Longbow\rMilitary two-handed ranged weapon\rCost: 30 gp\rDamage: 1d10\rProficient: +2\rRange: 20/40\rWeight: 3 lb.\r\rProperties: \rLoad Free (Ranged weapons that loose projectiles, including bows, crossbows, and slings, take some time to load. When a weapon shows \u201cload free\u201d on the ranged weapons table, that means you draw and load ammunition as a free action, effectively part of the action used to attack with the weapon. Any weapon that has the load property requires two hands to load, even if you can use only one hand to attack with it. (The sling, for example, is a one-handed weapon, but you need a free hand to load it.) The crossbow is \u201cload minor,\u201d which means it requires a minor action to load a bolt into the weapon. If a power allows you to hit multiple targets, the additional load time is accounted for in the power.).\r\rGroup: \rBow (A bow is a shaft of strong, supple material with a string stretched between its two ends. It's a projectile weapon that you use to fire arrows. Bows take training to use effectively, and they can be extremely deadly in expert hands.).",
+        "Item Slot": "Two-Hands",
+        "Properties": "Load Free",
+        "Hands Required": "Two-Handed",
+        "Weapon Category": "Military Ranged",
+        "Proficiency Bonus": "2"
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_5",
+      "name": "Ranger",
+      "sourceHash": "80744d218d2a74e0acadc2a7d5566c1bbc679ef8a6a2142d08a33fdb194d2676",
+      "fields": {
+        "Role": "Striker. You concentrate on either ranged attacks or two-weapon melee fighting to deal a lot of damage to one enemy at a time. Your attacks rely on speed and mobility, since you prefer to use hit-and-run tactics whenever possible.",
+        "Powers": "Your powers are bold exploits derived from your relentless training in archery and swordplay. At higher levels, you have access to special stance powers.",
+        "Creating": "Rangers depend on Strength, Dexterity, and Wisdom for most of their powers. Constitution is also useful, since it helps them stand up to damage. The three ranger builds presented here are the archer ranger, the beastmaster ranger and the melee ranger.",
+        "Power Name": "Exploits",
+        "Class Skills": "Acrobatics (Dex), Athletics (Str), Dungeoneering (Wis), Endurance (Con), Heal (Wis), Nature (Wis), Perception (Wis), Stealth (Dex)",
+        "Power Source": "Martial. Your talents depend on extensive training and practice, inner confidence, and natural proficiency.",
+        "Build Options": "Archer Ranger, Beastmaster Ranger, Hunter Ranger, Marauder Ranger, Two-Blade Ranger",
+        "Key Abilities": "Strength, Dexterity, Wisdom",
+        "Class Features": "Your class features depend largely on the build and fighting style you choose.",
+        "Healing Surges": "6+ Constitution Modifier",
+        "Trained Skills": "Dungeoneering or Nature (your choice). From the class skills list below, choose 4 more trained skills at 1st level.",
+        "Bonus to Defense": "+1 Fortitude, +1 Reflex",
+        "Short Description": "A master of bow and blade, you excel at hit-and-run tactics and avoiding danger.",
+        "Armor Proficiencies": "Cloth, leather, hide",
+        "Weapon Proficiencies": "Simple melee, military melee, simple ranged, military ranged",
+        "Hit Points at 1st Level": "12+ Constitution Score",
+        "Hit Points per Level Gained": "5"
+      }
+    },
+    {
+      "id": "ID_FMP_POWER_1235",
+      "name": "Shield",
+      "sourceHash": "8fa70034bd0e71225b427466d051b27cf076e1332f2f6be41190a909f0c31fb4",
+      "fields": {
+        "Class": "ID_FMP_CLASS_9",
+        "Level": "2",
+        "Effect": "You gain a +4 power bonus to AC and Reflex until the end of your next turn.",
+        "Display": "Wizard Utility 2",
+        "Trigger": "You are hit by an attack",
+        "Keywords": "Arcane",
+        "Power Type": "Utility",
+        "Action Type": "Immediate Interrupt",
+        "Attack Type": "Personal",
+        "Power Usage": "Encounter"
+      }
+    },
+    {
+      "id": "ID_HOS_CLASS_FEATURE_BLOODROOT_RECIPE",
+      "name": "Bloodroot Poison Recipe",
+      "sourceHash": "b1c9eee4117ffa4e7f8e74023fba37908dfeb8d79616801ae9ea7f5437b72857",
+      "fields": {
+        "Level": "1"
+      }
+    },
+    {
+      "id": "ID_FMP_POWER_971",
+      "name": "Deft Strike",
+      "sourceHash": "c31b0564fe6c92eac500e5126c5e5c489cde7c72f7b5a04ba70098a646728882",
+      "fields": {
+        "Hit": "1[W] + Dexterity modifier damage.\rLevel 21: 2[W] + Dexterity modifier damage.",
+        "Class": "ID_FMP_CLASS_6",
+        "Level": "1",
+        "Attack": "Dexterity vs. AC",
+        "Target": "One creature",
+        "Display": "Rogue Attack 1",
+        "Special": "Before the attack, you can move up to 2 squares.",
+        "Keywords": "Martial, Weapon",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Melee or Ranged weapon",
+        "Power Usage": "At-Will",
+        "Requirement": "You must be wielding a crossbow, a light blade, or a sling."
+      }
+    },
+    {
+      "id": "ID_CDJ_POWER_13585",
+      "name": "Aimed Shot (Archery Mastery)",
+      "sourceHash": "0be34e0c8429caba7aa2ed6b8bf79eed6b56d6fbadd2534d734f4f1f27f0b06a",
+      "fields": {
+        "Class": "ID_FMP_CLASS_5",
+        "Level": "1",
+        "Effect": "You make a ranged basic attack with a weapon, ignoring the penalty to attack rolls imposed by partial cover and partial concealment. In addition, the penalty to attack rolls imposed by superior cover and total concealment is no worse than -2 for this attack.",
+        "Display": "Ranger Attack",
+        "Keywords": "Martial",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Personal",
+        "Power Usage": "At-Will"
+      }
+    },
+    {
+      "id": "ID_FMP_WEAPON_10",
+      "name": "Quarterstaff",
+      "sourceHash": "985eb5e85df21eb40f248d6126bd483b81b70bc8507a43859ae13fd76dae3494",
+      "fields": {
+        "Gold": "5",
+        "Group": "Staff",
+        "Damage": "1d8",
+        "Weight": "4",
+        "Full Text": "Quarterstaff\rSimple two-handed melee weapon\rCost: 5 gp\rDamage: 1d8\rProficient: +2\rWeight: 4 lb.\rGroup: \rStaff (In its most basic form, a staff is a long piece of wood or some other substance, roughly the same diameter along its whole length.).",
+        "Item Slot": "Two-Hands",
+        "Hands Required": "Two-Handed",
+        "Weapon Category": "Simple Melee",
+        "Proficiency Bonus": "2"
+      }
+    },
+    {
+      "id": "ID_FMP_RACE_7",
+      "name": "Human",
+      "sourceHash": "6cad95f25aa34b264919630b05ad247157cb4a6c60f4ab5d8c58a6bf8cf6b6f6",
+      "fields": {
+        "Size": "Medium",
+        "Speed": "6 squares",
+        "Vision": "Normal",
+        "Playing": "Humans are decisive and sometimes rash. They explore the darkest reaches of the world in search of knowledge and power. They hurl themselves into danger, dealing with consequences as they arise. They act first and ponder later, trusting their will to prevail and their natural resourcefulness to see them through perilous situations.\r\tHumans always look to the horizon, seeking to expand their influence and their territory. They chase power and want to change the world, for good or for ill. Their settlements are among the brightest lights in a dark and untamed world, and humans constantly seek to explore new lands and settle new frontiers.\r\tTheir self-reliance and bravery inclines humans toward martial classes such as fighter and rogue. They often prefer to find hidden reserves of strength in themselves rather than trust to the magic of wizards or clerics.\r\tThat said, humans tend to be a pious race, worshiping the whole pantheon of gods. Their myths name no god as the creator of their race. Some tales say the gods worked together to create humans, infusing them with the best qualities of each race that had come before. Other tales say that humans were the creation of a god whose name is no longer known-a deity killed in the war against the primordials or assassinated by Asmodeus or Zehir.\r\tHumans are tolerant of other races, different beliefs, and foreign cultures. Most human settlements consist of diverse enclaves where different races live together in relative peace. The human empire of Nerath, the last great world power, united many different peoples and ruled the land for more than five hundred years before it collapsed about a century ago. Most of the human settlements that survived the empire's fall now stand as fortified bastions against the encroaching darkness. When elven forests are razed or dwarven mines overrun, the survivors often flee to the nearest human town or city for protection.\r\tDespite the far reach and power of Nerath, humans in the present day are a scattered and divided people. Dozens of small baronies, fiefdoms, and free city-states have arisen from Nerath's ruins, and many of these realms are petty, weak, and isolated. Tensions and misunderstandings can precipitate skirmishes, espionage, betrayal, and even open warfare between neighboring communities.",
+        "Languages": "Common, choice of one other",
+        "Male Names": "Alain, Alek, Benn, Brandis, Donn, Drew, Erik, Gregg, Jonn, Kris, Marc, Mikal, Pieter, Quinn, Regdar, Samm, Thom, Wil.",
+        "Female Names": "Ana, Cassi, Gwenn, Jenn, Kat, Keira, Luusi, Mari, Mika, Miri, Shawna, Stasi, Zanne .",
+        "Racial Traits": "ID_FMP_RACIAL_TRAIT_29, ID_FMP_RACIAL_TRAIT_34, ID_FMP_RACIAL_TRAIT_646, ID_FMP_RACIAL_TRAIT_2966",
+        "Ability Scores": "+2 to one ability score of your choice",
+        "Average Height": "5' 6\"-6'2\"",
+        "Average Weight": "135-220 lb.",
+        "Characteristics": "Adaptable, ambitious, bold, corruptible, creative, driven, hardy, pragmatic, resourceful, territorial, tolerant",
+        "Short Description": "The most ambitious of races, humans count among their number the greatest heroes ...and the greatest villains.",
+        "Physical Qualities": "Humans come in a wide variety of heights, weights, and colors. Some humans have black or dark brown skin, others are as pale as snow, and they cover the whole range of tans and browns in between. Their hair is black, brown, or a range of blonds and reds. Their eyes are most often brown, blue, or hazel.\r\tHumans' attire varies wildly, depending on the environment and society in which they live. Their clothing can be simple, ostentatious, or anything in between. It's not unusual for several distinct human cultures to live side by side in a particular area and mingle. As a result, human armor, weaponry, and other items incorporate a variety of designs and motifs.\r\tHumans have average life spans of about seventy-five years, though some venerable members of the race live as long as ninety or more years."
+      }
+    },
+    {
+      "id": "ID_FMP_CLASS_9",
+      "name": "Wizard",
+      "sourceHash": "8961212873ed85b3f48542fb8d7adf5de966e0e2fe0f787da845e6d96b7ec559",
+      "fields": {
+        "Role": "Controller. You exert control through magical effects that cover large areas\u2014sometimes hindering foes, sometimes consuming them with fire.",
+        "Powers": "Your arcane powers are called spells, and in the minds of most people in the world, they define what magic is.",
+        "Creating": "Wizards have a range of powers, but tend to specialize in one of two character builds: control wizard or war wizard. Every wizard relies on Intelligence for attack powers, and secondarily on Wisdom, Dexterity, and sometimes Constitution.",
+        "Implement": "Wizards make use of orbs, staffs, and wands to help channel and direct their arcane powers. Every wizard has mastery of one type of implement (see \u201cClass Features\u201d). Without an implement, a wizard can still use his or her powers. A wizard wielding a magic orb, staff, or wand can add its enhancement bonus to attack rolls and damage rolls of wizard powers, as well as wizard paragon path powers, that have the implement keyword.",
+        "Implements": "Orbs, staffs, wands, tomes",
+        "Power Name": "Spells",
+        "Class Skills": "Arcana (Int), Diplomacy (Cha), Dungeoneering (Wis), History (Int), Insight (Wis), Nature (Wis), Religion (Int)",
+        "Power Source": "Arcane. You channel arcane forces through extensive study, hidden knowledge, and intricate preparation. To you, magic is an art form, an expressive and powerful method by which you seek to control the world around you.",
+        "Supplemental": "WIZARDS AND RITUALS\rA wizard's spells are potent in combat and useful in a variety of challenge encounters and other situations, but the wizard is also the undisputed master of magical rituals.\r\tAs you gain levels, you automatically gain access to new rituals, but you can also buy new rituals or acquire them in the course of your adventures. Higher-level rituals let you seal or open doors, view places or people from a distance, or open portals to other places.",
+        "Build Options": "Control Wizard, Illusionist Wizard, Summoner Wizard, War Wizard",
+        "Key Abilities": "Intelligence, Wisdom, Dexterity",
+        "Class Features": "You have the following class features.",
+        "Healing Surges": "6+ Constitution Modifier",
+        "Trained Skills": "Arcana. From the class skills list below, choose 3 more trained skills at 1st level.",
+        "Bonus to Defense": "+2 Will",
+        "Short Description": "You tap the raw arcane power of the cosmos, bending reality to your will with your focus.",
+        "Armor Proficiencies": "Cloth",
+        "Weapon Proficiencies": "Dagger, quarterstaff",
+        "Hit Points at 1st Level": "10+ Constitution Score",
+        "Hit Points per Level Gained": "4"
+      }
+    }
+  ],
+  "oracle": {
+    "deft": "Legal dagger exposes up to 2 squares movement before attack; illegal bow is rejected; weapon damage plus Dex, attack uses builder and actual weapon proficiency, no injected bonus",
+    "aimed": "Ranged basic attack from actual hero setup, target selection among two foes, partial cover ignored for wrapped attack only; serialized interrupt and replay",
+    "poison": "Saved provider/recipe survives builder restore and is inert after removal; verify downstream hero setup without claiming crafting or poison combat automation"
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_DRAGON_COAST_BENEFIT",
+   "name": "Dragon Coast Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Language",
+      "number": "1"
+     }
+    }
+   ]
+  }
+ ]
+}

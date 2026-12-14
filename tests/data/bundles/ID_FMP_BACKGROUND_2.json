@@ -1,0 +1,49 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_BACKGROUND_2",
+   "name": "Aglarond",
+   "elementType": "Background",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_4",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Perception",
+      "type": "Skill Training",
+      "Field": "UniversalClassSkill",
+      "value": "true"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Perception Misc",
+      "type": "Background",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_4",
+   "name": "Elven",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  }
+ ]
+}

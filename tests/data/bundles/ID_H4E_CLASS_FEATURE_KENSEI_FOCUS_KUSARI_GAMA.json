@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_H4E_CLASS_FEATURE_KENSEI_FOCUS_KUSARI_GAMA",
+   "name": "Kensei Focus Kusari-gama",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Kusari-gama,weapon:attack",
+      "value": "+1"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Kusari-gama,weapon:damage",
+      "value": "+4",
+      "requires": "Kensei Mastery"
+     }
+    }
+   ]
+  }
+ ]
+}

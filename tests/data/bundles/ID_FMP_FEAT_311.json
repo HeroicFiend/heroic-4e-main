@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_311","name":"Combat Commander","elementType":"Feat","rules":[{"tag":"statadd","attrs":{"name":"Combat Leader","type":"Combat Leader","value":"+Charisma modifier"}},{"tag":"statadd","attrs":{"name":"Combat Leader","type":"Combat Leader","value":"+Intelligence modifier"}}]}]}

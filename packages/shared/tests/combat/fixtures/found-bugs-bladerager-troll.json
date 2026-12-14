@@ -1,0 +1,19 @@
+{
+ "id": "1166c514-6f18-42f2-8efd-b781a6238035",
+ "internalId": "sheepy_monster_monster3097",
+ "category": "monster",
+ "name": "Bladerager Troll",
+ "level": 12,
+ "keywords": [],
+ "fields": {
+  "ID": "monster3097",
+  "Name": "Bladerager Troll",
+  "Size": "Large",
+  "Level": "12",
+  "GroupRole": "Standard",
+  "CombatRole": "Brute",
+  "SourceBook": "MM2, Dun169, MV, Dun185",
+  "CreatureType": "Humanoid, Natural"
+ },
+ "description": "<h1 class=monster>Bladerager Troll<br><span class=type>Large natural humanoid</span><br><span class=level>Level 12 Brute<span class=xp> XP 700</span></span></h1><table class=bodytable><tr><td><b>HP</b> 151; <b>Bloodied</b> 75<td class=rightalign><b>Initiative</b> +10<tr><td><b>AC</b> 24, <b>Fortitude</b> 26, <b>Reflex</b> 24, <b>Will</b> 23<td class=rightalign><b>Perception</b>+9<tr><td><b>Speed</b> 7<td class=rightalign><tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Regeneration</b> </p><p class=flavorIndent>The troll regains 5 hit points whenever it starts its turn and has at least 1 hit point. When the troll takes fire or acid damage, its regeneration does not function on its next turn.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Claw</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +17 vs. AC</p><p class=flavorIndent><i>Hit:</i> 3d10 + 9 damage. If the attack bloodies the target, the troll regains the use of bladerager rend.</p><p class='flavor alt'>⚔ <b>Bladerager Rend</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +17 vs. AC</p><p class=flavorIndent><i>Hit:</i> 4d10 + 5 damage, and ongoing 10 damage (save ends).</p><p class=flavorIndent><i>Miss:</i> Half damage, and ongoing 5 damage (save ends).</p><h2>Triggered Actions</h2><p class='flavor alt'>ᗕ <b>Death Burst</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> The troll drops to 0 hit points.</p><p class=flavorIndent><i>Attack (No Action):</i> Close burst 2 (creatures in the burst); +15 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> 4d6 + 7 damage.</p><p class=flavorIndent><i>Effect:</i> The troll is destroyed.</p><p class='flavor alt'><b>Str</b> 23 (+12)                <b>Dex</b> 18 (+10)                <b>Wis</b> 16 (+9)<br><b>Con</b> 21 (+11)                <b>Int</b> 3 (+2)                <b>Cha</b> 8 (+5)</p><p class=flavor><b>Alignment</b> chaotic evil       <b> Languages</b> Common, Giant</p><p class=publishedIn>Published in Monster Manual 2, page(s) 202, Dungeon Magazine 169, page(s) 69, Monster Vault, page(s) 274, Dungeon Magazine 185.</p>"
+}

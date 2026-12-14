@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_SUBRACE_59",
+   "name": "Wood Elf",
+   "elementType": "Racial Trait",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "ID_FMP_RACIAL_TRAIT_3966|ID_FMP_RACIAL_TRAIT_359"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Racial Trait",
+      "number": "1",
+      "Category": "ID_FMP_RACIAL_TRAIT_3968|ID_FMP_RACIAL_TRAIT_353"
+     }
+    }
+   ]
+  }
+ ]
+}

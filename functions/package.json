@@ -1,0 +1,14 @@
+{
+  "name": "heroic4e-functions",
+  "description": "Firestore triggers — bug-report mirror, crash alerts, campaign messaging",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.1.0"
+  },
+  "private": true
+}

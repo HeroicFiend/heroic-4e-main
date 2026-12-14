@@ -1,0 +1,18 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_FORMER_GLADIATOR_BENEFIT",
+   "name": "Former Gladiator Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Death Saves Count",
+      "value": "+1"
+     }
+    }
+   ]
+  }
+ ]
+}

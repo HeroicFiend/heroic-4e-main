@@ -1,0 +1,43 @@
+{
+ "id": "ac0625a7-ee8e-44a5-95d5-f19638ebfbfe",
+ "internalId": "sheepy_monster_monster47",
+ "category": "monster",
+ "name": "Adult White Dragon",
+ "level": 9,
+ "tier": "heroic",
+ "combatRole": null,
+ "groupRole": null,
+ "sourceBook": "MM, H3",
+ "keywords": [
+  "dragon"
+ ],
+ "actionType": null,
+ "powerUsage": null,
+ "powerType": null,
+ "attackType": null,
+ "className": null,
+ "displayText": null,
+ "magicItemType": null,
+ "rarity": null,
+ "itemSlot": null,
+ "goldCost": null,
+ "shortDescription": null,
+ "printPrereqs": null,
+ "flavor": null,
+ "isHomebrew": false,
+ "homebrewSource": null,
+ "attackTypeDetail": null,
+ "prereqs": null,
+ "fields": {
+  "ID": "monster47",
+  "Name": "Adult White Dragon",
+  "Size": "Large",
+  "Level": "9",
+  "GroupRole": "Solo",
+  "CombatRole": "Brute",
+  "SourceBook": "MM, H3",
+  "CreatureType": "Beast, Dragon, Magical, Natural"
+ },
+ "description": "<h1 class=monster>Adult White Dragon<br><span class=type>Large natural magical beast (dragon)</span><br><span class=level>Level 9 Solo Brute<span class=xp> XP 2000</span></span> </h1> <p class=flavor><b>Initiative</b> +5        <b>Senses</b> Perception +11; Darkvision<br><b>HP</b> 408; <b>Bloodied</b> 204<br><b>AC</b> 23; <b>Fortitude</b> 26, <b>Reflex</b> 21, <b>Will</b> 22<br><b>Resist</b> 20 cold<br><b>Saving Throws</b> +5<br><b>Speed</b> 7 (ice walk), fly 7 (hover), overland flight 10<br><b>Action Points</b> 2</p><p class='flavor alt'>(⚔) <b>Bite</b> (standard, at-will) ✦ <b>Cold</b></p><p class=flavorIndent>Reach 2; +12 vs AC; 1d8+5 plus 1d10 cold damage (plus an extra 1d10 cold damage on a successful opportunity attack).</p><p class='flavor alt'>(⚔) <b>Claw</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +12 vs AC; 1d8+5 damage.</p><p class='flavor alt'>⚔ <b>Dragon's Fury</b> (standard, at-will) </p><p class=flavorIndent>The dragon makes two claw attacks. If the dragon hits a single target with both claws, it makes a bite attack against the same target.</p><p class='flavor alt'>ᗕ <b>Breath Weapon</b> (standard, recharge ⚄⚅) ✦ <b>Cold</b></p><p class=flavorIndent>Close blast 5; +10 vs Reflex; 4d6+6 cold damage, and the target is slowed and weakened (save ends both).</p><p class='flavor alt'>ᗕ <b>Bloodied Breath</b> (free, when first bloodied, encounter) ✦ <b>Cold</b></p><p class=flavorIndent>The dragon's breath weapon recharges, and the dragon uses it immediately.</p><p class='flavor alt'>⚔ <b>Frightful Presence</b> (standard, encounter) ✦ <b>Fear</b></p><p class=flavorIndent>Close burst 5; targets enemies; +10 vs Will; the target is stunned until the end of the dragon's next turn. Aftereffect: The target takes a -2 penalty to attack rolls (save ends).</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Draconic<br><b>Skills</b> Athletics +19<br><b>Str</b> 20 (+9)      <b>Dex</b> 12 (+5)      <b>Wis</b> 14 (+6)<br><b>Con</b> 22 (+10)      <b>Int</b> 12 (+5)      <b>Cha</b> 10 (+4)</p><br><p class=publishedIn>Published in Monster Manual, page(s) 85, H3 Pyramid of Shadows, page(s) 50.</p>",
+ "rulesText": null
+}

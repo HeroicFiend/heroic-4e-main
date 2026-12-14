@@ -1,0 +1,19 @@
+{
+  "name": "Sample Trap",
+  "type": "Hazard",
+  "system": {
+    "details": { "level": 1 }
+  },
+  "items": [
+    {
+      "name": "Sample Snap",
+      "type": "power",
+      "system": {
+        "useType": "atwill",
+        "actionType": "opportunity",
+        "attack": { "isAttack": true, "formula": "5", "def": "ref" },
+        "hit": { "formula": "1d6" }
+      }
+    }
+  ]
+}

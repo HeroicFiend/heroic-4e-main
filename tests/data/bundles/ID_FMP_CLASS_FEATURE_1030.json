@@ -1,0 +1,338 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1030",
+   "name": "Beast Mastery",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "this",
+      "Field": "_CS_ShortDescription",
+      "value": " @ ",
+      "requires": "!ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion",
+      "number": "1",
+      "category": "ID_FMP_CLASS_5",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Strength",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Constitution",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Dexterity",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Intelligence",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Wisdom",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Charisma",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Strength",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Constitution",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Dexterity",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Intelligence",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Wisdom",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Charisma",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 4)",
+      "Level": "4",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 8)",
+      "Level": "8",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 14)",
+      "Level": "14",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 18)",
+      "Level": "18",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 24)",
+      "Level": "24",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 28)",
+      "Level": "28",
+      "number": "2",
+      "requires": "ID_FMP_CLASS_5"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion",
+      "number": "1",
+      "category": "ID_FMP_CLASS_5",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Strength",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Constitution",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Dexterity",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Intelligence",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Wisdom",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Charisma",
+      "value": "+1",
+      "requires": "Paragon Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Strength",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Constitution",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Dexterity",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Intelligence",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Wisdom",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Companion.Charisma",
+      "value": "+1",
+      "requires": "Epic Tier&ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 4)",
+      "Level": "4",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 8)",
+      "Level": "8",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 14)",
+      "Level": "14",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 18)",
+      "Level": "18",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 24)",
+      "Level": "24",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    },
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Companion Ability Increase (Level 28)",
+      "Level": "28",
+      "number": "2",
+      "requires": "ID_FMP_HYBRID_CLASS_355"
+     }
+    }
+   ]
+  }
+ ]
+}

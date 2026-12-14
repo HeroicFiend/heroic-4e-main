@@ -1,0 +1,35 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_TIV_FEAT_DRAGON_MAGAZINE_419-8",
+   "name": "Bladed Fists",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": "Unarmed Damage Die",
+      "value": "1d6"
+     }
+    },
+    {
+     "tag": "modify",
+     "attrs": {
+      "name": "Unarmed attack",
+      "type": "Weapon",
+      "Field": "Damage",
+      "value": "1d6"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Unarmed group:attack",
+      "type": "proficiency",
+      "value": "+2"
+     }
+    }
+   ]
+  }
+ ]
+}

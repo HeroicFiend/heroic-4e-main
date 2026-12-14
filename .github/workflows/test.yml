@@ -1,0 +1,145 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The checks read the repository and nothing else: no token that can write, no secrets.
+permissions:
+  contents: read
+
+concurrency:
+  # A newer push to the same branch supersedes the in-flight run — the old
+  # commit's verdict no longer matters, so don't pay for it.
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Steps run in the same order the verify battery does locally (node scripts/verify-all.mjs).
+  #
+  # How much runs depends on where: a private repository pays for Actions minutes, so there it is one Linux job.
+  # A public repository — or any repository whose variable CI_FULL is "on" (Settings > Secrets and variables >
+  # Actions > Variables) — also runs the same job on Windows, where most contributors work, and the rules
+  # battery below.
+  test:
+    name: verify (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON((!github.event.repository.private || vars.CI_FULL == 'on') && '["ubuntu-latest","windows-latest"]' || '["ubuntu-latest"]') }}
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22.x'
+          cache: npm
+      - run: npm ci
+
+      - name: Syntax check tests/run-golden.mjs
+        run: node --check tests/run-golden.mjs
+      - name: Validate fixtures are well-formed JSON
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          fixtures=(tests/fixtures/*.json)
+          if [ ${#fixtures[@]} -eq 0 ]; then
+            echo "no fixtures found under tests/fixtures/" >&2
+            exit 1
+          fi
+          for f in "${fixtures[@]}"; do
+            node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')); console.log('  ok', process.argv[1])" "$f"
+          done
+
+      # Shared dist BEFORE unit tests — importer tests import through
+      # '@heroic4e/shared' whose exports resolve to dist/ (locally dist
+      # always exists from dev work, which is how this ordering bug hid).
+      - name: Build shared interpreter dist
+        run: npx tsc -b packages/shared
+      - name: Verify shared declarations exist
+        run: ls packages/shared/dist/interpreter/index.d.ts packages/shared/dist/index.d.ts
+
+      - name: Unit tests (node:test)
+        run: npm run test:unit
+
+      # A change to the engine's sources without a new ENGINE_SCHEMA number would make saved fights replay
+      # differently: the gate compares the sources with their pinned fingerprint.
+      - name: Engine schema gate
+        run: node scripts/engine-schema-check.mjs
+
+      # Headless builder-store flows (slot routing, level gating, implement
+      # selection) — the real pinia store against recorded fixtures.
+      # Fully offline: unfixtured requests fail loudly. See docs/TESTING.md.
+      - name: Store flows (headless pinia)
+        run: npm run test:store
+
+      # The real snapshot suite, replayed from recorded API data under
+      # tests/data/ — no Postgres, no server. Re-record with
+      # `npm run test:golden:record` when fixtures or compendium data change.
+      - name: Golden snapshots (offline replay)
+        run: node tests/run-golden.mjs --offline
+
+      # Ratchet, not a hard gate: the client carries legacy type debt in
+      # V2/VTT/campaign code (recorded in tests/typecheck-baseline.json).
+      # This step fails only on NEW error signatures. Pay debt → --update.
+      # Once is enough: the type check does not depend on the operating system.
+      - name: vue-tsc ratchet (client)
+        if: runner.os == 'Linux'
+        run: node scripts/typecheck-ratchet.mjs
+
+  # The combat engine's own suite: several thousand tests, minutes of machine time. Same condition as the
+  # Windows job above.
+  rules:
+    name: rules battery
+    if: ${{ !github.event.repository.private || vars.CI_FULL == 'on' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22.x'
+          cache: npm
+      - run: npm ci
+      - name: Build shared interpreter dist
+        run: npx tsc -b packages/shared
+      - name: Rules battery (combat engine)
+        run: npm run test:combat
+
+  # A fresh copy of the repository runs with the two commands the README gives (npm run setup, npm run local) against
+  # the Firebase emulators, with an empty compendium: scripts/check-first-run.mjs signs in as the seeded DM and opens
+  # the sample campaign, its table and the map editor in a headless browser. Same condition as the rules battery.
+  first-run:
+    name: first run (no data)
+    if: ${{ !github.event.repository.private || vars.CI_FULL == 'on' }}
+    # A named image, not "latest": this job installs a browser with its system libraries, and the Playwright version
+    # in the lock file has to know the image. When "latest" moved to Ubuntu 26.04, Playwright 1.59 refused to install
+    # there ("does not support chromium on ubuntu26.04"). Move this on together with the Playwright version.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22.x'
+          cache: npm
+      # The Firebase emulators need Java 21 or newer.
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: npm ci
+      - name: Headless browser for the check
+        run: npx playwright install --with-deps chromium
+      - name: First-run check (no data)
+        run: node scripts/check-first-run.mjs --out first-run-out
+      - name: Keep the check's logs and screenshots
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: first-run-out
+          path: first-run-out
+          retention-days: 7

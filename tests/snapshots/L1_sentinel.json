@@ -1,0 +1,290 @@
+{
+  "identity": {
+    "race": "Human",
+    "class": "Sentinel",
+    "hybridClassName": null,
+    "level": 1
+  },
+  "abilities": {
+    "Str": 10,
+    "Con": 10,
+    "Dex": 10,
+    "Int": 10,
+    "Wis": 10,
+    "Cha": 10
+  },
+  "vitals": {
+    "hpBase": 12,
+    "hpPerLevel": 5,
+    "surges": 7,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 10,
+    "fortitude": 13,
+    "reflex": 11,
+    "will": 11
+  },
+  "pendingSelectionCount": 20,
+  "pendingSelections": [
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_WOG_SENTINEL_CLASS_FEATURE_4,ID_FMP_CLASS_126",
+      "count": 2,
+      "source": "ID_WOG_SENTINEL_CLASS_FEATURE_4"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_29"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,ID_INTERNAL_CATEGORY_AT-WILL,!ID_FMP_CATEGORY_50,1",
+      "count": 1,
+      "source": "ID_WOG_SENTINEL_CLASS_FEATURE_5"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1,!ID_FMP_CATEGORY_50",
+      "count": 1,
+      "source": "ID_WOG_SENTINEL_CLASS_FEATURE_6"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Racial Trait",
+      "category": "Human Power Selection",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_2966"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_126",
+      "count": 3,
+      "source": "ID_FMP_CLASS_779"
+    },
+    {
+      "type": "Skill Training",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_34"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    },
+    {
+      "type": "Trait Package",
+      "category": "ID_FMP_CLASS_779",
+      "count": 1,
+      "source": "ID_WOG_SENTINEL_CLASS_FEATURE_0"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Level 1 Sentinel At-Will Power",
+      "filters": [
+        "!Beast Form"
+      ]
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "Level 1 Sentinel Daily Power",
+      "filters": [
+        "!Beast Form"
+      ]
+    }
+  ],
+  "powerReplacements": [],
+  "grantedIdsCount": 121,
+  "grantedNames": [
+    "1",
+    "Acolyte of the Natural Cycle",
+    "Acrobatics",
+    "Animal Companion",
+    "Arcana",
+    "Armor Proficiency (Cloth)",
+    "Armor Proficiency (Hide)",
+    "Armor Proficiency (Leather)",
+    "Athletics",
+    "Background Benefit",
+    "Bluff",
+    "Bonus Feat",
+    "Bonus Skill",
+    "Bull Rush Attack",
+    "Combined Attack",
+    "Common",
+    "DetailsRules",
+    "Diplomacy",
+    "Druid",
+    "Druid Wilderness Knacks",
+    "Dungeoneering",
+    "Endurance",
+    "Essentials Class",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Healing Word",
+    "Healing Word (Druid)",
+    "Heroic",
+    "History",
+    "Human",
+    "Human Defense Bonuses",
+    "Human Power Selection",
+    "Implement Proficiency (Staff)",
+    "Implement Proficiency (Totem)",
+    "Insight",
+    "Intimidate",
+    "Leader",
+    "Level 1 Sentinel At-Will Power",
+    "Level 1 Sentinel Daily Power",
+    "Level1Rules",
+    "Medium",
+    "Melee Basic Attack",
+    "Nature",
+    "No Daily Powers",
+    "No Encounter Powers",
+    "No Level 1 Daily Power",
+    "No Level 1 Encounter Power",
+    "No Level 10 Utility Power",
+    "No Level 13 Encounter Power",
+    "No Level 15 Daily Power",
+    "No Level 16 Utility Power",
+    "No Level 17 Encounter Power",
+    "No Level 19 Daily Power",
+    "No Level 2 Utility Power",
+    "No Level 22 Utility Power",
+    "No Level 23 Encounter Power",
+    "No Level 25 Daily Power",
+    "No Level 27 Encounter Power",
+    "No Level 29 Daily Power",
+    "No Level 3 Encounter Power",
+    "No Level 5 Daily Power",
+    "No Level 6 Utility Power",
+    "No Level 7 Encounter Power",
+    "No Level 9 Daily Power",
+    "No Utility Powers",
+    "Normal",
+    "Opportunity Attack",
+    "Perception",
+    "Primal",
+    "Primal Guardian (Sentinel)",
+    "Ranged Basic Attack",
+    "Religion",
+    "Season Choice",
+    "Second Wind",
+    "Sentinel",
+    "Sentinel Implements",
+    "Shield Proficiency (Light)",
+    "Simple Melee",
+    "Simple Ranged",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Thievery",
+    "Weapon Proficiency (Claw Fighter Claw)",
+    "Weapon Proficiency (Climbing Claw)",
+    "Weapon Proficiency (Club)",
+    "Weapon Proficiency (Crossbow)",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Dejada)",
+    "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+    "Weapon Proficiency (Fighting Shield (heroic tier))",
+    "Weapon Proficiency (Greatclub)",
+    "Weapon Proficiency (Hand Crossbow)",
+    "Weapon Proficiency (Javelin)",
+    "Weapon Proficiency (Light Mace)",
+    "Weapon Proficiency (Mace)",
+    "Weapon Proficiency (Morningstar)",
+    "Weapon Proficiency (Quarterstaff)",
+    "Weapon Proficiency (Repeating crossbow)",
+    "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+    "Weapon Proficiency (Scythe)",
+    "Weapon Proficiency (Shadowblade)",
+    "Weapon Proficiency (Short Spear)",
+    "Weapon Proficiency (Sickle)",
+    "Weapon Proficiency (Sling)",
+    "Weapon Proficiency (Soul Shield (paragon tier))",
+    "Weapon Proficiency (Spear)",
+    "Weapon Proficiency (Spiked gauntlet)",
+    "Weapon Proficiency (Sun Shield (paragon tier))",
+    "Weapon Proficiency (Talid)",
+    "Weapon Proficiency (Widow's Knife)",
+    "Weapon Proficiency (Wrist Razors)"
+  ]
+}

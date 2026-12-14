@@ -1,0 +1,40 @@
+{
+  "note": "Migrations applied to the PRODUCTION database, newest last. Written by scripts/prod-apply-migration.mjs after each COMMIT; read by scripts/export-static-data.js, whose dataVersion includes the newest entry. The record begins at 096: 001-095 were applied before it existed.",
+  "applied": [
+    {
+      "file": "096_whip_group_kensei_focus_1112.sql",
+      "appliedAt": "2026-11-12T04:46:00.000Z",
+      "rows": "1 / 1 / 22 / 22 / 22"
+    },
+    {
+      "file": "097_level26_no_class_utility_1129.sql",
+      "appliedAt": "2026-11-29T23:51:39.944Z",
+      "rows": "1"
+    },
+    {
+      "file": "098_warforged_goliath_unprinted_011_1205.sql",
+      "appliedAt": "2026-12-06T04:47:38.088Z",
+      "rows": "1 / 1 / 0"
+    },
+    {
+      "file": "099_paragon_multiclassing_no_hybrid_talent_1205.sql",
+      "appliedAt": "2026-12-06T04:47:48.380Z",
+      "rows": "1 / 1 / 1"
+    },
+    {
+      "file": "103_zone_text_typos_1206.sql",
+      "appliedAt": "2026-12-07T01:50:29.117Z",
+      "rows": "1 / 1"
+    },
+    {
+      "file": "104_skill_ability_swaps_1211.sql",
+      "appliedAt": "2026-12-12T05:26:57.350Z",
+      "rows": "1 / 1"
+    },
+    {
+      "file": "105_power_line_order_1212.sql",
+      "appliedAt": "2026-12-12T11:10:45.302Z",
+      "rows": " /  / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1"
+    }
+  ]
+}

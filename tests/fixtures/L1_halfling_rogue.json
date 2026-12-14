@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Halfling Rogue — baseline martial striker: Rogue Tactics pending choice, Sneak Attack, First Strike, halfling racials (Bold, Nimble Reaction).",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_5",
+  "classId": "ID_FMP_CLASS_6",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

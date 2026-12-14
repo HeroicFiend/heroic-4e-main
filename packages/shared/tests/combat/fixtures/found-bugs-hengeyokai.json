@@ -1,0 +1,21 @@
+{
+ "id": "1b897604-4b39-452b-a7f9-a2914b4754d8",
+ "internalId": "sheepy_monster_monster6190",
+ "category": "monster",
+ "name": "Badger Hengeyokai Chanshi",
+ "level": 4,
+ "keywords": [
+  "shapechanger"
+ ],
+ "fields": {
+  "ID": "monster6190",
+  "Name": "Badger Hengeyokai Chanshi",
+  "Size": "Medium",
+  "Level": "4",
+  "GroupRole": "Standard",
+  "CombatRole": "Brute",
+  "SourceBook": "Dra404",
+  "CreatureType": "Beast, Fey, Magical, Shapechanger"
+ },
+ "description": "<h1 class=monster>Badger Hengeyokai Chanshi<br><span class=type>Medium fey magical beast (shapechanger)</span><br><span class=level>Level 4 Brute<span class=xp> XP 175</span></span></h1><table class=bodytable><tr><td><b>HP</b> 64; <b>Bloodied</b> 32<td class=rightalign><b>Initiative</b> +5<tr><td><b>AC</b> 16, <b>Fortitude</b> 17, <b>Reflex</b> 16, <b>Will</b> 15<td class=rightalign><b>Perception</b>+3<tr><td><b>Speed</b> 7, burrow 3 (badger form)<td class=rightalign>Low-light vision<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Guan Dao</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +9 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d8 + 6 damage, or 3d8 + 6 damage if the target is prone.</p><p class='flavor alt'>ᗕ <b>Slashing Arc</b> (weapon) ✦ <b>Recharge</b> when first bloodied</p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Close burst 1 (creatures in the burst); +7 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> 2d8 + 6 damage, and the hengeyokai pushes the target 1 square.</p><h2>Minor Actions</h2><p class='flavor alt'>⚔ <b>Trip Up</b> (weapon) ✦ <b>At-Will</b> (1/round)</p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in human or hybrid form.</p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +7 vs. Reflex</p><p class=flavorIndent><i>Hit:</i> The target falls prone.</p><p class='flavor alt'> <b>Nature's Mask</b> (polymorph) ✦ <b>At-Will</b> (1/round)</p><p class=flavorIndent><i>Effect:</i> The hengeyokai alters its physical form to appear as a Tiny badger or as a Medium unique human or hybrid.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Savage Demise</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Requirement:</i> The hengeyokai must be in badger or hybrid form.</p><p class=flavorIndent><i>Trigger:</i> The hengeyokai drops to 0 hit points.</p><p class=flavorIndent><i>Effect (Free Action):</i> The hengeyokai takes a standard action.</p><p class='flavor alt'><b>Skills</b> Athletics +11, Endurance +9, Intimidate +6<br> <b>Str</b> 18 (+6)                <b>Dex</b> 16 (+5)                <b>Wis</b> 13 (+3)<br><b>Con</b> 14 (+4)                <b>Int</b> 10 (+2)                <b>Cha</b> 9 (+1)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> Common, Shou<br><b>Equipment</b>: guan dao, leather armor .</p><p class=publishedIn>Published in Dragon Magazine 404.</p>"
+}

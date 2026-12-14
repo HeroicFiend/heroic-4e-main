@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Dragonborn Sorcerer — locks the Dragon Breath pending selections (damage type + ability). Source: user issue 2026-04-12 'Dragonborn - Dragonbreath Types: not seeing the dragonbreath types'. If the breath-type picker vanishes from pendingSelections again, this fails.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_1",
+  "classId": "ID_FMP_CLASS_128",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Sample Brute",
+  "type": "NPC",
+  "system": {
+    "details": {
+      "level": 3,
+      "role": { "primary": "brute", "secondary": "standard" },
+      "size": "sm",
+      "exp": 160,
+      "origin": "natural",
+      "type": "beast",
+      "alignment": "Unaligned"
+    },
+    "abilities": {
+      "str": { "value": 16 },
+      "con": { "value": 14 },
+      "dex": { "value": 12 },
+      "int": { "value": 3 },
+      "wis": { "value": 11 },
+      "cha": { "value": 6 }
+    },
+    "attributes": {
+      "hp": { "max": 52 },
+      "init": { "value": 2 }
+    },
+    "defences": {
+      "ac": { "value": 15 },
+      "fort": { "value": 16 },
+      "ref": { "value": 13 },
+      "wil": { "value": 12 }
+    }
+  },
+  "items": [
+    {
+      "name": "Sample Strike",
+      "type": "power",
+      "system": {
+        "useType": "atwill",
+        "actionType": "standard",
+        "rangeText": "Melee",
+        "attack": { "isAttack": true, "isBasic": true, "formula": "8", "def": "ac" },
+        "hit": { "formula": "1d8 + 4" }
+      }
+    },
+    {
+      "name": "Sample Trait",
+      "type": "feature",
+      "system": {
+        "description": { "value": "<p>A made-up trait for tests.</p>" }
+      }
+    },
+    {
+      "name": "Sample Blade",
+      "type": "weapon",
+      "system": {}
+    },
+    {
+      "name": "Sample Feat",
+      "type": "feat",
+      "system": {}
+    }
+  ]
+}

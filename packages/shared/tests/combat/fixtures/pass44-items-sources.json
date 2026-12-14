@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ID_CDJ_MAGIC_ITEM_39510",
+    "name": "Master of Secrets Workaround",
+    "level": 2,
+    "fields": {
+      "Level": "2",
+      "Property": "Gain the ability to choose skill powers for Arcana, Religion, Nature, History and Dungeoneering."
+    },
+    "rulesText": "Grant: ID_INTERNAL_SKILL_TRAINING_ARCANA (Skill Training); Grant: ID_INTERNAL_SKILL_TRAINING_DUNGEONEERING (Skill Training); Grant: ID_INTERNAL_SKILL_TRAINING_HISTORY (Skill Training); Grant: ID_INTERNAL_SKILL_TRAINING_RELIGION (Skill Training); Grant: ID_INTERNAL_SKILL_TRAINING_NATURE (Skill Training)",
+    "description": "As it turns out, you can't actually gain the +5 for skill training from an item, but it will grey out and at least look like the skill is trained.  Furthermore, it will count for the gaining of skill powers.  Just hide this card on your character sheet.\rYou will have to remove and re-add this item (in the Other category of the Shop) if you want to take skill training feats or retrain your class skills.  I hope to find a better option soon, but this will do for now.",
+    "propertySha256": "5ae4138a19c3a8e8aaa93a885f379da5571f94f3c256ac0295cb71f88d815821"
+  },
+  {
+    "id": "ID_CDJ_MAGIC_ITEM_40001",
+    "name": "Bracers of Assassination (paragon tier)",
+    "level": 16,
+    "fields": {
+      "Gold": "45000",
+      "Level": "16",
+      "Rarity": "Uncommon",
+      "Property": "When you use an assassin attack power or an assassin paragon path attack power against a target subject to at least three shrouds from your assassin's shroud power, you can score a critical hit on a roll of 19-20.",
+      "Item Slot": "Arms",
+      "Magic Item Type": "Arms Slot Item"
+    },
+    "rulesText": null,
+    "description": "Originally used by members of the order, a couple of sets of bracers of assassination have made their way to the marketplace recently. What happened to their original owners? None know, but those interested in the techniques of the Black Flame Zealots might kill for these items.",
+    "propertySha256": "7f0865eb63bd1204b993f8e8f66eb32c99c0b43ad350777157e50e5e8d3517c2"
+  }
+]

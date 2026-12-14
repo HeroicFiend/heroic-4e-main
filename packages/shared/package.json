@@ -1,0 +1,144 @@
+{
+  "name": "@heroic4e/shared",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./monsterDamage.js": {
+      "import": "./dist/monsterDamage.js",
+      "types": "./dist/monsterDamage.d.ts",
+      "default": "./dist/monsterDamage.js"
+    },
+    "./rules/*": {
+      "import": "./dist/rules/*",
+      "types": "./dist/rules/*",
+      "default": "./dist/rules/*"
+    },
+    "./rules/types.js": {
+      "import": "./dist/rules/types.js",
+      "types": "./dist/rules/types.d.ts",
+      "default": "./dist/rules/types.js"
+    },
+    "./rules/constants.js": {
+      "import": "./dist/rules/constants.js",
+      "types": "./dist/rules/constants.d.ts",
+      "default": "./dist/rules/constants.js"
+    },
+    "./rules/abilities.js": {
+      "import": "./dist/rules/abilities.js",
+      "types": "./dist/rules/abilities.d.ts",
+      "default": "./dist/rules/abilities.js"
+    },
+    "./rules/bonusStacking.js": {
+      "import": "./dist/rules/bonusStacking.js",
+      "types": "./dist/rules/bonusStacking.d.ts",
+      "default": "./dist/rules/bonusStacking.js"
+    },
+    "./rules/defenses.js": {
+      "import": "./dist/rules/defenses.js",
+      "types": "./dist/rules/defenses.d.ts",
+      "default": "./dist/rules/defenses.js"
+    },
+    "./rules/slots.js": {
+      "import": "./dist/rules/slots.js",
+      "types": "./dist/rules/slots.d.ts",
+      "default": "./dist/rules/slots.js"
+    },
+    "./rules/skills.js": {
+      "import": "./dist/rules/skills.js",
+      "types": "./dist/rules/skills.d.ts",
+      "default": "./dist/rules/skills.js"
+    },
+    "./rules/weaponImplementMath.js": {
+      "import": "./dist/rules/weaponImplementMath.js",
+      "types": "./dist/rules/weaponImplementMath.d.ts",
+      "default": "./dist/rules/weaponImplementMath.js"
+    },
+    "./rules/validation.js": {
+      "import": "./dist/rules/validation.js",
+      "types": "./dist/rules/validation.d.ts",
+      "default": "./dist/rules/validation.js"
+    },
+    "./rules/overrides.js": {
+      "import": "./dist/rules/overrides.js",
+      "types": "./dist/rules/overrides.d.ts",
+      "default": "./dist/rules/overrides.js"
+    },
+    "./rules/spellbook.js": {
+      "import": "./dist/rules/spellbook.js",
+      "types": "./dist/rules/spellbook.d.ts",
+      "default": "./dist/rules/spellbook.js"
+    },
+    "./rules/multiclass.js": {
+      "import": "./dist/rules/multiclass.js",
+      "types": "./dist/rules/multiclass.d.ts",
+      "default": "./dist/rules/multiclass.js"
+    },
+    "./rules/hybrid.js": {
+      "import": "./dist/rules/hybrid.js",
+      "types": "./dist/rules/hybrid.d.ts",
+      "default": "./dist/rules/hybrid.js"
+    },
+    "./rules/psionic.js": {
+      "import": "./dist/rules/psionic.js",
+      "types": "./dist/rules/psionic.d.ts",
+      "default": "./dist/rules/psionic.js"
+    },
+    "./rules/replacements.js": {
+      "import": "./dist/rules/replacements.js",
+      "types": "./dist/rules/replacements.d.ts",
+      "default": "./dist/rules/replacements.js"
+    },
+    "./rules/choicePackages.js": {
+      "import": "./dist/rules/choicePackages.js",
+      "types": "./dist/rules/choicePackages.d.ts",
+      "default": "./dist/rules/choicePackages.js"
+    },
+    "./rules/retraining.js": {
+      "import": "./dist/rules/retraining.js",
+      "types": "./dist/rules/retraining.d.ts",
+      "default": "./dist/rules/retraining.js"
+    },
+    "./rules/liveState.js": {
+      "import": "./dist/rules/liveState.js",
+      "types": "./dist/rules/liveState.d.ts",
+      "default": "./dist/rules/liveState.js"
+    },
+    "./proving": {
+      "import": "./dist/proving/index.js",
+      "types": "./dist/proving/index.d.ts",
+      "default": "./dist/proving/index.js"
+    },
+    "./proving/*": {
+      "import": "./dist/proving/*",
+      "types": "./dist/proving/*",
+      "default": "./dist/proving/*"
+    },
+    "./interpreter": {
+      "import": "./dist/interpreter/index.js",
+      "types": "./dist/interpreter/index.d.ts",
+      "default": "./dist/interpreter/index.js"
+    },
+    "./interpreter/*": {
+      "import": "./dist/interpreter/*",
+      "types": "./dist/interpreter/*",
+      "default": "./dist/interpreter/*"
+    },
+    "./combat": {
+      "import": "./dist/combat/index.js",
+      "types": "./dist/combat/index.d.ts",
+      "default": "./dist/combat/index.js"
+    },
+    "./combat/*": {
+      "import": "./dist/combat/*",
+      "types": "./dist/combat/*",
+      "default": "./dist/combat/*"
+    }
+  }
+}

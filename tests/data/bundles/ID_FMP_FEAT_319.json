@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_319","name":"Resounding Thunder","elementType":"Feat","rules":[{"tag":"textstring","attrs":{"name":"thunder,close:damage","value":"Increase this power's blast or burst size by 1 (Resounding Thunder)"}},{"tag":"textstring","attrs":{"name":"thunder,area:damage","value":"Increase this power's burst size by 1 (Resounding Thunder)"}}]}]}

@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_IMPILTUR_BENEFIT",
+   "name": "Impiltur Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Wisdom"
+     }
+    }
+   ]
+  }
+ ]
+}

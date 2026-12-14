@@ -1,0 +1,80 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_AKANûL_BENEFIT",
+   "name": "Akanûl Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:cold",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:thunder",
+      "value": "+2"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:cold",
+      "value": "+1",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "value": "+1",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:thunder",
+      "value": "+1",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:cold",
+      "value": "+2",
+      "requires": "Epic Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "value": "+2",
+      "requires": "Epic Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:thunder",
+      "value": "+2",
+      "requires": "Epic Tier"
+     }
+    }
+   ]
+  }
+ ]
+}

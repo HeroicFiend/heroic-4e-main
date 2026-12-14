@@ -1,0 +1,144 @@
+{
+  "_provenance": "pass69 — minimised, anonymised reductions of real community saves. Row ids are the export's hashed ids; no name, note or owner is carried. Compendium entries are verbatim shapes read from the read-only source API.",
+
+  "bundleIdLeak": {
+    "_row": "457e5150490a5582",
+    "_note": "7 of 940 saves carry a DISPLAY STRING in backgroundName ('Elf - Urban Elf'). restoreFromPayload pushes themeName/backgroundName/deityName into the entry-bundle id list unfiltered, so the name is requested as an internal id. Only the fields the bug needs are kept.",
+    "payload": {
+      "version": 3,
+      "level": 1,
+      "raceInternalId": "ID_FMP_RACE_4",
+      "classInternalId": "ID_FMP_CLASS_6",
+      "paragonPathInternalId": null,
+      "epicDestinyInternalId": null,
+      "themeName": "",
+      "deityName": "",
+      "backgroundName": "Elf - Urban Elf",
+      "baseAbilities": { "Str": 10, "Con": 12, "Dex": 18, "Int": 10, "Wis": 13, "Cha": 11 },
+      "resolvedChoices": {},
+      "selectedPowers": {},
+      "selectedFeats": [],
+      "selectedEquipment": [],
+      "trainedSkills": [],
+      "customBonuses": [],
+      "bonusEntries": [],
+      "abilityOverrides": {},
+      "inherentBonuses": false
+    },
+    "cleanPayload": {
+      "version": 3,
+      "level": 1,
+      "raceInternalId": "ID_FMP_RACE_4",
+      "classInternalId": "ID_FMP_CLASS_6",
+      "paragonPathInternalId": null,
+      "epicDestinyInternalId": null,
+      "themeName": "",
+      "deityName": "",
+      "backgroundName": "",
+      "baseAbilities": { "Str": 10, "Con": 12, "Dex": 18, "Int": 10, "Wis": 13, "Cha": 11 },
+      "resolvedChoices": {},
+      "selectedPowers": {},
+      "selectedFeats": [],
+      "selectedEquipment": [],
+      "trainedSkills": [],
+      "customBonuses": [],
+      "bonusEntries": [],
+      "abilityOverrides": {},
+      "inherentBonuses": false
+    }
+  },
+
+  "countsAsFeatureMarker": {
+    "_rows": ["c0830d02762af5aa", "73a909db951dd36b", "3cfd43730b0ab64c", "ecbd3f165c8469ce"],
+    "_note": "ID_INTERNAL_COUNTSASFEATURE_* markers carry elementType 'CountsAsFeature' and no rules. grantedFeatures admits anything whose elementType matches /feature|trait/i, so the marker is reported as a feature; loadHeroSources then finds no compendium row for it and warns that Sneak Attack / Combat Challenge / Healing Word 'are not in this Start' while the real feature IS compiled in the same seat.",
+    "bundle": [
+      {
+        "internalId": "ID_FMP_CLASS_6",
+        "name": "Rogue",
+        "elementType": "Class",
+        "rules": [{ "tag": "grant", "attrs": { "name": "ID_FMP_CLASS_FEATURE_322", "type": "Grants" } }]
+      },
+      {
+        "internalId": "ID_FMP_CLASS_FEATURE_322",
+        "name": "Sneak Attack",
+        "elementType": "Class Feature",
+        "rules": [
+          { "tag": "statadd", "attrs": { "name": "Sneak Attack Dice", "value": "+2" } },
+          { "tag": "grant", "attrs": { "name": "ID_INTERNAL_COUNTSASFEATURE_SNEAK_ATTACK", "type": "CountsAsFeature" } }
+        ]
+      },
+      {
+        "internalId": "ID_INTERNAL_COUNTSASFEATURE_SNEAK_ATTACK",
+        "name": "Sneak Attack",
+        "elementType": "CountsAsFeature",
+        "rules": []
+      }
+    ],
+    "roots": [{ "id": "ID_FMP_CLASS_6", "type": "class" }]
+  },
+
+  "orphanSlotPower": {
+    "_row": "52bd230d79ca8c6e",
+    "_note": "A level-1 Sorcerer save holding a pick at Utility:0. A level-1 build earns At-Will x2, Encounter x1, Daily x1 and NO utility slot, yet the pick survives restore, serialization and Hero Setup and reaches the delve. 60 of 940 saves carry at least one such pick. The payload carries the earnedPowerSlots schedule builder-v3 serializePayload now writes (the same counts as earnedSlots above); the exported row predates the field.",
+    "level": 1,
+    "className": "Sorcerer",
+    "earnedSlots": { "At-Will": 2, "Encounter": 1, "Daily": 1 },
+    "payload": {
+      "version": 3,
+      "level": 1,
+      "className": "Sorcerer",
+      "earnedPowerSlots": { "At-Will": 2, "Encounter": 1, "Daily": 1, "Utility": 0 },
+      "selectedPowers": {
+        "At-Will:0": { "id": "aw0", "internalId": "ID_FMP_POWER_AW0", "name": "Acid Orb" },
+        "At-Will:1": { "id": "aw1", "internalId": "ID_FMP_POWER_AW1", "name": "Storm Walk" },
+        "Encounter:0": { "id": "en0", "internalId": "ID_FMP_POWER_EN0", "name": "Dragonfrost" },
+        "Daily:0": { "id": "da0", "internalId": "ID_FMP_POWER_DA0", "name": "Dazzling Ray" },
+        "Utility:0": { "id": "ut0", "internalId": "ID_FMP_POWER_UT0", "name": "Sorcerous Sirocco" }
+      },
+      "selectedEquipment": [
+        { "id": "dagger", "internalId": "ID_FMP_WEAPON_3", "name": "Dagger", "equippedSlot": "mainHand", "weaponGroup": "Light Blade", "enhancement": 0 }
+      ],
+      "trainedSkills": []
+    },
+    "details": {
+      "aw0": { "fields": { "Power Usage": "At-Will", "Action Type": "Standard Action", "Attack Type": "Ranged 10", "Keywords": "Arcane, Implement, Acid", "Target": "One creature", "Attack": "Charisma vs. Reflex", "Hit": "1d10 + Charisma modifier acid damage." } },
+      "ut0": { "fields": { "Power Usage": "Daily", "Action Type": "Standard Action", "Attack Type": "Area burst 1 within 10 squares", "Keywords": "Arcane, Implement", "Target": "Each creature in burst", "Attack": "Charisma vs. Fortitude", "Hit": "2d6 + Charisma modifier damage." } }
+    },
+    "stamp": {
+      "maxHp": 24,
+      "surgesPerDay": 8,
+      "surgeValue": 6,
+      "speed": 6,
+      "abilities": { "Str": 14, "Con": 12, "Dex": 13, "Int": 10, "Wis": 11, "Cha": 16 },
+      "trainedSkills": [],
+      "initiative": 1,
+      "grantedPowers": [],
+      "defenses": { "ac": 13, "fortitude": 12, "reflex": 13, "will": 15 },
+      "attackRiders": []
+    }
+  },
+
+  "nameOnlyEquipment": {
+    "_rows": ["efae124caedc1006", "cfd2647435c9bba7", "c29f274b96dd0f69"],
+    "_note": "A save carrying an equipment row with a name but no id ('Phial of the Empty Vessel +1', 'Strategy Book', 'Fire Titan Leather' — none resolve by nameExact against the live compendium). healEquipmentRows calls runtime.fail('equipment healing', 'Unresolved name-only equipment') when ANY bare row stays unhealed, which makes the WHOLE snapshot unresolved and refuses the delve. The non-isolated builder path does not fail, so the character still opens for editing.",
+    "payload": {
+      "version": 3,
+      "level": 6,
+      "raceInternalId": "ID_FMP_RACE_6",
+      "classInternalId": "ID_FMP_CLASS_127",
+      "themeName": "",
+      "backgroundName": "",
+      "deityName": "",
+      "baseAbilities": { "Str": 11, "Con": 14, "Dex": 10, "Int": 13, "Wis": 18, "Cha": 12 },
+      "resolvedChoices": {},
+      "selectedPowers": {},
+      "selectedFeats": [],
+      "selectedEquipment": [{ "name": "Phial of the Empty Vessel +1" }],
+      "trainedSkills": [],
+      "customBonuses": [],
+      "bonusEntries": [],
+      "abilityOverrides": {},
+      "inherentBonuses": false
+    }
+  }
+}

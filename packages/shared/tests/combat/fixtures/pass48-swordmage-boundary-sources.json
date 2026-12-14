@@ -1,0 +1,547 @@
+[
+  {
+    "id": "5fe1c23c-80fd-4aad-888b-8f71490410ea",
+    "name": "1",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Strength modifier",
+          "value": "+ABILITYMOD(str)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Dexterity modifier",
+          "value": "+ABILITYMOD(dex)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Constitution modifier",
+          "value": "+ABILITYMOD(con)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Intelligence modifier",
+          "value": "+ABILITYMOD(int)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Wisdom modifier",
+          "value": "+ABILITYMOD(wis)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Charisma modifier",
+          "value": "+ABILITYMOD(cha)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Death Saves Count",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Level",
+          "value": "+1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Hit Points",
+          "type": "Level 1",
+          "value": "+Constitution"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Hit Points",
+          "value": "+_LEVEL-ONE-HPS"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surges",
+          "type": "Level 1",
+          "value": "+ABILITYMOD(Constitution)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "value": "+10"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "value": "+HALF-LEVEL",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "value": "+LEVEL",
+          "requires": "Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(str)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(con)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Class",
+          "value": "+Fortitude Defense Class Bonus"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "value": "+10"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "value": "+HALF-LEVEL",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "value": "+LEVEL",
+          "requires": "Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(dex)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(int)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Class",
+          "value": "+Reflex Defense Class Bonus"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "value": "+10"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "value": "+HALF-LEVEL",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "value": "+LEVEL",
+          "requires": "Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(wis)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Ability",
+          "value": "+ABILITYMOD(cha)",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Class",
+          "value": "+Will Defense Class Bonus"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "value": "+10"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "value": "+HALF-LEVEL",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "value": "+LEVEL",
+          "requires": "Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Class",
+          "value": "+AC Defense Class Bonus",
+          "requires": "Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(dex)",
+          "wearing": "armor:light",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(int)",
+          "wearing": "armor:light",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(wis)",
+          "wearing": "armor:zen",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(cha)",
+          "wearing": "armor:zen",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(str)",
+          "wearing": "armor:chi",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Ability",
+          "value": "+ABILITYMOD(con)",
+          "wearing": "armor:chi",
+          "requires": "!Companion Class"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "type": "Defensive",
+          "value": "+1",
+          "wearing": "DEFENSIVE:"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Initiative",
+          "value": "+HALF-LEVEL"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Initiative",
+          "type": "Ability",
+          "value": "+ABILITYMOD(dex)"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Initiative",
+          "value": "Initiative Misc"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Ring Slots",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "_BaseActionPoints",
+          "value": "+1"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_LEVEL1RULES",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_EXPANSION1",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_EXPANSION2",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_EXPANSION3",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_EXPANSION4",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_INTERNAL_LEVEL1RULES_EXPANSION5",
+          "type": "Level1Rules"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "type": "Race",
+          "number": "1"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "type": "Class",
+          "number": "1"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "type": "Feat",
+          "number": "1",
+          "requires": "!Nonstandard Feats"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "name": "Power Encounter 1",
+          "type": "Power",
+          "number": "1",
+          "Category": "$$CLASS,encounter,1",
+          "requires": "!No Level 1 Encounter Power"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "name": "Power Daily 1",
+          "type": "Power",
+          "number": "1",
+          "Category": "$$CLASS,daily,1",
+          "requires": "!No Level 1 Daily Power"
+        }
+      },
+      {
+        "tag": "select",
+        "attrs": {
+          "type": "Deity",
+          "number": "1",
+          "optional": "true"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "XP Needed",
+          "value": "+1000"
+        }
+      }
+    ],
+    "flavor": null,
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"1\" type=\"Level\" internal-id=\"ID_INTERNAL_LEVEL_1\" source=\"Core\">\r\t\t<specific name=\"XP Needed\"> 1000 </specific>\r\t\t<rules>\r\t\t\t<statalias name=\"Strength\" alias=\"str\" /></statalias>\r\t\t\t<statalias name=\"Constitution\" alias=\"con\" /></statalias>\r\t\t\t<statalias name=\"Dexterity\" alias=\"dex\" /></statalias>\r\t\t\t<statalias name=\"Intelligence\" alias=\"int\" /></statalias>\r\t\t\t<statalias name=\"Wisdom\" alias=\"wis\" /></statalias>\r\t\t\t<statalias name=\"Charisma\" alias=\"cha\" /></statalias>\r\t\t\t<statadd name=\"Strength modifier\" value=\"+ABILITYMOD(str)\" /></statadd>\r\t\t\t<statadd name=\"Dexterity modifier\" value=\"+ABILITYMOD(dex)\" /></statadd>\r\t\t\t<statadd name=\"Constitution modifier\" value=\"+ABILITYMOD(con)\" /></statadd>\r\t\t\t<statadd name=\"Intelligence modifier\" value=\"+ABILITYMOD(int)\" /></statadd>\r\t\t\t<statadd name=\"Wisdom modifier\" value=\"+ABILITYMOD(wis)\" /></statadd>\r\t\t\t<statadd name=\"Charisma modifier\" value=\"+ABILITYMOD(cha)\" /></statadd>\r\t\t\t<statalias name=\"AC\" alias=\"Armor Class\" /></statalias>\r\t\t\t<statalias name=\"Fortitude Defense\" alias=\"Fortitude\" /></statalias>\r\t\t\t<statalias name=\"Reflex Defense\" alias=\"Reflex\" /></statalias>\r\t\t\t<statalias name=\"Will Defense\" alias=\"Will\" /></statalias>\r\t\t\t<statadd name=\"Death Saves Count\" value=\"+3\" /></statadd>\r\t\t\t<statadd name=\"Level\" value=\"+1\" /></statadd>\r\t\t\t<statadd name=\"Hit Points\" value=\"+Constitution\" type=\"Level 1\" /></statadd>\r\t\t\t<statadd name=\"Hit Points\" value=\"+_LEVEL-ONE-HPS\" /></statadd>\r\t\t\t<statadd name=\"Healing Surges\" value=\"+ABILITYMOD(Constitution)\" type=\"Level 1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+10\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+HALF-LEVEL\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+LEVEL\" requires=\"Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+ABILITYMOD(str)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+ABILITYMOD(con)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+Fortitude Defense Class Bonus\" type=\"Class\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+10\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+HALF-LEVEL\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+LEVEL\" requires=\"Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+ABILITYMOD(dex)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+ABILITYMOD(int)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+Reflex Defense Class Bonus\" type=\"Class\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+10\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+HALF-LEVEL\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+LEVEL\" requires=\"Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+ABILITYMOD(wis)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+ABILITYMOD(cha)\" type=\"Ability\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+Will Defense Class Bonus\" type=\"Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+10\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+HALF-LEVEL\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+LEVEL\" requires=\"Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+AC Defense Class Bonus\" type=\"Class\" requires=\"Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(dex)\" type=\"Ability\" wearing=\"armor:light\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(int)\" type=\"Ability\" wearing=\"armor:light\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(wis)\" type=\"Ability\" wearing=\"armor:zen\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(cha)\" type=\"Ability\" wearing=\"armor:zen\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(str)\" type=\"Ability\" wearing=\"armor:chi\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+ABILITYMOD(con)\" type=\"Ability\" wearing=\"armor:chi\" requires=\"!Companion Class\" /></statadd>\r\t\t\t<statadd name=\"AC\" value=\"+1\" type=\"Defensive\" wearing=\"DEFENSIVE:\" /></statadd>\r\t\t\t<statadd name=\"Initiative\" value=\"+HALF-LEVEL\" /></statadd>\r\t\t\t<statadd name=\"Initiative\" value=\"+ABILITYMOD(dex)\" type=\"Ability\" /></statadd>\r\t\t\t<statadd name=\"Initiative\" value=\"Initiative Misc\" /></statadd>\r\t\t\t<statadd name=\"Ring Slots\" value=\"+2\" /></statadd>\r\t\t\t<statadd name=\"_BaseActionPoints\" value=\"+1\" /></statadd>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_LEVEL1RULES\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_DETAILSRULES\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_EXPANSION1\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_EXPANSION2\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_EXPANSION3\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_EXPANSION4\" type=\"Level1Rules\" /></grant>\r\t\t\t<grant name=\"ID_INTERNAL_LEVEL1RULES_EXPANSION5\" type=\"Level1Rules\" /></grant>\r\t\t\t<select type=\"Race\" number=\"1\" /></select>\r\t\t\t<select type=\"Class\" number=\"1\" /></select>\r\t\t\t<select type=\"Feat\" number=\"1\" requires=\"!Nonstandard Feats\" /></select>\r\t\t\t<select type=\"Power\" name=\"Power Encounter 1\" number=\"1\" Category=\"$$CLASS,encounter,1\" requires=\"!No Level 1 Encounter Power\" /></select>\r\t\t\t<select type=\"Power\" name=\"Power Daily 1\" number=\"1\" Category=\"$$CLASS,daily,1\" requires=\"!No Level 1 Daily Power\" /></select>\r\t\t\t<select type=\"Deity\" number=\"1\" optional=\"true\" /></select>\r\t\t\t<statadd name=\"XP Needed\" value=\"+1000\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "level-definition",
+    "specifics": {
+      "XP Needed": "1000"
+    },
+    "internal_id": "ID_INTERNAL_LEVEL_1",
+    "source_book": "Core",
+    "element_type": "Level",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "b0d520b3-4400-4080-b2ef-39397e1ea1e6",
+    "name": "Canny Defense",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Canny Defense",
+          "value": "+2",
+          "not-wearing": "armor:shield"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "value": "+Canny Defense",
+          "wearing": "armor:light"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "value": "+Canny Defense",
+          "wearing": "armor:light"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Initiative Misc",
+          "value": "+Wisdom modifier"
+        }
+      }
+    ],
+    "flavor": null,
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Canny Defense\" type=\"Class Feature\" internal-id=\"ID_FMP_CLASS_FEATURE_1905\" source=\"Dragon Magazine 378\" revision-date=\"10/5/2010 1:47:05 PM\">\r      <Category> 11 </Category>\r      <specific name=\"Short Description\" /></specific>\r      <specific name=\"Level\"> 11 </specific>\r      <rules>\r         <statadd name=\"Canny Defense\" value=\"+2\" not-wearing=\"armor:shield\" /></statadd>\r         <statadd name=\"AC\" value=\"+Canny Defense\" wearing=\"armor:light\" /></statadd>\r         <statadd name=\"Reflex Defense\" value=\"+Canny Defense\" wearing=\"armor:light\" /></statadd>\r         <statadd name=\"Initiative Misc\" value=\"+Wisdom modifier\" /></statadd>\r      </rules>\rWhile wearing light armor and not using a shield, you gain a +2 bonus to AC and Reflex.  You gain a bonus to your initiative checks equal to your Wisdom modifier.\r   </RulesElement>",
+    "category": "class-feature",
+    "specifics": {
+      "Level": "11",
+      "Short Description": ""
+    },
+    "internal_id": "ID_FMP_CLASS_FEATURE_1905",
+    "source_book": "Dragon Magazine 378",
+    "element_type": "Class Feature",
+    "category_refs": [
+      "11"
+    ],
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": "10/5/2010 1:47:05 PM",
+    "narrative_text": "While wearing light armor and not using a shield, you gain a +2 bonus to AC and Reflex.  You gain a bonus to your initiative checks equal to your Wisdom modifier."
+  }
+]

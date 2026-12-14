@@ -1,0 +1,19 @@
+{
+ "id": "a8a0236f-0976-4402-8c69-4db2963e5617",
+ "internalId": "sheepy_monster_monster5340",
+ "category": "monster",
+ "name": "Cloud Ray Adult",
+ "level": 23,
+ "keywords": [],
+ "fields": {
+  "ID": "monster5340",
+  "Name": "Cloud Ray Adult",
+  "Size": "Huge",
+  "Level": "23",
+  "GroupRole": "Elite",
+  "CombatRole": "Skirmisher",
+  "SourceBook": "DSCC",
+  "CreatureType": "Beast, Elemental"
+ },
+ "description": "<h1 class=monster>Cloud Ray Adult<br><span class=type>Huge elemental beast</span><br><span class=level>Level 23 Elite Skirmisher<span class=xp> XP 10200</span></span></h1><table class=bodytable><tr><td><b>HP</b> 424; <b>Bloodied</b> 212<td class=rightalign><b>Initiative</b> +20<tr><td><b>AC</b> 37, <b>Fortitude</b> 34, <b>Reflex</b> 36, <b>Will</b> 35<td class=rightalign><b>Perception</b>+19<tr><td><b>Speed</b> 4, fly 12 (hover)<td class=rightalign><tr><td colspan=2><b>Resist</b> 15 lightning, 15 thunder<tr><td colspan=2><b>Saving Throws</b> +2; <b>Action Points</b> 1</table><h2>Traits</h2><p class='flavor alt'> <b>Unhindered</b> </p><p class=flavorIndent>When the cloud ray adult moves, it pulls with it any creature grabbed by it. In addition, the creature remains grabbed, and the adult does not provoke an opportunity attack from the grabbed creature.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Sting</b> (thunder) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 4 (one creature); +28 vs. AC</p><p class=flavorIndent><i>Hit:</i> 4d10 + 8 thunder damage.</p><p class='flavor alt'>(⚔) <b>Bite</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +28 vs. AC. While the cloud ray has a creature grabbed, it can use bite against the grabbed creature only.</p><p class=flavorIndent><i>Hit:</i> 5d8 + 10 damage, and the cloud ray grabs the target. The target takes a -4 penalty to attempts to escape the grab.</p><p class='flavor alt'>⚔ <b>Gliding Attack</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Effect:</i> The cloud ray flies its speed and makes two basic attacks, each at a different point during the movement. It does not provoke opportunity attacks when moving away from the target of each attack.</p><p class='flavor alt'>ᗕ <b>Wing Storm</b> (thunder, zone) ✦ Recharge ⚄ ⚅</p><p class=flavorIndent><i>Attack:</i> Close burst 3 (creatures in the burst); +25 vs. Fortitude</p><p class=flavorIndent><i>Hit:</i> 4d10 + 9 thunder damage, and the cloud ray pushes the target 3 squares and knocks it prone.</p><p class=flavorIndent><i>Effect:</i> The burst creates a zone that is lightly obscured and lasts until the end of the cloud ray's next turn.</p><h2>Move Actions</h2><p class='flavor alt'>ᗕ <b>Dream Flight</b> (teleportation) ✦ <b>Encounter</b></p><p class=flavorIndent><i>Requirement:</i> The cloud ray must be bloodied.</p><p class=flavorIndent><i>Effect:</i> The cloud ray teleports 15 squares, teleporting with it any creature grabbed by it. The cloud ray then makes the following attack.</p><p class=flavorIndent><i>Attack:</i> Close burst 2 (creatures in the burst); +25 vs. Fortitude</p><p class=flavorIndent><i>Hit:</i> The target is slowed (save ends).</p><p class=flavorIndent>    <i>First Failed Saving Throw:</i> The target is dazed and slowed (save ends both).</p><h2>Minor Actions</h2><p class='flavor alt'>⚔ <b>Crush</b> ✦ <b>At-Will (1/round)</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature grabbed by the cloud ray); +26 vs. Fortitude</p><p class=flavorIndent><i>Hit:</i> 5d8 + 9 damage.</p><p class='flavor alt'><b>Str</b> 23 (+17)                <b>Dex</b> 24 (+18)                <b>Wis</b> 26 (+19)<br><b>Con</b> 20 (+16)                <b>Int</b> 2 (+7)                <b>Cha</b> 8 (+10)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> -</p><p class=publishedIn>Published in Dark Sun Creature Catalog, page(s) 27.</p>"
+}

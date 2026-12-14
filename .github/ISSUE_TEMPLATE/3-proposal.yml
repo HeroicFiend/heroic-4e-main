@@ -1,0 +1,38 @@
+name: A proposal or a larger change
+description: Something you would like to build, or to see built, before any code is written.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For anything larger than a fix, an issue first saves you from writing something that cannot be merged. `CONTRIBUTING.md` says what is welcome and what cannot be merged.
+
+        **An idea for the site, as a player or a DM?** The tracker in the app and the project's Discord server are better places for it: more players will see it there.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem it solves, and for whom (players, DMs, people who run their own copy, contributors).
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who would build it
+      options:
+        - I would like to
+        - I would, with some help
+        - I am suggesting it for someone else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Sketches, links, or the parts of the code you think it touches.

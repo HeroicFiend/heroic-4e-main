@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ID_FMP_FEAT_646",
+    "sourceHash": "6a8b28996e48595c55cfefa60d83a67f2e92e9bd799f150245ad16b7867b7a17",
+    "name": "Venomous Heritage",
+    "text": "You gain resist 5 poison and a +2 feat bonus to saving throws against poison effects."
+  },
+  {
+    "id": "ID_FMP_FEAT_3385",
+    "sourceHash": "244efd6001957798a424910789a0370169d9277b2c141dbabfafe6717313aae5",
+    "name": "Pure Mind",
+    "text": "You gain resist 10 psychic and a +2 feat bonus to Will."
+  },
+  {
+    "id": "ID_FMP_FEAT_1230",
+    "sourceHash": "23983485765cda4d6b95c7416cc6c0f9c188f2aca6cf4567ef9ef5424cbf342f",
+    "name": "Benighted Birthright",
+    "text": "You gain resist 5 necrotic and a +2 feat bonus to saving throws against ongoing necrotic damage."
+  },
+  {
+    "id": "ID_FMP_FEAT_1241",
+    "sourceHash": "a9a6a69cea28016e9a14608dc1ea4ee56abaa93d7a7fbfef0ced5d7bbe763b8a",
+    "name": "Winter Favored",
+    "text": "You gain resist 5 cold and a +2 feat bonus to saving throws against ongoing cold damage."
+  }
+]

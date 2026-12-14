@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_762",
+   "name": "Brutal Teamwork",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Damage",
+      "type": "Feat",
+      "value": "+2",
+      "condition": "while adjacent to at least one ally (Brutal Teamwork)"
+     }
+    }
+   ]
+  }
+ ]
+}

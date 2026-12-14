@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Psion — psionic augmentation model: power points, at-will discipline picks, NO daily attack slot at level 1. Powers cluster (psionic classes added 2026-03).",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_437",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

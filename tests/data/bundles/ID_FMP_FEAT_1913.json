@@ -1,0 +1,18 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_1913",
+   "name": "Violent Reminder",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "textstring",
+     "attrs": {
+      "name": ":damage",
+      "value": "When you reduce an enemy to 0 hit points: +5 to your next damage roll before the end of your next turn (Violent Reminder)"
+     }
+    }
+   ]
+  }
+ ]
+}

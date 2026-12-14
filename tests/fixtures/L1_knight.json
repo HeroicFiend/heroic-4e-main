@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Knight — essentials martial defender: stances as at-wills, Defender Aura, no traditional daily slot. Locks the essentials slot model. Powers cluster.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_713",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

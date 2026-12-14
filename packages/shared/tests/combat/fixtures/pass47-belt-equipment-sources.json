@@ -1,0 +1,1184 @@
+[
+  {
+    "id": "2797b539-4774-444e-bf12-619dfed460ca",
+    "name": "Armor of Durability +3",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Class",
+          "type": "Enhancement",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Enhancement Bonus",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "Item",
+          "value": "+3"
+        }
+      }
+    ],
+    "flavor": "When your allies rely on you to keep fighting, this armor helps keep you in the fray.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Armor of Durability +3\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1455\" source=\"Adventurer's Vault\">\r\t\t<Flavor> When your allies rely on you to keep fighting, this armor helps keep you in the fray. </Flavor>\r\t\t<specific name=\"Level\"> 14 </specific>\r\t\t<specific name=\"Gold\"> 21000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Armor </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\"> Hide, Chain, Scale, Plate </specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +3 AC </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\">You gain an item bonus to your healing surge value equal to the armor's enhancement bonus. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Armor Class\" value=\"+3\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Armor Enhancement Bonus\" value=\"+3\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+3\" type=\"Item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "21000",
+      "Tier": "",
+      "Armor": "Hide, Chain, Scale, Plate",
+      "Level": "14",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain an item bonus to your healing surge value equal to the armor's enhancement bonus.",
+      "Item Slot": "",
+      "Enhancement": "+3 AC",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Armor"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1455",
+    "source_book": "Adventurer's Vault",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "2f250899-e975-42fe-980e-bd730f619610",
+    "name": "Amulet of Vigor +4",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "-1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Enhancement",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Enhancement",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Enhancement",
+          "value": "+4"
+        }
+      }
+    ],
+    "flavor": "This silver amulet bears an engraved prayer for health and healing on its back.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Amulet of Vigor +4\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_6870\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> This silver amulet bears an engraved prayer for health and healing on its back. </Flavor>\r\t\t<specific name=\"Level\"> 19 </specific>\r\t\t<specific name=\"Gold\"> 105000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Neck Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Neck </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +4 Fortitude, Reflex, and Will </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+4\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"-1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+4\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+4\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+4\" type=\"Enhancement\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "105000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "19",
+      "Power": "Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1.",
+      "Item Slot": "Neck",
+      "Enhancement": "+4 Fortitude, Reflex, and Will",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Neck Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_6870",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "369ff056-3257-41c0-85bf-d19923355aa9",
+    "name": "Amulet of Vigor +5",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+5"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "-1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Enhancement",
+          "value": "+5"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Enhancement",
+          "value": "+5"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Enhancement",
+          "value": "+5"
+        }
+      }
+    ],
+    "flavor": "This silver amulet bears an engraved prayer for health and healing on its back.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Amulet of Vigor +5\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_6871\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> This silver amulet bears an engraved prayer for health and healing on its back. </Flavor>\r\t\t<specific name=\"Level\"> 24 </specific>\r\t\t<specific name=\"Gold\"> 525000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Neck Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Neck </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +5 Fortitude, Reflex, and Will </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+5\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"-1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+5\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+5\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+5\" type=\"Enhancement\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "525000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "24",
+      "Power": "Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1.",
+      "Item Slot": "Neck",
+      "Enhancement": "+5 Fortitude, Reflex, and Will",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Neck Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_6871",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "3ac872be-e3ec-45de-9db8-69275252cbd3",
+    "name": "Armor of Durability +2",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Class",
+          "type": "Enhancement",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Enhancement Bonus",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "Item",
+          "value": "+2"
+        }
+      }
+    ],
+    "flavor": "When your allies rely on you to keep fighting, this armor helps keep you in the fray.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Armor of Durability +2\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1454\" source=\"Adventurer's Vault\">\r\t\t<Flavor> When your allies rely on you to keep fighting, this armor helps keep you in the fray. </Flavor>\r\t\t<specific name=\"Level\"> 9 </specific>\r\t\t<specific name=\"Gold\"> 4200 </specific>\r\t\t<specific name=\"Magic Item Type\"> Armor </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\"> Hide, Chain, Scale, Plate </specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +2 AC </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain an item bonus to your healing surge value equal to the armor's enhancement bonus. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Armor Class\" value=\"+2\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Armor Enhancement Bonus\" value=\"+2\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+2\" type=\"Item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "4200",
+      "Tier": "",
+      "Armor": "Hide, Chain, Scale, Plate",
+      "Level": "9",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain an item bonus to your healing surge value equal to the armor's enhancement bonus.",
+      "Item Slot": "",
+      "Enhancement": "+2 AC",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Armor"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1454",
+    "source_book": "Adventurer's Vault",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "5b6458e5-c4e6-4467-bfc4-2616b5534dd1",
+    "name": "Battle-Scarred Champion (heroic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+1"
+        }
+      }
+    ],
+    "flavor": "Each scar marring your body recalls a past glory and the opponents who fell to your blade.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Battle-Scarred Champion (heroic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_9422\" source=\"Dark Sun Campaign Setting\">\r\t\t<Flavor> Each scar marring your body recalls a past glory and the opponents who fell to your blade. </Flavor>\r\t\t<specific name=\"Level\"> 3 </specific>\r\t\t<specific name=\"Gold\"> 680 </specific>\r\t\t<specific name=\"Magic Item Type\"> Glory Boon </specific>\r\t\t<specific name=\"Power\"> Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> You gain a +1 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+1\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "680",
+      "Level": "3",
+      "Power": "Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy.",
+      "Rarity": "Uncommon",
+      "_Rarity": "",
+      "Property": "You gain a +1 item bonus to your healing surge value.",
+      "Magic Item Type": "Glory Boon"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_9422",
+    "source_book": "Dark Sun Campaign Setting",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "70c97259-fd56-44a2-b476-e4477e2d5a0c",
+    "name": "Amulet of Vigor +3",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "-1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Enhancement",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Enhancement",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Enhancement",
+          "value": "+3"
+        }
+      }
+    ],
+    "flavor": "This silver amulet bears an engraved prayer for health and healing on its back.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Amulet of Vigor +3\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_6869\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> This silver amulet bears an engraved prayer for health and healing on its back. </Flavor>\r\t\t<specific name=\"Level\"> 14 </specific>\r\t\t<specific name=\"Gold\"> 21000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Neck Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Neck </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +3 Fortitude, Reflex, and Will </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+3\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"-1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+3\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+3\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+3\" type=\"Enhancement\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "21000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "14",
+      "Power": "Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1.",
+      "Item Slot": "Neck",
+      "Enhancement": "+3 Fortitude, Reflex, and Will",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Neck Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_6869",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "809ea996-54c2-4602-a1d1-8d84cbfd93c0",
+    "name": "Battle-Scarred Champion (epic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+3"
+        }
+      }
+    ],
+    "flavor": "Each scar marring your body recalls a past glory and the opponents who fell to your blade.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Battle-Scarred Champion (epic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_9426\" source=\"Dark Sun Campaign Setting\">\r\t\t<Flavor> Each scar marring your body recalls a past glory and the opponents who fell to your blade. </Flavor>\r\t\t<specific name=\"Level\"> 23 </specific>\r\t\t<specific name=\"Gold\"> 425000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Glory Boon </specific>\r\t\t<specific name=\"Power\"> Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> You gain a +3 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+3\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "425000",
+      "Level": "23",
+      "Power": "Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy.",
+      "Rarity": "Uncommon",
+      "_Rarity": "",
+      "Property": "You gain a +3 item bonus to your healing surge value.",
+      "Magic Item Type": "Glory Boon"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_9426",
+    "source_book": "Dark Sun Campaign Setting",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "8620e8aa-bd17-4e0f-91b8-4c3a9b0647ce",
+    "name": "Battle-Scarred Champion (paragon tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+2"
+        }
+      }
+    ],
+    "flavor": "Each scar marring your body recalls a past glory and the opponents who fell to your blade.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Battle-Scarred Champion (paragon tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_9424\" source=\"Dark Sun Campaign Setting\">\r\t\t<Flavor> Each scar marring your body recalls a past glory and the opponents who fell to your blade. </Flavor>\r\t\t<specific name=\"Level\"> 13 </specific>\r\t\t<specific name=\"Gold\"> 17000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Glory Boon </specific>\r\t\t<specific name=\"Power\"> Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> You gain a +2 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+2\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "17000",
+      "Level": "13",
+      "Power": "Power (Daily): Immediate Reaction. Trigger: An enemy bloodies you, but does not reduce you to 0 hit points or fewer. Effect: You make a melee basic attack against the triggering enemy.",
+      "Rarity": "Uncommon",
+      "_Rarity": "",
+      "Property": "You gain a +2 item bonus to your healing surge value.",
+      "Magic Item Type": "Glory Boon"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_9424",
+    "source_book": "Dark Sun Campaign Setting",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "904da9f6-fad1-43c4-a591-1f8455158101",
+    "name": "Armor of Durability +6",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Class",
+          "type": "Enhancement",
+          "value": "+6"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Enhancement Bonus",
+          "value": "+6"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "Item",
+          "value": "+6"
+        }
+      }
+    ],
+    "flavor": "When your allies rely on you to keep fighting, this armor helps keep you in the fray.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Armor of Durability +6\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1458\" source=\"Adventurer's Vault\">\r\t\t<Flavor> When your allies rely on you to keep fighting, this armor helps keep you in the fray. </Flavor>\r\t\t<specific name=\"Level\"> 29 </specific>\r\t\t<specific name=\"Gold\"> 2625000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Armor </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\"> Hide, Chain, Scale, Plate </specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +6 AC </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain an item bonus to your healing surge value equal to the armor's enhancement bonus. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Armor Class\" value=\"+6\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Armor Enhancement Bonus\" value=\"+6\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+6\" type=\"Item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "2625000",
+      "Tier": "",
+      "Armor": "Hide, Chain, Scale, Plate",
+      "Level": "29",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain an item bonus to your healing surge value equal to the armor's enhancement bonus.",
+      "Item Slot": "",
+      "Enhancement": "+6 AC",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Armor"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1458",
+    "source_book": "Adventurer's Vault",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "96cbe63e-f915-478d-b6fb-d3fdccd62364",
+    "name": "Dauntless Champion's Ring (epic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Dauntless Champion's Ring (epic tier)",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "item",
+          "value": "+Dauntless Champion's Ring (epic tier)"
+        }
+      }
+    ],
+    "flavor": "Supernal, Iokharic, and Barazhad characters entwine about this thick mithral band, rearranging themselves when the ring's magic is activated.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Dauntless Champion's Ring (epic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_7088\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> Supernal, Iokharic, and Barazhad characters entwine about this thick mithral band, rearranging themselves when the ring's magic is activated. </Flavor>\r\t\t<specific name=\"Level\"> 30 </specific>\r\t\t<specific name=\"Gold\"> 3125000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Ring </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Ring </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily): Minor Action. If you have expended all of your encounter attack powers, you regain the use of one of them, determined randomly.\rIf you've reached at least one milestone today and have expended all of your daily attack powers, you regain the use of one of them, determined randomly. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> You gain a +4 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Dauntless Champion's Ring (epic tier)\" value=\"+4\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Dauntless Champion's Ring (epic tier)\" type=\"item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "3125000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "30",
+      "Power": "Power (Daily): Minor Action. If you have expended all of your encounter attack powers, you regain the use of one of them, determined randomly.\rIf you've reached at least one milestone today and have expended all of your daily attack powers, you regain the use of one of them, determined randomly.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain a +4 item bonus to your healing surge value.",
+      "Item Slot": "Ring",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Ring"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_7088",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "9d354e36-49cd-44e6-b80d-1a801ac20326",
+    "name": "Armor of Durability +4",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Class",
+          "type": "Enhancement",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Enhancement Bonus",
+          "value": "+4"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "Item",
+          "value": "+4"
+        }
+      }
+    ],
+    "flavor": "When your allies rely on you to keep fighting, this armor helps keep you in the fray.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Armor of Durability +4\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1456\" source=\"Adventurer's Vault\">\r\t\t<Flavor> When your allies rely on you to keep fighting, this armor helps keep you in the fray. </Flavor>\r\t\t<specific name=\"Level\"> 19 </specific>\r\t\t<specific name=\"Gold\"> 105000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Armor </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\"> Hide, Chain, Scale, Plate </specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +4 AC </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain an item bonus to your healing surge value equal to the armor's enhancement bonus. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Armor Class\" value=\"+4\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Armor Enhancement Bonus\" value=\"+4\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+4\" type=\"Item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "105000",
+      "Tier": "",
+      "Armor": "Hide, Chain, Scale, Plate",
+      "Level": "19",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain an item bonus to your healing surge value equal to the armor's enhancement bonus.",
+      "Item Slot": "",
+      "Enhancement": "+4 AC",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Armor"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1456",
+    "source_book": "Adventurer's Vault",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "a83eaeed-4792-42d3-9f2c-6a0343baf06c",
+    "name": "Belt of Vigor (heroic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Belt of Vigor (heroic tier)",
+          "value": "+1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "item",
+          "value": "+Belt of Vigor (heroic tier)"
+        }
+      }
+    ],
+    "flavor": "This chain metal belt improves your recuperative abilities.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Belt of Vigor (heroic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1110\" source=\"Player's Handbook\">\r\t\t<Flavor> This chain metal belt improves your recuperative abilities. </Flavor>\r\t\t<specific name=\"Level\"> 2 </specific>\r\t\t<specific name=\"Gold\"> 520 </specific>\r\t\t<specific name=\"Magic Item Type\"> Waist Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Waist </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain a +1 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Belt of Vigor (heroic tier)\" value=\"+1\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Belt of Vigor (heroic tier)\" type=\"item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "520",
+      "Tier": "",
+      "Armor": "",
+      "Level": "2",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain a +1 item bonus to your healing surge value.",
+      "Item Slot": "Waist",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Waist Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1110",
+    "source_book": "Player's Handbook",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "b68e1c7e-eeab-4182-b0fc-b9aaa4ce19b4",
+    "name": "Amulet of Vigor +6",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+6"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "-1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Enhancement",
+          "value": "+6"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Enhancement",
+          "value": "+6"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Enhancement",
+          "value": "+6"
+        }
+      }
+    ],
+    "flavor": "This silver amulet bears an engraved prayer for health and healing on its back.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Amulet of Vigor +6\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_6872\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> This silver amulet bears an engraved prayer for health and healing on its back. </Flavor>\r\t\t<specific name=\"Level\"> 29 </specific>\r\t\t<specific name=\"Gold\"> 2625000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Neck Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Neck </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +6 Fortitude, Reflex, and Will </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+6\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"-1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+6\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+6\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+6\" type=\"Enhancement\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "2625000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "29",
+      "Power": "Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1.",
+      "Item Slot": "Neck",
+      "Enhancement": "+6 Fortitude, Reflex, and Will",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Neck Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_6872",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "bfc5f511-26ae-497b-80c8-2d1d3b9c6119",
+    "name": "Belt of Vigor (epic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Belt of Vigor (epic tier)",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "item",
+          "value": "+Belt of Vigor (epic tier)"
+        }
+      }
+    ],
+    "flavor": "This chain metal belt improves your recuperative abilities.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Belt of Vigor (epic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1112\" source=\"Player's Handbook\">\r\t\t<Flavor> This chain metal belt improves your recuperative abilities. </Flavor>\r\t\t<specific name=\"Level\"> 22 </specific>\r\t\t<specific name=\"Gold\"> 325000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Waist Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Waist </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain a +3 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Belt of Vigor (epic tier)\" value=\"+3\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Belt of Vigor (epic tier)\" type=\"item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "325000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "22",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain a +3 item bonus to your healing surge value.",
+      "Item Slot": "Waist",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Waist Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1112",
+    "source_book": "Player's Handbook",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "c856270c-c8df-4482-8d34-5b9303ba3d04",
+    "name": "Unconquered Standard of Arkhosia",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "AC",
+          "value": "+2",
+          "condition": "when bloodied and in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Saving Throws",
+          "value": "+2",
+          "condition": "when bloodied and in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.AC",
+          "value": "+2",
+          "condition": "when bloodied and in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.Saving Throws",
+          "value": "+2",
+          "condition": "when bloodied and in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+Constitution modifier",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.Healing Surge Value",
+          "value": "+Constitution modifier",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+2",
+          "requires": "Dragonborn",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.Healing Surge Value",
+          "value": "+2",
+          "condition": "dragonborn when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Death Saving Throws",
+          "value": "+1",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.Death Saving Throws",
+          "value": "+1",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "resist:fire",
+          "type": "resist",
+          "value": "+5",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "ALLY.resist:fire",
+          "type": "resist",
+          "value": "+5",
+          "condition": "when in range of the Unconquered Standard of Arkhosia"
+        }
+      },
+      {
+        "tag": "grant",
+        "attrs": {
+          "name": "ID_FMP_POWER_1559",
+          "type": "Power"
+        }
+      },
+      {
+        "tag": "modify",
+        "attrs": {
+          "Field": "Power Usage",
+          "value": "Daily"
+        }
+      }
+    ],
+    "flavor": "In one of the last great battles between Arkhosia and Bael Turath, a single dragonborn regiment held a fortress against multiple legions of tieflings and their diabolic allies. When the battle was over, every demon had fallen, every tiefling–and every dragonborn but one. Wounded, he still lifted his commander's tattered standard before he set out for home. His people kept the banner as a sign of the victory. It disappeared with the fall of Arkhosia, but has reappeared throughout the centuries, infused with powers that bolster the righteous in their battle against evil. The Standard is a banner flying atop a pole of oak. The flag boasts the symbol of a golden dragon on a deep blue field.\r\tTo use the Standard's powers, the bearer must either hold the Standard aloft or plant it in the earth and remain within 3 squares of it. The range of its various powers and properties is a number of squares equal to the bearer's Charisma modifier (minimum 1). It has the following properties and powers.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Unconquered Standard of Arkhosia\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_4324\" source=\"Draconomicon: Chromatic Dragons\">\r\t\t<Flavor> In one of the last great battles between Arkhosia and Bael Turath, a single dragonborn regiment held a fortress against multiple legions of tieflings and their diabolic allies. When the battle was over, every demon had fallen, every tiefling–and every dragonborn but one. Wounded, he still lifted his commander's tattered standard before he set out for home. His people kept the banner as a sign of the victory. It disappeared with the fall of Arkhosia, but has reappeared throughout the centuries, infused with powers that bolster the righteous in their battle against evil. The Standard is a banner flying atop a pole of oak. The flag boasts the symbol of a golden dragon on a deep blue field.\r\tTo use the Standard's powers, the bearer must either hold the Standard aloft or plant it in the earth and remain within 3 squares of it. The range of its various powers and properties is a number of squares equal to the bearer's Charisma modifier (minimum 1). It has the following properties and powers. </Flavor>\r\t\t<specific name=\"Level\" /></specific>\r\t\t<specific name=\"Gold\" /></specific>\r\t\t<specific name=\"Magic Item Type\"> Artifact </specific>\r\t\t<specific name=\"Tier\"> Paragon </specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Martial, Weapon): Standard Action. You can use hail of steel (warlord 17). </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\"> ID_FMP_POWER_1559(Daily) </specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> You and allies within range gain a +2 bonus to AC and saving throws when bloodied. </specific>\r\t\t<specific name=\"Property\"> You and allies within range add their Constitution modifiers to their healing surge values. (Dragonborn instead add an additional +2 to their healing surge values.) </specific>\r\t\t<specific name=\"Property\"> You and allies within range gain a +1 bonus to death saving throws. </specific>\r\t\t<specific name=\"Property\"> You and allies within range gain resist 5 fire. </specific>\r\t\t<specific name=\"_DisplayPowers\"> ID_FMP_POWER_1559(Daily) </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"AC\" value=\"+2\" condition=\"when bloodied and in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"Saving Throws\" value=\"+2\" condition=\"when bloodied and in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"ALLY.AC\" value=\"+2\" condition=\"when bloodied and in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"ALLY.Saving Throws\" value=\"+2\" condition=\"when bloodied and in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Constitution modifier\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"ALLY.Healing Surge Value\" value=\"+Constitution modifier\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+2\" condition=\"when in range of the Unconquered Standard of Arkhosia\" requires=\"Dragonborn\" /></statadd>\r\t\t\t<statadd name=\"ALLY.Healing Surge Value\" value=\"+2\" condition=\"dragonborn when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"Death Saving Throws\" value=\"+1\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"ALLY.Death Saving Throws\" value=\"+1\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"resist:fire\" value=\"+5\" type=\"resist\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<statadd name=\"ALLY.resist:fire\" value=\"+5\" type=\"resist\" condition=\"when in range of the Unconquered Standard of Arkhosia\" /></statadd>\r\t\t\t<grant name=\"ID_FMP_POWER_1559\" type=\"Power\" /></grant>\r\t\t\t<modify Field=\"Power Usage\" value=\"Daily\" /></modify>\r\t\t</rules>\rGoals of the Unconquered Standard of Arkhosia\r• Protect the innocent and aid those who would fight on their behalf.\r• Destroy devils and tieflings wherever they lurk.\r• Restore the glory of the dragonborn, honor the memory of Arkhosia, and take any opportunity to unite the race into a nation once more.\r\rRoleplaying the Unconquered Standard of Arkhosia\rThe Standard is like an encouraging commanding officer. It offers tactical advice, reassures and coaxes its bearer on to greater efforts, and–on occasion–berates him or her for failure or for stupid mistakes.\r\tIt urges its bearer to step forward and protect the innocent wherever they're in danger. It grows particularly agitated when devils or tieflings are involved, and the only time it grows truly enraged at its bearer is if he or she allows the evil of such creatures to go unopposed.\r\rCONCORDANCE\r&lt;table&gt;Starting score\t5\rOwner gains a level\t+1d10\rOwner is a dragonborn\t+2\rOwner completes a quest to oppose the efforts of a devil or tiefling adversary\t+2\rOwner reduces a devil or a tiefling to 0 hit points (maximum 1/day)\t\t+1\rOwner is a tiefling\t–2\rOwner fails to intervene when witnessing an evil act\t–2\rOwner fails to intervene when witnessing an evil act that involves a devil or tiefling\t–4\rOwner speaks ill of Arkhosia or speaks well of Bael Turath\t–1&lt;/table\r\rPleased (16–20)\r“I am worthy of the memory of Arkhosia. The Standard tells me that the dragon empires of old would have welcomed me at their side.”\r\tThe bearer has gained the Standard's respect. It stands with the bearer against all foes.\r\rProperty: You and all allies within range can use second wind one extra time during combat.\rProperty: The fire resistance granted by the Standard increases to 15.\rPower (Daily): Minor Action. You can grant one ally an extra action point. He or she must use that action point before the end of the current encounter, or it is lost.\rPower (Daily): By planting the Standard's shaft in the earth, you can command the Standard to watch over you. This benefit allows you to use the Eye of Alarm ritual without paying the component cost. You can do so even if you aren't trained in Arcana or do not have the Ritual Caster feat. The Standard serves as a singular watchful eye, rather than creating one or more; the Arcana check still determines what kind of vision or sensory ability the watchful eye possesses for this use.\rSpecial: You occasionally see visions and have dreams of the glory of Arkhosia before it fell. These might show you the location of other ancient treasures or strongholds of the fallen empire. (In other words, the Standard can be a source of quests.)\r\rSatisfied (12–15)\r“I have done well. With the Standard's help, I will continue to shed an unblinking light against the darkness.”\r\tThe Standard has accepted the bearer as a proven warrior against evil.\r\rProperty: The fire resistance granted by the Standard increases to 10.\rPower (Daily • Martial, Weapon): Standard Action. You can use victory surge (warlord 19).\r\rNormal (5–11)\r“Together the Standard and I shall add new exploits to the heroic days of old.”\r\tThe Unconquered Standard is willing to give any new bearer the benefit of the doubt, but the bearer must prove to be a true champion before it reveals its greater powers.\r\rUnsatisfied (1–4)\r“While not everyone is cut out to be a hero, I must try harder not to shame the Standard.”\r\tThe Standard doesn't feel that the bearer is cut out to use it, but it's willing to give the bearer a bit longer to prove either way. That said, it's going to do what it can to push the bearer into greater heroics.\r\rSpecial: You and your allies still gain the Standard's fire resistance and bonus to death saving throws. Beyond these, however, the Standard allows you to use its powers only against devils, tieflings, demons, evil dragons, and the cultists of evil deities or other evil personages.\r\rDispleased (0 or Lower)\r“The Standard is at odds with me. It longs for a more heroic bearer.”\r\tThe bearer is not a hero, as far as the Standard is concerned. It's only a matter of time before it finds another bearer.\rSpecial: You and your allies still gain the artifact's fire resistance and bonus to death saving throws. None of its other powers function for you or your allies.\r\rMoving On\r“I can stand on my own now, even against the greatest evils. The Standard needs to leave now to help those who cannot.”\r\tThe Standard is determined never to rest, never to stop, while there remains evil to be fought, or there is any chance–however small–of gathering the dragonborn into a nation once more. When it feels it has done all it can with this bearer, it leaves.\r\tWhen the bearer next gains a level, the Standard disappears, unraveling into the wind and blowing away, only to re-form elsewhere. The Standard bestows permanent resist 5 fire on the bearer. In addition, it grants the bearer a warlord at-will power of his or her choice, which the bearer gains in addition to his or her other at-will powers.\r\tUntil it moves on, the Standard retains all the powers and properties appropriate for its current concordance.\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "",
+      "Tier": "Paragon",
+      "Armor": "",
+      "Level": "",
+      "Power": "Power (Daily • Martial, Weapon): Standard Action. You can use hail of steel (warlord 17).",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You and allies within range gain resist 5 fire.",
+      "Item Slot": "",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "ID_FMP_POWER_1559(Daily)",
+      "_DisplayPowers": "ID_FMP_POWER_1559(Daily)",
+      "Magic Item Type": "Artifact"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_4324",
+    "source_book": "Draconomicon: Chromatic Dragons",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": "Goals of the Unconquered Standard of Arkhosia\r• Protect the innocent and aid those who would fight on their behalf.\r• Destroy devils and tieflings wherever they lurk.\r• Restore the glory of the dragonborn, honor the memory of Arkhosia, and take any opportunity to unite the race into a nation once more.\r\rRoleplaying the Unconquered Standard of Arkhosia\rThe Standard is like an encouraging commanding officer. It offers tactical advice, reassures and coaxes its bearer on to greater efforts, and–on occasion–berates him or her for failure or for stupid mistakes.\r\tIt urges its bearer to step forward and protect the innocent wherever they're in danger. It grows particularly agitated when devils or tieflings are involved, and the only time it grows truly enraged at its bearer is if he or she allows the evil of such creatures to go unopposed.\r\rCONCORDANCE\r<table>Starting score\t5\rOwner gains a level\t+1d10\rOwner is a dragonborn\t+2\rOwner completes a quest to oppose the efforts of a devil or tiefling adversary\t+2\rOwner reduces a devil or a tiefling to 0 hit points (maximum 1/day)\t\t+1\rOwner is a tiefling\t–2\rOwner fails to intervene when witnessing an evil act\t–2\rOwner fails to intervene when witnessing an evil act that involves a devil or tiefling\t–4\rOwner speaks ill of Arkhosia or speaks well of Bael Turath\t–1</table\r\rPleased (16–20)\r“I am worthy of the memory of Arkhosia. The Standard tells me that the dragon empires of old would have welcomed me at their side.”\r\tThe bearer has gained the Standard's respect. It stands with the bearer against all foes.\r\rProperty: You and all allies within range can use second wind one extra time during combat.\rProperty: The fire resistance granted by the Standard increases to 15.\rPower (Daily): Minor Action. You can grant one ally an extra action point. He or she must use that action point before the end of the current encounter, or it is lost.\rPower (Daily): By planting the Standard's shaft in the earth, you can command the Standard to watch over you. This benefit allows you to use the Eye of Alarm ritual without paying the component cost. You can do so even if you aren't trained in Arcana or do not have the Ritual Caster feat. The Standard serves as a singular watchful eye, rather than creating one or more; the Arcana check still determines what kind of vision or sensory ability the watchful eye possesses for this use.\rSpecial: You occasionally see visions and have dreams of the glory of Arkhosia before it fell. These might show you the location of other ancient treasures or strongholds of the fallen empire. (In other words, the Standard can be a source of quests.)\r\rSatisfied (12–15)\r“I have done well. With the Standard's help, I will continue to shed an unblinking light against the darkness.”\r\tThe Standard has accepted the bearer as a proven warrior against evil.\r\rProperty: The fire resistance granted by the Standard increases to 10.\rPower (Daily • Martial, Weapon): Standard Action. You can use victory surge (warlord 19).\r\rNormal (5–11)\r“Together the Standard and I shall add new exploits to the heroic days of old.”\r\tThe Unconquered Standard is willing to give any new bearer the benefit of the doubt, but the bearer must prove to be a true champion before it reveals its greater powers.\r\rUnsatisfied (1–4)\r“While not everyone is cut out to be a hero, I must try harder not to shame the Standard.”\r\tThe Standard doesn't feel that the bearer is cut out to use it, but it's willing to give the bearer a bit longer to prove either way. That said, it's going to do what it can to push the bearer into greater heroics.\r\rSpecial: You and your allies still gain the Standard's fire resistance and bonus to death saving throws. Beyond these, however, the Standard allows you to use its powers only against devils, tieflings, demons, evil dragons, and the cultists of evil deities or other evil personages.\r\rDispleased (0 or Lower)\r“The Standard is at odds with me. It longs for a more heroic bearer.”\r\tThe bearer is not a hero, as far as the Standard is concerned. It's only a matter of time before it finds another bearer.\rSpecial: You and your allies still gain the artifact's fire resistance and bonus to death saving throws. None of its other powers function for you or your allies.\r\rMoving On\r“I can stand on my own now, even against the greatest evils. The Standard needs to leave now to help those who cannot.”\r\tThe Standard is determined never to rest, never to stop, while there remains evil to be fought, or there is any chance–however small–of gathering the dragonborn into a nation once more. When it feels it has done all it can with this bearer, it leaves.\r\tWhen the bearer next gains a level, the Standard disappears, unraveling into the wind and blowing away, only to re-form elsewhere. The Standard bestows permanent resist 5 fire on the bearer. In addition, it grants the bearer a warlord at-will power of his or her choice, which the bearer gains in addition to his or her other at-will powers.\r\tUntil it moves on, the Standard retains all the powers and properties appropriate for its current concordance."
+  },
+  {
+    "id": "d72a70a3-82d6-4b45-8a2e-c61844648f55",
+    "name": "Ring of Regeneration (epic tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Ring of Regeneration (epic tier)",
+          "value": "+3"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "item",
+          "value": "+Ring of Regeneration (epic tier)"
+        }
+      }
+    ],
+    "flavor": "This ring of plain silver is adorned with a blood red ruby.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Ring of Regeneration (epic tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1192\" source=\"Player's Handbook\">\r\t\t<Flavor> This ring of plain silver is adorned with a blood red ruby. </Flavor>\r\t\t<specific name=\"Level\"> 24 </specific>\r\t\t<specific name=\"Gold\"> 525000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Ring </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Ring </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Minor Action. Regain one healing surge you've already used today.\r\tIf you've reached at least one milestone today, you also gain regeneration 10 until the end of the encounter or until you spend a healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Rare </specific>\r\t\t<specific name=\"Property\"> Gain a +3 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Ring of Regeneration (epic tier)\" value=\"+3\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Ring of Regeneration (epic tier)\" type=\"item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "525000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "24",
+      "Power": "Power (Daily • Healing): Minor Action. Regain one healing surge you've already used today.\r\tIf you've reached at least one milestone today, you also gain regeneration 10 until the end of the encounter or until you spend a healing surge.",
+      "Rarity": "Rare",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Gain a +3 item bonus to your healing surge value.",
+      "Item Slot": "Ring",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Ring"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1192",
+    "source_book": "Player's Handbook",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "f62ab1d5-8baf-448d-9e2b-b48e4c3e1eb4",
+    "name": "Belt of Vigor (paragon tier)",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Belt of Vigor (paragon tier)",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "item",
+          "value": "+Belt of Vigor (paragon tier)"
+        }
+      }
+    ],
+    "flavor": "This chain metal belt improves your recuperative abilities.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Belt of Vigor (paragon tier)\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1111\" source=\"Player's Handbook\">\r\t\t<Flavor> This chain metal belt improves your recuperative abilities. </Flavor>\r\t\t<specific name=\"Level\"> 12 </specific>\r\t\t<specific name=\"Gold\"> 13000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Waist Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Waist </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain a +2 item bonus to your healing surge value. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Belt of Vigor (paragon tier)\" value=\"+2\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+Belt of Vigor (paragon tier)\" type=\"item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "13000",
+      "Tier": "",
+      "Armor": "",
+      "Level": "12",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain a +2 item bonus to your healing surge value.",
+      "Item Slot": "Waist",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Waist Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1111",
+    "source_book": "Player's Handbook",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "fa7367d5-1723-4eb1-b333-ac5315ae11fa",
+    "name": "Amulet of Vigor +2",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "value": "-1"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Fortitude Defense",
+          "type": "Enhancement",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Reflex Defense",
+          "type": "Enhancement",
+          "value": "+2"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Will Defense",
+          "type": "Enhancement",
+          "value": "+2"
+        }
+      }
+    ],
+    "flavor": "This silver amulet bears an engraved prayer for health and healing on its back.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Amulet of Vigor +2\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_6868\" source=\"Adventurer's Vault 2\">\r\t\t<Flavor> This silver amulet bears an engraved prayer for health and healing on its back. </Flavor>\r\t\t<specific name=\"Level\"> 9 </specific>\r\t\t<specific name=\"Gold\"> 4200 </specific>\r\t\t<specific name=\"Magic Item Type\"> Neck Slot Item </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\" /></specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\"> Neck </specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\"> Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge. </specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +2 Fortitude, Reflex, and Will </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Uncommon </specific>\r\t\t<specific name=\"Property\"> Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+2\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"-1\" /></statadd>\r\t\t\t<statadd name=\"Fortitude Defense\" value=\"+2\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Reflex Defense\" value=\"+2\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Will Defense\" value=\"+2\" type=\"Enhancement\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "4200",
+      "Tier": "",
+      "Armor": "",
+      "Level": "9",
+      "Power": "Power (Daily • Healing): Free Action. Trigger: You spend a healing surge to regain hit points. Effect: You regain additional hit points as if you had spent another healing surge.",
+      "Rarity": "Uncommon",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "Your healing surge value increases by an amount equal to the amulet's enhancement bonus –1.",
+      "Item Slot": "Neck",
+      "Enhancement": "+2 Fortitude, Reflex, and Will",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Neck Slot Item"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_6868",
+    "source_book": "Adventurer's Vault 2",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  },
+  {
+    "id": "ffb53986-5838-4c21-aa61-124a8b0178b3",
+    "name": "Armor of Durability +5",
+    "rules": [
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Class",
+          "type": "Enhancement",
+          "value": "+5"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Armor Enhancement Bonus",
+          "value": "+5"
+        }
+      },
+      {
+        "tag": "statadd",
+        "attrs": {
+          "name": "Healing Surge Value",
+          "type": "Item",
+          "value": "+5"
+        }
+      }
+    ],
+    "flavor": "When your allies rely on you to keep fighting, this armor helps keep you in the fray.",
+    "prereqs": null,
+    "raw_xml": "<RulesElement name=\"Armor of Durability +5\" type=\"Magic Item\" internal-id=\"ID_FMP_MAGIC_ITEM_1457\" source=\"Adventurer's Vault\">\r\t\t<Flavor> When your allies rely on you to keep fighting, this armor helps keep you in the fray. </Flavor>\r\t\t<specific name=\"Level\"> 24 </specific>\r\t\t<specific name=\"Gold\"> 525000 </specific>\r\t\t<specific name=\"Magic Item Type\"> Armor </specific>\r\t\t<specific name=\"Tier\" /></specific>\r\t\t<specific name=\"_Item_Set_ID\" /></specific>\r\t\t<specific name=\"Armor\"> Hide, Chain, Scale, Plate </specific>\r\t\t<specific name=\"Weapon\" /></specific>\r\t\t<specific name=\"Item Slot\" /></specific>\r\t\t<specific name=\"Requirement\" /></specific>\r\t\t<specific name=\"Critical\" /></specific>\r\t\t<specific name=\"Special\" /></specific>\r\t\t<specific name=\"Power\" /></specific>\r\t\t<specific name=\"_Rarity\" /></specific>\r\t\t<specific name=\"Enhancement\"> +5 AC </specific>\r\t\t<specific name=\"Granted Powers\" /></specific>\r\t\t<specific name=\"Rarity\"> Common </specific>\r\t\t<specific name=\"Property\"> You gain an item bonus to your healing surge value equal to the armor's enhancement bonus. </specific>\r\t\t<rules>\r\t\t\t<statadd name=\"Armor Class\" value=\"+5\" type=\"Enhancement\" /></statadd>\r\t\t\t<statadd name=\"Armor Enhancement Bonus\" value=\"+5\" /></statadd>\r\t\t\t<statadd name=\"Healing Surge Value\" value=\"+5\" type=\"Item\" /></statadd>\r\t\t</rules>\r\t</RulesElement>",
+    "category": "item",
+    "specifics": {
+      "Gold": "525000",
+      "Tier": "",
+      "Armor": "Hide, Chain, Scale, Plate",
+      "Level": "24",
+      "Power": "",
+      "Rarity": "Common",
+      "Weapon": "",
+      "Special": "",
+      "_Rarity": "",
+      "Critical": "",
+      "Property": "You gain an item bonus to your healing surge value equal to the armor's enhancement bonus.",
+      "Item Slot": "",
+      "Enhancement": "+5 AC",
+      "Requirement": "",
+      "_Item_Set_ID": "",
+      "Granted Powers": "",
+      "Magic Item Type": "Armor"
+    },
+    "internal_id": "ID_FMP_MAGIC_ITEM_1457",
+    "source_book": "Adventurer's Vault",
+    "element_type": "Magic Item",
+    "category_refs": null,
+    "import_run_id": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+    "print_prereqs": null,
+    "revision_date": null,
+    "narrative_text": null
+  }
+]

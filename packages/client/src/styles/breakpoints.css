@@ -1,0 +1,51 @@
+/*
+ * Heroic 4e — Canonical Breakpoints
+ *
+ * Every responsive rule in the app should use one of these four widths.
+ * CSS custom properties can't be used inside @media queries directly,
+ * so this file serves as the single source of truth / reference.
+ * The actual pixel values are:
+ *
+ *   mobile:  375px   (iPhone SE, small Android portrait)
+ *   tablet:  768px   (iPad portrait, small tablets)
+ *   laptop:  1024px  (13" laptop, iPad landscape)
+ *   desktop: 1440px  (standard desktop)
+ *
+ * Usage in component <style> blocks:
+ *
+ *   @media (max-width: 767px)  { ... }   mobile-only
+ *   @media (min-width: 768px)  { ... }   tablet+
+ *   @media (max-width: 1023px) { ... }   below laptop
+ *   @media (min-width: 1024px) { ... }   laptop+
+ *   @media (min-width: 1440px) { ... }   desktop+
+ *
+ * NEVER use 640, 700, 800, 900, 1100, or other ad-hoc values.
+ */
+
+:root {
+  /* Expose as custom properties for JS access and documentation.
+     These are NOT usable in @media queries (CSS limitation).
+     For JS, prefer the useBreakpoints() composable instead. */
+  --bp-mobile: 375px;
+  --bp-tablet: 768px;
+  --bp-laptop: 1024px;
+  --bp-desktop: 1440px;
+
+  /* Touch target minimum — WCAG 2.5.8 */
+  --touch-target: 44px;
+  --touch-target-sm: 36px;
+
+  /* Card padding scales with viewport */
+  --card-padding-mobile: var(--space-3);
+  --card-padding-desktop: var(--space-4);
+}
+
+/*
+ * Z-index scale:
+ * --z-dropdown:  100
+ * --z-sticky:    200
+ * --z-drawer:    900
+ * --z-overlay:   999
+ * --z-modal:     1000
+ * --z-toast:     1100
+ */

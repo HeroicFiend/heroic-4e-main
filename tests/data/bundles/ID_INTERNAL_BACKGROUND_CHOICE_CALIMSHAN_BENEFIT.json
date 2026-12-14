@@ -1,0 +1,45 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_CALIMSHAN_BENEFIT",
+   "name": "Calimshan Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "type": "resist",
+      "value": "+4"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "type": "resist",
+      "value": "+7",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "resist:fire",
+      "type": "resist",
+      "value": "+10",
+      "requires": "Epic Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Endurance Misc",
+      "value": "+5",
+      "condition": "due to thirst"
+     }
+    }
+   ]
+  }
+ ]
+}

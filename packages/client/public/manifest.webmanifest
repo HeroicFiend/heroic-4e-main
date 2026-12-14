@@ -1,0 +1,21 @@
+{
+  "name": "%VITE_SITE_NAME% — D&D 4th Edition tools",
+  "short_name": "%VITE_SITE_NAME%",
+  "description": "Character builder, compendium, battle maps, and a live virtual tabletop for D&D 4th Edition.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "orientation": "any",
+  "icons": [
+    { "src": "/pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My Characters", "url": "/characters", "icons": [{ "src": "/pwa-192.png", "sizes": "192x192" }] },
+    { "name": "Compendium", "url": "/compendium", "icons": [{ "src": "/pwa-192.png", "sizes": "192x192" }] },
+    { "name": "Character Sheet", "url": "/sheet", "icons": [{ "src": "/pwa-192.png", "sizes": "192x192" }] }
+  ]
+}

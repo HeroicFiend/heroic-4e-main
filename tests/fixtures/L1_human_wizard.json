@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Wizard — locks Human bonus at-will, bonus feat, bonus skill, cantrips, spellbook grants. Rituals/spellbook structure regressions land here.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_9",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

@@ -1,0 +1,37 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_3097",
+   "name": "Shaper Focus",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_13300",
+      "type": "Power"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_POWER_13301",
+      "type": "Power"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_POWER_13300",
+   "name": "Shaped Consciousness",
+   "elementType": "Power",
+   "rules": []
+  },
+  {
+   "internalId": "ID_FMP_POWER_13301",
+   "name": "Minor Creation",
+   "elementType": "Power",
+   "rules": []
+  }
+ ]
+}

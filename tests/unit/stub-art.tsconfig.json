@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@site-art/*": ["../../packages/client/src/data/site-art-stub/*"]
+    }
+  }
+}

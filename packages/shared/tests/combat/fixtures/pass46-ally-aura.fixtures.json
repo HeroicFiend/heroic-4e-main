@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ID_FMP_CLASS_FEATURE_1398",
+    "sourceHash": "90ecd38d1e57d7876f0724d72de803cdd134501e2eb9b04feaab75e8ad9beac3",
+    "name": "Bolstering Sigil",
+    "text": "Any allies adjacent to you gain a +2 power bonus to all defenses.",
+    "expected": {
+      "radius": 1,
+      "owner": false,
+      "applies": "defense",
+      "value": 2,
+      "type": "power"
+    }
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_596",
+    "sourceHash": "95ac439903ba0818a6556487480a645b910cb1bb1da7d706272e38e960157fb9",
+    "name": "Purple Dragon Aura",
+    "text": "All allies adjacent to you gain a +2 bonus to saving throws.",
+    "expected": {
+      "radius": 1,
+      "owner": false,
+      "applies": "save",
+      "value": 2,
+      "type": "untyped"
+    }
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_1790",
+    "sourceHash": "2e55e042597624796e73f021296dbaeb038b5220f0b2b4530c92f471fb976805",
+    "name": "Indomitable Courage",
+    "text": "You are immune to fear effects. In addition, you and any allies within 5 squares of you gain a +1 bonus to saving throws.",
+    "expected": {
+      "radius": 5,
+      "owner": true,
+      "applies": "save",
+      "value": 1,
+      "type": "untyped"
+    }
+  },
+  {
+    "id": "ID_FMP_CLASS_FEATURE_493",
+    "sourceHash": "41c0ad1bbe4f6a528420d06bbcf67c2d8b1f7876c209f83ec3c2134fb0e07dbd",
+    "name": "Honor and Glory",
+    "text": "Allies gain a +2 power bonus to attack rolls while adjacent to you.",
+    "expected": {
+      "radius": 1,
+      "owner": false,
+      "applies": "attack",
+      "value": 2,
+      "type": "power"
+    }
+  }
+]

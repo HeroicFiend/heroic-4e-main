@@ -1,0 +1,61 @@
+{
+  "description": "Level 3 Fighter of a HOMEBREW race (Dragon Touched, after a user's pack) with a homebrew racial trait, a homebrew class feature, a homebrew feat and a homebrew power granted by a trait — every one a homebrew:pack:entry element carrying the same rule nodes the client's homebrewEntryToBundle produces, evaluated through the official path (Update 1 S11, E10). Locks: +2 Str/+2 Cha and speed 6 from the race, +1 Fort from the trait and +1 from the class feature, +1 Ref (feat) with light armor untyped, the granted power and every homebrew name in grantedNames.",
+  "level": 3,
+  "raceId": "homebrew:samplepack:dragon-touched",
+  "classId": "ID_FMP_CLASS_3",
+  "choiceBundleIds": ["homebrew:samplepack:draconic-fury"],
+  "featIds": ["homebrew:samplepack:scale-hide"],
+  "abilities": { "Str": 16, "Con": 14, "Dex": 10, "Int": 10, "Wis": 12, "Cha": 12 },
+  "inlineBundles": [
+    {
+      "internalId": "homebrew:samplepack:dragon-touched",
+      "name": "Dragon Touched",
+      "elementType": "Race",
+      "rules": [
+        { "tag": "statadd", "attrs": { "name": "Strength", "value": "+2" } },
+        { "tag": "statadd", "attrs": { "name": "Charisma", "value": "+2" } },
+        { "tag": "statadd", "attrs": { "name": "Speed", "value": "+6" } },
+        { "tag": "textstring", "attrs": { "name": "Size", "value": "Medium" } },
+        { "tag": "grant", "attrs": { "name": "ID_INTERNAL_SIZE_MEDIUM", "type": "Size" } },
+        { "tag": "grant", "attrs": { "name": "homebrew:samplepack:dragon-touched#trait0", "type": "Racial Trait" } },
+        { "tag": "grant", "attrs": { "name": "homebrew:samplepack:dragon-touched#trait1", "type": "Racial Trait" } }
+      ],
+      "specifics": { "Racial Traits": "Draconic Resilience: You gain a +1 bonus to Fortitude.\nDragon Breath: You gain the dragon breath power.", "_Homebrew Pack": "Sample Pack" }
+    },
+    {
+      "internalId": "homebrew:samplepack:dragon-touched#trait0",
+      "name": "Draconic Resilience",
+      "elementType": "Racial Trait",
+      "rules": [ { "tag": "statadd", "attrs": { "name": "Fortitude Defense", "value": "+1" } } ],
+      "specifics": { "Description": "You gain a +1 bonus to Fortitude.", "_Homebrew Pack": "Sample Pack" }
+    },
+    {
+      "internalId": "homebrew:samplepack:dragon-touched#trait1",
+      "name": "Dragon Breath",
+      "elementType": "Racial Trait",
+      "rules": [ { "tag": "grant", "attrs": { "name": "homebrew:samplepack:dragon-breath", "type": "Power" } } ],
+      "specifics": { "Description": "You gain the dragon breath power.", "_Homebrew Pack": "Sample Pack" }
+    },
+    {
+      "internalId": "homebrew:samplepack:dragon-breath",
+      "name": "Dragon Breath (Homebrew)",
+      "elementType": "Power",
+      "rules": [],
+      "specifics": { "Power Usage": "Encounter", "Action Type": "Minor Action", "Attack Type": "Close blast 3", "Target": "Each creature in blast", "Attack": "Strength + 2 vs. Reflex", "Hit": "1d6 + Constitution modifier fire damage.", "_Homebrew Pack": "Sample Pack" }
+    },
+    {
+      "internalId": "homebrew:samplepack:draconic-fury",
+      "name": "Draconic Fury",
+      "elementType": "Class Feature",
+      "rules": [ { "tag": "statadd", "attrs": { "name": "Fortitude Defense", "value": "+1" } } ],
+      "specifics": { "Description": "You gain a +1 bonus to Fortitude while bloodied or not.", "_Homebrew Pack": "Sample Pack" }
+    },
+    {
+      "internalId": "homebrew:samplepack:scale-hide",
+      "name": "Scale Hide",
+      "elementType": "Feat",
+      "rules": [ { "tag": "statadd", "attrs": { "name": "Reflex Defense", "value": "+1", "type": "Feat" } } ],
+      "specifics": { "Prerequisite": "Dragon Touched", "Benefit": "You gain a +1 feat bonus to Reflex.", "_Homebrew Pack": "Sample Pack" }
+    }
+  ]
+}

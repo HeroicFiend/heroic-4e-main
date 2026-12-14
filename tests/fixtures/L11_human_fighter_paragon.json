@@ -1,0 +1,9 @@
+{
+  "description": "Level 11 Human Fighter — first paragon-tier corpus entry. Locks tier math the heroic-heavy corpus never touched: half-level 5, paragon feat/power slots, and the paragon-path pending selection must surface.",
+  "level": 11,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_3",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

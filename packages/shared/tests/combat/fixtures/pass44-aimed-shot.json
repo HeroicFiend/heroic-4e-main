@@ -1,0 +1,92 @@
+{
+  "source": {
+    "id": "ID_CDJ_POWER_13585",
+    "sourceHash": "0be34e0c8429caba7aa2ed6b8bf79eed6b56d6fbadd2534d734f4f1f27f0b06a",
+    "source": {
+      "id": "de7363bf-0d2b-4ed1-9f8c-e240eecc40f6",
+      "name": "Aimed Shot (Archery Mastery)",
+      "tier": "heroic",
+      "level": 1,
+      "fields": {
+        "Class": "ID_FMP_CLASS_5",
+        "Level": "1",
+        "Effect": "You make a ranged basic attack with a weapon, ignoring the penalty to attack rolls imposed by partial cover and partial concealment. In addition, the penalty to attack rolls imposed by superior cover and total concealment is no worse than -2 for this attack.",
+        "Display": "Ranger Attack",
+        "Keywords": "Martial",
+        "Power Type": "Attack",
+        "Action Type": "Standard Action",
+        "Attack Type": "Personal",
+        "Power Usage": "At-Will"
+      },
+      "flavor": "Your mastery of the bow allows you to disregard cover, concealment, or other hindrance.",
+      "rarity": null,
+      "prereqs": "Aimed Shot Mastery class feature",
+      "category": "power",
+      "keywords": [
+        "Martial"
+      ],
+      "goldCost": null,
+      "itemSlot": null,
+      "className": "Ranger",
+      "createdAt": "2026-03-25T15:07:23.910849+00:00",
+      "groupRole": null,
+      "powerType": "Attack",
+      "rulesText": null,
+      "updatedAt": "2026-08-20T17:32:01.93193+00:00",
+      "actionType": "Standard Action",
+      "attackType": "Personal",
+      "combatRole": null,
+      "description": "Your focus and training allow you to draw a bead on your target despite cover, fog, and other impediments. Your mind clears, your foe comes into focus, and you unleash a shot.",
+      "internalId": "ID_CDJ_POWER_13585",
+      "isHomebrew": false,
+      "powerUsage": "At-Will",
+      "searchText": "Aimed Shot (Archery Mastery) Player Essentials: Heroes of the Forgotten Kingdoms Class ID_FMP_CLASS_5 Level 1 Effect You make a ranged basic attack with a weapon, ignoring the penalty to attack rolls imposed by partial cover and partial concealment. In addition, the penalty to attack rolls imposed by superior cover and total concealment is no worse than -2 for this attack. Display Ranger Attack Keywords Martial Power Type Attack Action Type Standard Action Attack Type Personal Power Usage At-Will Your focus and training allow you to draw a bead on your target despite cover, fog, and other impediments. Your mind clears, your foe comes into focus, and you unleash a shot.",
+      "sourceBook": "Player Essentials: Heroes of the Forgotten Kingdoms",
+      "displayText": "Ranger Attack",
+      "creatureSize": null,
+      "creatureType": null,
+      "printPrereqs": "Aimed Shot Mastery class feature",
+      "sourceSystem": "cb_xml",
+      "lastImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "sourceBookId": "01d3accc-b957-4bbe-8917-8886e6716c6b",
+      "creatureOrigin": null,
+      "firstImportId": "f52b000a-9b30-4c23-a3e5-d04e33b13914",
+      "homebrewSource": null,
+      "magicItemType": null,
+      "attackTypeBase": "Personal",
+      "shortDescription": null,
+      "attackTypeDetail": "Personal"
+    }
+  },
+  "oracle": {
+    "reason": "Effect explicitly ignores partial cover/concealment and caps superior cover/total concealment at -2 for this wrapped ranged basic weapon attack only. The wrapper is at-will and costs a standard action, including on miss.",
+    "assumptions": "Synthetic level-1 Dexterity 18 archer; longbow proficiency +2, basic bonus +6; enemy AC 14 and 100 HP. Target square (7,2) carries exactly one geometry flag. No conditions, modifiers, or pre-run state mutation.",
+    "cases": [
+      {
+        "geometry": "none",
+        "ordinaryPenalty": 0,
+        "wrappedPenalty": 0
+      },
+      {
+        "geometry": "cover",
+        "ordinaryPenalty": -2,
+        "wrappedPenalty": 0
+      },
+      {
+        "geometry": "superiorCover",
+        "ordinaryPenalty": -5,
+        "wrappedPenalty": -2
+      },
+      {
+        "geometry": "concealment",
+        "ordinaryPenalty": -2,
+        "wrappedPenalty": 0
+      },
+      {
+        "geometry": "totalConcealment",
+        "ordinaryPenalty": -5,
+        "wrappedPenalty": -2
+      }
+    ]
+  }
+}

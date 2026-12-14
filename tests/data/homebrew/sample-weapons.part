@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  0.8.349 test pack (p3tmNC7vh9SnjbH2VKCO): our own made-up weapons pack, v1.1, written in CBLoader's own grammar
+  with the same shapes as a user's report. Quillwood Longbow is a type="Weapon" element (a mundane base weapon, no
+  Magic Item Type); Stormstring is a magic weapon template (Magic Item Type Weapon, prose Enhancement).
+-->
+<D20Rules game-system="D&amp;D4E">
+  <RulesElement name="Quillwood Longbow" type="Weapon" internal-id="ID_TEST_SAMPLE_WEAPON_QUILLWOOD" source="Sample Weapons">
+    <Category> ID_INTERNAL_CATEGORY_TWO-HANDS,ID_FMP_WEAPON_GROUP_32,ID_INTERNAL_CATEGORY_TWO-HANDED,ID_INTERNAL_CATEGORY_SELECTABLE </Category>
+    <specific name="Weight"> 3 </specific>
+    <specific name="Gold"> 30 </specific>
+    <specific name="Range"> 20/40 </specific>
+    <specific name="Damage"> 1d10 </specific>
+    <specific name="Proficiency Bonus"> 2 </specific>
+    <specific name="Weapon Category"> Military Ranged </specific>
+    <specific name="Hands Required"> Two-Handed </specific>
+    <specific name="Item Slot"> Two-Hands </specific>
+    <specific name="Group"> Bow </specific>
+    <specific name="Properties"> Load Free, Small </specific>
+    A light longbow cut short for a smaller archer.
+  </RulesElement>
+  <RulesElement name="Stormstring +2" type="Magic Item" internal-id="ID_TEST_SAMPLE_MAGIC_ITEM_STORMSTRING_2" source="Sample Weapons">
+    <Category> ID_INTERNAL_CATEGORY_WEAPON </Category>
+    <specific name="Magic Item Type"> Weapon </specific>
+    <specific name="Level"> 7 </specific>
+    <specific name="Gold"> 2600 </specific>
+    <specific name="Weapon"> Bow </specific>
+    <specific name="Enhancement"> +2 attack rolls and damage rolls </specific>
+    <specific name="Critical"> +2d6 thunder damage per plus </specific>
+    <specific name="Rarity"> Uncommon </specific>
+    A bowstring that hums like a coming storm.
+  </RulesElement>
+</D20Rules>

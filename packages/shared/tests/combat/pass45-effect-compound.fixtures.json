@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ID_FMP_POWER_11612",
+    "sourceHash": "53ede475a995aad137f7d385844286e1ef3f645ad6897216ad5270dab79136ee",
+    "name": "Martial Excitation",
+    "fields": {
+      "Hit": "2[W] + Strength modifier damage, and you can shift a number of squares equal to one-half your speed.",
+      "Class": "ID_FMP_CLASS_8",
+      "Level": "7",
+      "Attack": "Strength vs. AC",
+      "Effect": "Until the start of your next turn, whenever an ally that can see you spends an action point, he or she can shift up to one-half his or her speed as a free action before or after the extra action.",
+      "Target": "One creature",
+      "Display": "Warlord Attack 7",
+      "Keywords": "Martial, Weapon",
+      "Power Type": "Attack",
+      "Action Type": "Standard action",
+      "Attack Type": "Melee or Ranged weapon",
+      "Power Usage": "Encounter"
+    }
+  },
+  {
+    "id": "ID_FMP_POWER_11782",
+    "sourceHash": "6ba085f0688cfeddd5548231ffd7a4f051ff84c6a7179f531b22d668c9b994e8",
+    "name": "Delaying Strike",
+    "fields": {
+      "Hit": "2[W] + ability modifier damage, and the target is slowed until the end of your next turn.\rIncrease damage to 3[W] + ability modifier at 13th level.\rIncrease damage to 4[W] + ability modifier at 23rd level.",
+      "Class": "ID_FMP_THEME_643",
+      "Level": "3",
+      "Attack": "Primary ability vs. AC",
+      "Effect": "Either you shift your speed, or each ally within 2 squares of you can shift one-half his or her speed as a free action.",
+      "Target": "One creature",
+      "Display": "Dune Trader Attack 3",
+      "Keywords": "Martial, Weapon",
+      "Power Type": "Attack",
+      "Action Type": "Standard Action",
+      "Attack Type": "Melee or Ranged weapon",
+      "Power Usage": "Encounter"
+    }
+  }
+]

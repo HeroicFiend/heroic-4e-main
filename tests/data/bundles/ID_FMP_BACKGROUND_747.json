@@ -1,0 +1,37 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_BACKGROUND_747",
+   "name": "Shifter - Baldur's Gate",
+   "elementType": "Background",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_BACKGROUND_ASSOCIATION_HISTORY",
+      "type": "Background Association"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_BACKGROUND_ASSOCIATION_ELVEN",
+      "type": "Background Association"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_ASSOCIATION_ELVEN",
+   "name": "Elven",
+   "elementType": "Background Association",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_ASSOCIATION_HISTORY",
+   "name": "History",
+   "elementType": "Background Association",
+   "rules": []
+  }
+ ]
+}

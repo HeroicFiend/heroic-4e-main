@@ -1,0 +1,40 @@
+{
+  "pinnedBy": "0.8.331 (2026-10-03, the maintainer's OK) — re-pinned to the release run after three review fix rounds: features 65.8/45.6 → 64.9/44.8, items 29.1/26.2 → 28.4/25.6, feats 47.8/33.7 → 46.8/32.8 because wrong automation now notes instead of firing — 42 \"When you attack …\" feature heads and ~206 item powers had read the owner's own attack as an enemy attacking the owner (Holy Symbol Expertise, Wolfjaw Blows, Goad of Blood, Ardent Vow…), 14 \"spend an action point to <attack>\" features whose purpose the filters cannot carry, 16 builder-claimed conditional save bonuses that applied nowhere, inert save/speed/initiative switches nobody flipped (126/26/13 sentences), and \"you attack\" / implement own-item scoping on items; powers rose 45.9 → 46.0. Before: 0.8.330 (2026-10-02) 48.6 / 40.6.",
+  "command": "node scripts/audit-coverage.mjs --gate --no-homebrew",
+  "accountedPct": 48.2,
+  "automatedPct": 40.2,
+  "silent": 0,
+  "corpora": {
+    "powers": {
+      "accountedPct": 47.5,
+      "automatedPct": 46.0
+    },
+    "features": {
+      "accountedPct": 64.9,
+      "automatedPct": 44.8
+    },
+    "items": {
+      "accountedPct": 28.4,
+      "automatedPct": 25.6
+    },
+    "feats": {
+      "accountedPct": 46.8,
+      "automatedPct": 32.8
+    }
+  },
+  "floors": {
+    "automatedPct": 99,
+    "enforced": false,
+    "note": "Phase 8 (S8b): the plan's floor; printed on every gate run, enforced when Phase 8 closes and the maintainer flips enforced"
+  },
+  "seated": {
+    "pinnedBy": "S13a — the seated-sheet audit (2026-09-06)",
+    "command": "node scripts/audit-coverage.mjs --seated",
+    "automatedPct": 51.1,
+    "accountedPct": 76.9,
+    "sheets": 45,
+    "lines": 2282,
+    "days": 30,
+    "generatedAt": "2026-09-06T17:00:48.514Z"
+  }
+}

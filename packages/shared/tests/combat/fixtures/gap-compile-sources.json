@@ -1,0 +1,664 @@
+{
+ "fetchedAt": "2026-09-11T15:33:32.887Z",
+ "via": "local-data/production-20260908/snapshot (retained production snapshot; cross-checked against http://127.0.0.1:3015/api/builder/entry-details)",
+ "entries": {
+  "ID_FMP_POWER_1427": {
+   "id": "ID_FMP_POWER_1427",
+   "sourceHash": "1aa534e5e5bd00cd8481c39024c1a1c6eb4b617448a960b7a4e50c9120c6366f",
+   "source": {
+    "id": "f568a0b4-b750-4768-81a7-dcc68cd786a2",
+    "internalId": "ID_FMP_POWER_1427",
+    "name": "Covering Attack",
+    "level": 1,
+    "className": "Fighter",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "2[W] + Strength modifier damage, and an ally of yours adjacent to the target can shift up to 2 squares as a free action.",
+     "Class": "ID_FMP_CLASS_3",
+     "Level": "1",
+     "Attack": "Strength vs. AC",
+     "Target": "One creature",
+     "Display": "Fighter Attack 1",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard Action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "Encounter"
+    }
+   }
+  },
+  "ID_FMP_POWER_10599": {
+   "id": "ID_FMP_POWER_10599",
+   "sourceHash": "75b05987e84af264f6bc44fa579b1bb338cc47db64e0e8d5ba1aba0ed1d11d75",
+   "source": {
+    "id": "e158e843-5ea9-45f2-9bec-f7ffbdada5db",
+    "internalId": "ID_FMP_POWER_10599",
+    "name": "Commanding Confrontation",
+    "level": 1,
+    "className": "Ranger",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Daily",
+    "fields": {
+     "Hit": "3[W] + Dexterity modifier damage.",
+     "Miss": "Half damage.",
+     "Class": "ID_FMP_CLASS_5",
+     "Level": "1",
+     "Attack": "Dexterity vs. AC",
+     "Effect": "Until the target is no longer your quarry, your melee attacks against it deal extra damage equal to 2 + your Wisdom modifier.",
+     "Target": "One creature designated as your quarry",
+     "Display": "Ranger Attack 1",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Ranged weapon",
+     "Power Usage": "Daily"
+    }
+   }
+  },
+  "ID_FMP_POWER_7448": {
+   "id": "ID_FMP_POWER_7448",
+   "sourceHash": "2516a83be2cea197cbc0dff8aa91c3e076ef7ea1cb15ee19a8f5931c83840f58",
+   "source": {
+    "id": "d5601f1d-fce1-4e5d-a4dd-b7a86470d442",
+    "internalId": "ID_FMP_POWER_7448",
+    "name": "Centered Flurry of Blows",
+    "level": null,
+    "className": "Monk",
+    "keywords": [
+     "Psionic"
+    ],
+    "powerUsage": "At-Will",
+    "fields": {
+     "Class": "ID_FMP_CLASS_362",
+     "Effect": "The target takes damage equal to 2 + your Wisdom modifier, and you slide it 1 square to a square adjacent to you, or 1 square in any direction if the target wasn't targeted by the triggering attack.",
+     "Target": "One creature\rLevel 11: One or two creatures\rLevel 21: Each enemy adjacent to you",
+     "Display": "Monk Feature",
+     "Special": "You can use this power only once per round.",
+     "Trigger": "You hit with an attack during your turn",
+     "Keywords": "Psionic",
+     "Power Type": "Feature",
+     "Action Type": "No Action",
+     "Attack Type": "Melee 1",
+     "Power Usage": "At-Will"
+    }
+   }
+  },
+  "ID_FMP_POWER_8286": {
+   "id": "ID_FMP_POWER_8286",
+   "sourceHash": "09933fc1dd8ed0ad1d06d9dd060402a3cfaf7732acb55daeeeaa30f8fe7f96cc",
+   "source": {
+    "id": "a7aac1bd-cd61-43f5-8494-18d71d8d18a9",
+    "internalId": "ID_FMP_POWER_8286",
+    "name": "Astral Seal",
+    "level": 1,
+    "className": "Cleric",
+    "keywords": [
+     "Divine",
+     "Healing",
+     "Implement"
+    ],
+    "powerUsage": "At-Will",
+    "fields": {
+     "Hit": "Until the end of your next turn, the target takes a –2 penalty to all defenses. The next ally who hits it before the end of your next turn regains hit points equal to 2 + your Charisma modifier.",
+     "Class": "ID_FMP_CLASS_2",
+     "Level": "1",
+     "Attack": "Wisdom +2 vs. Reflex",
+     "Target": "One creature",
+     "Display": "Cleric Attack 1",
+     "Keywords": "Divine, Healing, Implement",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Ranged 5",
+     "Power Usage": "At-Will"
+    }
+   }
+  },
+  "ID_FMP_POWER_464": {
+   "id": "ID_FMP_POWER_464",
+   "sourceHash": "3409f76a846dcfdecc64a4cbce012ac4c1c65ab0ed772db8d97e94f8a5683a6e",
+   "source": {
+    "id": "42e9befb-27c6-4c2d-9e5e-b7247fc67b2a",
+    "internalId": "ID_FMP_POWER_464",
+    "name": "Acid Arrow",
+    "level": 1,
+    "className": "Wizard",
+    "keywords": [
+     "Acid",
+     "Arcane",
+     "Evocation",
+     "Implement"
+    ],
+    "powerUsage": "Daily",
+    "fields": {
+     "Hit": "2d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends).",
+     " Hit": "1d8 + Intelligence modifier acid damage, and ongoing 5 acid damage (save ends).",
+     "Miss": "Half damage, and ongoing 2 acid damage to primary target (save ends).",
+     "Class": "ID_FMP_CLASS_9",
+     "Level": "1",
+     "Attack": "Intelligence vs. Reflex",
+     "Effect": "Make a secondary attack.",
+     "Display": "Wizard Attack 1",
+     "Keywords": "Acid, Arcane, Evocation, Implement",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Ranged 20",
+     "Power Usage": "Daily",
+     "Primary Target": "One creature",
+     " Secondary Attack": "Intelligence vs. Reflex",
+     " Secondary Target": "Each enemy other than the primary target",
+     " Secondary Attack Type": "Area burst 1 centered on the primary target"
+    }
+   }
+  },
+  "ID_FMP_POWER_3340": {
+   "id": "ID_FMP_POWER_3340",
+   "sourceHash": "a81a94db02a7fbc9f6cd3c748adcbe8052184d6941c3b16848037da25b1083b3",
+   "source": {
+    "id": "33550e5b-806c-45c7-a99f-bcbb284d2737",
+    "internalId": "ID_FMP_POWER_3340",
+    "name": "Deep Freeze",
+    "level": 5,
+    "className": "Swordmage",
+    "keywords": [
+     "Arcane",
+     "Cold",
+     "Weapon"
+    ],
+    "powerUsage": "Daily",
+    "fields": {
+     "Hit": "2[W] + Intelligence modifier damage.",
+     "Class": "ID_FMP_CLASS_53",
+     "Level": "5",
+     "Attack": "Intelligence vs. Fortitude",
+     "Effect": "until the end of the encounter, any enemy takes 1d10 cold damage when it moves adjacent to or starts its turn adjacent to the target.",
+     "Target": "One creature",
+     "Display": "Swordmage Attack 5",
+     "Keywords": "Arcane, Cold, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "Daily"
+    }
+   }
+  },
+  "ID_FMP_FEAT_3152": {
+   "id": "ID_FMP_FEAT_3152",
+   "sourceHash": "b557ae1c69453ce89ba0552fb3ef32dbe12fb033ae60b89be6561dfcd193e751",
+   "source": {
+    "id": "6b132f84-2de2-4854-bdb7-a740b9c7d5e5",
+    "internalId": "ID_FMP_FEAT_3152",
+    "name": "Superior Fortitude",
+    "level": null,
+    "className": null,
+    "keywords": [],
+    "powerUsage": null,
+    "fields": {
+     "Tier": "Heroic",
+     "Short Description": "+2/+3/+4 (by tier) to Fortitude; resist 3/6/9 (by tier) to ongoing damage"
+    },
+    "description": "You gain a +2 feat bonus to Fortitude. This bonus increases to +3 at 11th level and +4 at 21st level.\r\tYou also gain resist 3 to ongoing damage. This resistance increases to 6 at 11th level and 9 at 21st level.",
+    "rules": [
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude",
+       "value": "+2"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude",
+       "value": "+1",
+       "requires": "Paragon Tier"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude",
+       "value": "+1",
+       "requires": "Epic Tier"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Fortitude Defense",
+       "type": "Feat",
+       "value": "+Superior Fortitude"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude Resist",
+       "value": "+3"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude Resist",
+       "value": "+3",
+       "requires": "Paragon Tier"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "Superior Fortitude Resist",
+       "value": "+3",
+       "requires": "Epic Tier"
+      }
+     },
+     {
+      "tag": "statadd",
+      "attrs": {
+       "name": "resist:ongoing",
+       "type": "resist",
+       "value": "+Superior Fortitude Resist"
+      }
+     }
+    ]
+   }
+  },
+  "ID_FMP_POWER_917": {
+   "id": "ID_FMP_POWER_917",
+   "sourceHash": "5347df49a8d6e32000ab0c1ebefe59b61e140e3b059e0b3de196e6311b6f1346",
+   "source": {
+    "id": "208821f2-425d-44f1-ab55-ca548694fbda",
+    "internalId": "ID_FMP_POWER_917",
+    "name": "Careful Attack",
+    "level": 1,
+    "className": "Ranger",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "At-Will",
+    "fields": {
+     "Hit": "1[W] + Strength modifier damage (melee) or 1[W] + Dexterity modifier damage (ranged).\rIncrease damage to 2[W] + Strength modifier damage (melee) or 2[W] + Dexterity modifier damage (ranged) at 21st level.",
+     "Class": "ID_FMP_CLASS_5",
+     "Level": "1",
+     "Attack": "Strength + 2 vs. AC (melee) or Dexterity + 2 vs. AC (ranged).",
+     "Target": "One creature",
+     "Display": "Ranger Attack 1",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee or Ranged weapon",
+     "Power Usage": "At-Will",
+     "Requirement": "You must be wielding two melee weapons or a ranged weapon."
+    }
+   }
+  },
+  "ID_FMP_POWER_4389": {
+   "id": "ID_FMP_POWER_4389",
+   "sourceHash": "48ee5e3b724286cd98fae3ab65d99eb9364e73a2c14f5606b18d584850d557dc",
+   "source": {
+    "id": "4dbaf328-d85e-461e-b566-a0321ab3478d",
+    "internalId": "ID_FMP_POWER_4389",
+    "name": "Thwarting Shot",
+    "level": 3,
+    "className": "Ranger",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "1[W] + Dexterity modifier damage, and the target is slowed and takes a –2 penalty to attack rolls until the end of your next turn.",
+     "Class": "ID_FMP_CLASS_5",
+     "Level": "3",
+     "Attack": "Dexterity vs. Fortitude",
+     "Target": "One creature",
+     "Display": "Ranger Attack 3",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Ranged weapon",
+     "Power Usage": "Encounter"
+    }
+   }
+  },
+  "ID_FMP_POWER_1448": {
+   "id": "ID_FMP_POWER_1448",
+   "sourceHash": "79a608406237a99d902e340c872af9811e42d47ff564f2f09c55b66f55326ad3",
+   "source": {
+    "id": "f711e53b-f72d-407e-bef4-f17838b72a78",
+    "internalId": "ID_FMP_POWER_1448",
+    "name": "Dragon Breath",
+    "level": null,
+    "className": "Dragonborn Racial",
+    "keywords": [],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "1d6 + Constitution modifier damage.\rIncrease to +4 bonus and 2d6 + Constitution modifier damage at 11th level, and to +6 bonus and 3d6 + Constitution modifier damage at 21st level.",
+     "Class": "ID_FMP_RACE_1",
+     "Attack": "Strength +2 vs. Reflex, Constitution +2 vs. Reflex, or Dexterity +2 vs. Reflex",
+     "Display": "Dragonborn Racial Attack",
+     "Special": "When you create your character, choose Strength, Constitution, or Dexterity as the ability score you use when making attack rolls with this power. You also choose the power's damage type: acid, cold, fire, lightning, or poison. These two choices remain throughout your character's life and do not change the power's other effects.",
+     "Targets": "All creatures in area.",
+     "Power Type": "Attack",
+     "Action Type": "Minor Action",
+     "Attack Type": "Close blast 3",
+     "Power Usage": "Encounter"
+    },
+    "rules": [
+     {
+      "tag": "select",
+      "attrs": {
+       "type": "Racial Trait",
+       "number": "1",
+       "Category": "Dragon Breath,Ability Choice"
+      }
+     },
+     {
+      "tag": "select",
+      "attrs": {
+       "type": "Racial Trait",
+       "number": "1",
+       "Category": "Dragon Breath,Element Choice"
+      }
+     }
+    ]
+   }
+  },
+  "ID_INTERNAL_RACIAL_TRAIT_DRAGON_BREATH_FIRE": {
+   "id": "ID_INTERNAL_RACIAL_TRAIT_DRAGON_BREATH_FIRE",
+   "sourceHash": "c4b8cf3cb3690b20840573f4937a1cb282758fc77f8d79e2008eea42431eecd0",
+   "source": {
+    "id": "5c03c544-472e-4fff-8866-9f94497131c5",
+    "internalId": "ID_INTERNAL_RACIAL_TRAIT_DRAGON_BREATH_FIRE",
+    "name": "Dragon Breath Fire",
+    "level": null,
+    "className": null,
+    "keywords": [],
+    "powerUsage": null,
+    "fields": {
+     "Short Description": "Dragon breath deals fire damage"
+    },
+    "description": "Your Dragon Breath power deals fire damage.",
+    "rules": [
+     {
+      "tag": "modify",
+      "attrs": {
+       "name": "Dragon Breath",
+       "type": "Power",
+       "Field": "Keywords",
+       "list-addition": "Fire"
+      }
+     }
+    ]
+   }
+  },
+  "ID_FMP_POWER_992": {
+   "id": "ID_FMP_POWER_992",
+   "sourceHash": "3c8d37a0638515298b5f891a8ca0686aa510e34c9bccf477e674c1c2a66fa99e",
+   "source": {
+    "id": "2511b109-7542-41a3-8205-b2231b6d11b0",
+    "internalId": "ID_FMP_POWER_992",
+    "name": "Cleave",
+    "level": 1,
+    "className": "Fighter",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "At-Will",
+    "fields": {
+     "Hit": "1[W] + Strength modifier damage, and an enemy adjacent to you other than the target takes damage equal to your Strength modifier.\rLevel 21: 2[W] + Strength modifier damage.",
+     "Class": "ID_FMP_CLASS_3",
+     "Level": "1",
+     "Attack": "Strength vs. AC",
+     "Display": "Fighter Attack 1",
+     "Targets": "One creature",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard Action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "At-Will"
+    }
+   }
+  },
+  "ID_FMP_POWER_87": {
+   "id": "ID_FMP_POWER_87",
+   "sourceHash": "44dad5f6c2b1e0dd6542171427f2da3a66e49006dc94d4ff44ee41b2c0a10327",
+   "source": {
+    "id": "4b6ce218-94be-4509-b83b-26e3397091e0",
+    "internalId": "ID_FMP_POWER_87",
+    "name": "Twin Strike",
+    "level": 1,
+    "className": "Ranger",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "At-Will",
+    "fields": {
+     "Hit": "1[W] damage per attack.\rIncrease damage to 2[W] at 21st level.",
+     "Class": "ID_FMP_CLASS_5",
+     "Level": "1",
+     "Attack": "Strength vs. AC (melee; main weapon and off-hand weapon) or Dexterity vs. AC (ranged), two attacks",
+     "Display": "Ranger Attack 1",
+     "Targets": "One or two creatures",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee or Ranged weapon",
+     "Power Usage": "At-Will",
+     "Requirement": "You must be wielding two melee weapons or a ranged weapon."
+    }
+   }
+  },
+  "ID_FMP_POWER_2688": {
+   "id": "ID_FMP_POWER_2688",
+   "sourceHash": "ab966ef7d667377233c019def0b206b7c8339cc247aafdd8f659e5ded39dac08",
+   "source": {
+    "id": "1c48093a-5a13-4226-ae1d-c4fa4ddafe43",
+    "internalId": "ID_FMP_POWER_2688",
+    "name": "Cull the Herd",
+    "level": 1,
+    "className": "Druid",
+    "keywords": [
+     "Beast Form",
+     "Charm",
+     "Implement",
+     "Primal",
+     "Psychic"
+    ],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "2d8 + Wisdom modifier psychic damage, and you pull the target 3 squares.",
+     "Class": "ID_FMP_CLASS_126",
+     "Level": "1",
+     "Attack": "Wisdom vs. Will",
+     "Target": "One creature",
+     "Display": "Druid Attack 1",
+     "Keywords": "Beast Form, Charm, Implement, Primal, Psychic",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Ranged 5",
+     "Power Usage": "Encounter"
+    }
+   }
+  },
+  "ID_FMP_POWER_11105": {
+   "id": "eb9f2514-1fb8-4fcd-b802-b81cae00f08d",
+   "sourceHash": "64647bfadc088697f5114ac88a0c7266a445d007ada2fbe413f9171fa6e5aa7b",
+   "source": {
+    "id": "eb9f2514-1fb8-4fcd-b802-b81cae00f08d",
+    "internalId": "ID_FMP_POWER_11105",
+    "name": "Rewarding Strike",
+    "level": 7,
+    "className": null,
+    "keywords": [
+     "Augmentable",
+     "Healing",
+     "Psionic",
+     "Weapon"
+    ],
+    "powerUsage": null,
+    "fields": {
+     "Hit": "1[W] + Charisma modifier damage. The next ally who hits the target before the start of your next turn regains hit points equal to your Constitution modifier.",
+     "Class": "ID_FMP_CLASS_529",
+     "Level": "7",
+     "Attack": "Charisma vs. AC",
+     "Target": "One creature",
+     "Augment": "1, 2",
+     "Display": "Ardent Attack 7",
+     "Keywords": "Augmentable, Healing, Psionic, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "At-Will",
+     "Hit (Augment 1)": "1[W] + Charisma modifier damage. Allies who hit the target's Will before the start of your next turn can spend a healing surge.",
+     "Hit (Augment 2)": "2[W] + Charisma modifier damage. Allies who hit the target before the end of your next turn can spend a healing surge."
+    }
+   }
+  },
+  "ID_FMP_FEAT_3562": {
+   "id": "a6dff268-4cdf-4590-9884-8cec4f7041e7",
+   "sourceHash": "8a49fd2f01a4cf9d89cc238e21aa9679a612d23e98be95398a5b1577209fbd0c",
+   "source": {
+    "id": "a6dff268-4cdf-4590-9884-8cec4f7041e7",
+    "internalId": "ID_FMP_FEAT_3562",
+    "name": "Frozen Soul",
+    "level": null,
+    "className": null,
+    "keywords": [],
+    "powerUsage": null,
+    "fields": {
+     "Tier": "Heroic",
+     "Short Description": "Gain resist 5/10/15 (by tier) cold, and +1/+2/+3 (by tier) to Will"
+    },
+    "description": "You gain resist 5 cold and a +1 feat bonus to Will. The cold resistance increases to 10 at 11th level and 15 at 21st level. The bonus to Will increases to +2 at 11th level and +3 at 21st level."
+   }
+  },
+  "ID_FMP_FEAT_2547": {
+   "id": "cbba3b38-c052-49f7-8be4-b410d30d8d8c",
+   "sourceHash": "3163f81221653a0dcf80ff9007bc25ea81656719184029aebf9db7fadb8a2d14",
+   "source": {
+    "id": "cbba3b38-c052-49f7-8be4-b410d30d8d8c",
+    "internalId": "ID_FMP_FEAT_2547",
+    "name": "Resourceful Leader",
+    "level": null,
+    "className": null,
+    "keywords": [],
+    "powerUsage": null,
+    "fields": {
+     "Tier": "Heroic",
+     "type": "Multiclass Warlord",
+     "Short Description": "Warlord: skill training; ally you see gains +3/+5/+7 (by tier) to damage with AP attack that hits and 3/5/7 temp hps on miss"
+    },
+    "description": "You gain training in one skill from the warlord's class skills list.\rWhen an ally you can see spends an action point to make an attack, the ally gains a +3 bonus to damage rolls on a hit or gains 3 temporary hit points on a miss. This bonus increases to +5 at 11th level and +7 at 21st level. These temporary hit points increase to 5 at 11th level and 7 at 21st level."
+   }
+  },
+  "ID_FMP_POWER_1064": {
+   "id": "ID_FMP_POWER_1064",
+   "sourceHash": "dc2aeb86ab5e824fa860f2f746183f1a4f05af7108f0152aad8e69ce7e8f0830",
+   "source": {
+    "id": "81d6f210-b8c8-4ba8-9fb6-66b041bab471",
+    "internalId": "ID_FMP_POWER_1064",
+    "name": "Guarding Attack",
+    "level": 1,
+    "className": "Warlord",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "2[W] + Strength modifier damage. One ally adjacent to you or the target gains a +2 power bonus to AC against the target's attacks. The bonus lasts until the end of your next turn.",
+     "Class": "ID_FMP_CLASS_8",
+     "Level": "1",
+     "Attack": "Strength vs. AC",
+     "Target": "One creature",
+     "Display": "Warlord Attack 1",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard Action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "Encounter",
+     "_SkillPower": "",
+     "_Associated Feats": "",
+     " Inspiring Presence": "The bonus equals 1 + your Charisma modifier."
+    }
+   }
+  },
+  "ID_FMP_POWER_10119": {
+   "id": "ID_FMP_POWER_10119",
+   "sourceHash": "0464adcd820a047a1764ad41def50b6ed3f5962d88c8af98202b91a34fc1f1c6",
+   "source": {
+    "id": "50a51de7-bf4c-4014-9b48-cb78f63be43a",
+    "internalId": "ID_FMP_POWER_10119",
+    "name": "Coordinated Offensive",
+    "level": 1,
+    "className": "Warlord",
+    "keywords": [
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Encounter",
+    "fields": {
+     "Hit": "1[W] + Strength modifier damage, and one ally adjacent to you or to the target can shift 1 square as a free action.",
+     "Class": "ID_FMP_CLASS_8",
+     "Level": "1",
+     "Attack": "Strength vs. AC",
+     "Effect": "You slide one ally adjacent to you or to the target 1 square to a square adjacent to no enemies.",
+     "Target": "One creature",
+     "Display": "Warlord Attack 1",
+     " Special": "If you used inspiring word on this turn, you gain a +2 power bonus to the attack roll.",
+     "Keywords": "Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "Encounter",
+     "_SkillPower": "",
+     "_Associated Feats": ""
+    }
+   }
+  },
+  "ID_FMP_POWER_10507": {
+   "id": "ID_FMP_POWER_10507",
+   "sourceHash": "3b1f5bb328b93f1c1dfc6e5ab6d7fa722bfc6764ff54dd31366f88fce0f6cb33",
+   "source": {
+    "id": "a27818f2-6416-44ca-bf77-7c757cfd9ba2",
+    "internalId": "ID_FMP_POWER_10507",
+    "name": "Bone Crusher",
+    "level": 9,
+    "className": "Fighter",
+    "keywords": [
+     "Invigorating",
+     "Martial",
+     "Weapon"
+    ],
+    "powerUsage": "Daily",
+    "fields": {
+     "Hit": "3[W] + Strength modifier damage.",
+     "Class": "ID_FMP_CLASS_3",
+     "Level": "9",
+     "Attack": "Strength vs. AC",
+     "Effect": "The target gains vulnerable 10 to weapon attacks (save ends).",
+     "Target": "One creature",
+     "Display": "Fighter Attack 9",
+     "Keywords": "Invigorating, Martial, Weapon",
+     "Power Type": "Attack",
+     "Action Type": "Standard action",
+     "Attack Type": "Melee weapon",
+     "Power Usage": "Daily",
+     "_SkillPower": "",
+     "_Associated Feats": ""
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "sample-05",
+  "targetName": "Monster A",
+  "kind": "outcome",
+  "reason": "RECORD GAP, not an engine bug: the VTT resolves hits against `attackRoll.total + situational`, where `situational` carries combat advantage / flanking (+2), cover, concealment and the marked penalty — but the DM-private subdoc records only `bonus` (the power's parsed attack bonus). Here 10+4 = 14 vs AC 16 logged a hit, i.e. exactly the +2 the log threw away. Until CombatLogDmPrivate records the situational term (or the effective total), rolls resolved with CA/cover are unreplayable. See packages/client/src/pages/VttPage.vue resolveAgainstTargets (getSituational) vs the dmPrivate.attackRoll write in onApplyAttackDamage."
+ }
+]

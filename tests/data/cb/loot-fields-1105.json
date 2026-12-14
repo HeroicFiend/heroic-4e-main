@@ -1,0 +1,281 @@
+{
+ "note": "prod /api/builder/entry-details fields (strings) for the LootTally ids of three real Character Builder saves, recorded 2026-11-05 by lane E-EXPORT2",
+ "files": {
+  "Hunter_1.dnd4e": [
+   "ID_FMP_WEAPON_19",
+   "ID_FMP_WEAPON_72",
+   "ID_FMP_ARMOR_2",
+   "ID_FMP_GEAR_1",
+   "ID_FMP_GEAR_9",
+   "ID_FMP_GEAR_11",
+   "ID_FMP_GEAR_58",
+   "ID_FMP_GEAR_20",
+   "ID_FMP_WEAPON_3"
+  ],
+  "Dwrf_Axe.dnd4e": [
+   "ID_FMP_WEAPON_55",
+   "ID_FMP_ARMOR_4",
+   "ID_FMP_ARMOR_8"
+  ],
+  "ShadarKai_Wizard6.dnd4e": [
+   "ID_FMP_GEAR_33",
+   "ID_FMP_RITUAL_1",
+   "ID_FMP_RITUAL_195",
+   "ID_FMP_RITUAL_206",
+   "ID_FMP_RITUAL_32",
+   "ID_FMP_RITUAL_111",
+   "ID_FMP_RITUAL_225",
+   "ID_FMP_MAGIC_ITEM_149555.7",
+   "ID_FMP_ARMOR_1",
+   "ID_FMP_MAGIC_ITEM_611",
+   "ID_FMP_MAGIC_ITEM_9389",
+   "ID_FMP_GEAR_1",
+   "ID_FMP_GEAR_14",
+   "ID_FMP_SUPERIOR_IMPLEMENT_109",
+   "ID_FMP_MAGIC_ITEM_2977"
+  ]
+ },
+ "fields": {
+  "ID_FMP_WEAPON_19": {
+   "Gold": "15",
+   "Group": "Heavy Blade",
+   "Damage": "1d8",
+   "Weight": "4",
+   "Full Text": "Longsword\rMilitary one-handed melee weapon\rCost: 15 gp\rDamage: 1d8\rProficient: +3\rWeight: 4 lb.\r\rProperties: \rVersatile (Versatile weapons are one-handed, but you can use them two-handed. If you do, you deal an extra 1 point of damage when you roll damage for the weapon.\rA Small character such as a halfling must use a versatile weapon two-handed, and doesn't deal extra damage.).\r\rGroup: \rHeavy blade (Blades are balanced edged weapons. Heavy blades share some of the precision of light blades and some of the mass of axes. Heavy blades are used primarily for slashing cuts rather than stabs and thrusts.).",
+   "Item Slot": "One-hand",
+   "Properties": "Versatile",
+   "Hands Required": "One-Handed",
+   "Weapon Category": "Military Melee",
+   "Proficiency Bonus": "3"
+  },
+  "ID_FMP_WEAPON_72": {
+   "Gold": "30",
+   "Group": "Bow",
+   "Range": "25/50",
+   "Damage": "1d12",
+   "Weight": "5",
+   "Full Text": "Greatbow\rSuperior two-handed ranged weapon\rCost: 30 gp\rDamage: 1d12\rProficient: +2\rRange: 25/50\rWeight: 5 lb.\r\rThis massive, recurved bow stands as tall as a human when strung, and it fires arrows with greater power than a traditional longbow.\r\rProperties: \rLoad Free (Ranged weapons that loose projectiles, including bows, crossbows, and slings, take some time to load. When a weapon shows “load free” on the ranged weapons table, that means you draw and load ammunition as a free action, effectively part of the action used to attack with the weapon. Any weapon that has the load property requires two hands to load, even if you can use only one hand to attack with it. (The sling, for example, is a one-handed weapon, but you need a free hand to load it.) The crossbow is “load minor,” which means it requires a minor action to load a bolt into the weapon. If a power allows you to hit multiple targets, the additional load time is accounted for in the power.).\r\rGroup: \rBow (A bow is a shaft of strong, supple material with a string stretched between its two ends. It's a projectile weapon that you use to fire arrows. Bows take training to use effectively, and they can be extremely deadly in expert hands.).",
+   "Item Slot": "Two-Hands",
+   "Properties": "Load Free",
+   "Hands Required": "Two-Handed",
+   "Weapon Category": "Superior Ranged",
+   "Proficiency Bonus": "2"
+  },
+  "ID_FMP_ARMOR_2": {
+   "Gold": "25",
+   "Check": "-",
+   "Speed": "-",
+   "Weight": "15",
+   "Full Text": "Leather Armor\rDescription: Leather armor is sturdier than cloth armor. It protects vital areas with multiple layers of boiled-leather plates, while covering the limbs with supple leather that provides a small amount of protection.\rAC Bonus: +2\rWeight: 15 lb.\rCost: 25 gp.",
+   "Item Slot": "Body",
+   "Armor Type": "Light",
+   "Armor Bonus": "2",
+   "Armor Category": "Leather"
+  },
+  "ID_FMP_GEAR_1": {
+   "Gold": "15",
+   "count": "1",
+   "Weight": "33",
+   "Category": "Gear",
+   "Full Text": "Adventurer's Kit\rCategory: Gear\rPrice: 15 gp \rWeight: 33 lb\rDescription: This kit includes a backpack, a bedroll, flint and steel, a belt pouch, two sunrods, ten days' worth of trail rations, 50 feet of hempen rope, and a waterskin."
+  },
+  "ID_FMP_GEAR_9": {
+   "Gold": "1",
+   "count": "1",
+   "Weight": "10",
+   "Category": "Gear",
+   "Full Text": "Hempen Rope (50 ft.)\rCategory: Gear\rPrice: 1 gp \rWeight: 10 lb"
+  },
+  "ID_FMP_GEAR_11": {
+   "Gold": "1",
+   "count": "30",
+   "Weight": "3",
+   "Category": "Ammunition",
+   "Full Text": "Arrows (30)\rCategory: Ammunition\rPrice: 1 gp \rWeight: 3 lb\rDescription: Arrows come in a quiver that holds thirty arrows. Ammunition is  used up when you fire it from a projectile weapon."
+  },
+  "ID_FMP_GEAR_58": {
+   "count": "1",
+   "Copper": "4",
+   "Weight": ".1",
+   "Category": "Ammunition",
+   "Full Text": "Arrow\rCategory: Ammunition\rPrice: 4 cp\rWeight: .1 lb\rDescription: Arrows are used up when you fire them from a projectile weapon."
+  },
+  "ID_FMP_GEAR_20": {
+   "Gold": "2",
+   "count": "1",
+   "Weight": "11",
+   "Category": "Gear",
+   "Full Text": "Climber's Kit\rCategory: Gear\rPrice: 2 gp \rWeight: 11 lb\rDescription: This kit includes all the items grouped beneath its entry: a grappling hook, a small hammer, and ten pitons. When you use a climber's kit, you gain a +2 bonus to Athletics checks for climbing."
+  },
+  "ID_FMP_WEAPON_3": {
+   "Gold": "1",
+   "Group": "Light Blade",
+   "Range": "5/10",
+   "Damage": "1d4",
+   "Weight": "1",
+   "Full Text": "Dagger\rSimple one-handed melee weapon\rCost: 1 gp\rDamage: 1d4\rProficient: +3\rRange: 5/10\rWeight: 1 lb.\r\rProperties: \rLight Thrown (A basic attack with a light thrown weapon uses your Dexterity. Light thrown weapons don't deal as much damage as heavy thrown weapons, but some powers let you hurl several of them at once or in rapid succession.).\rOff-Hand (An off-hand weapon is light enough that you can hold it and attack effectively with it while holding a weapon in your main hand. You can't attack with both weapons in the same turn, unless you have a power that lets you do so, but you can attack with either weapon.).\r\rGroup: \rLight blade (Light blades reward accuracy as much as force. Pinpoint attacks, lunges, and agile defenses are the strong points of these weapons.).",
+   "Item Slot": "Off-hand",
+   "Properties": "Light Thrown, Off-hand",
+   "Hands Required": "One-Handed",
+   "Weapon Category": "Simple Melee",
+   "Proficiency Bonus": "3"
+  },
+  "ID_FMP_WEAPON_55": {
+   "Gold": "20",
+   "Group": "Hammer",
+   "Damage": "1d10",
+   "Weight": "6",
+   "Full Text": "Craghammer\rSuperior one-handed melee weapon\rCost: 20 gp\rDamage: 1d10\rProficient: +2\rRange: -\rWeight: 6 lb.\r\rThis dwarven hammer has a heavily weighted head, making it resemble a one-handed maul backed by a deadly spike.\r\rProperties: \rVersatile (Versatile weapons are one-handed, but you can use them two-handed. If you do, you deal an extra 1 point of damage when you roll damage for the weapon.\rA Small character such as a halfling must use a versatile weapon two-handed, and doesn't deal extra damage.).\rBrutal 2 (A brutal weapon's minimum damage is higher than that of a normal weapon. When rolling the weapon's damage, reroll any die that displays a value equal to or lower than the brutal value given for the weapon. Reroll the die until the value shown exceeds the weapon's brutal value, and then use the new value.).\r\rGroup: \rHammer (A hammer has a blunt, heavy head with one or more flat striking surfaces attached to a haft.).",
+   "Item Slot": "One-hand",
+   "Properties": "Versatile, Brutal",
+   "Hands Required": "One-Handed",
+   "Weapon Category": "Superior Melee",
+   "Proficiency Bonus": "2"
+  },
+  "ID_FMP_ARMOR_4": {
+   "Gold": "40",
+   "Check": "-1",
+   "Speed": "-1",
+   "Weight": "40",
+   "Full Text": "Chainmail\rDescription: Metal rings woven together into a shirt, leggings, and a hood make up a suit of chainmail. Chainmail grants good protection, but it's cumbersome, so it reduces your mobility and agility.\rAC Bonus: +6\rCheck: -1\rSpeed: -1\rWeight: 40 lb.\rCost: 40 gp.\rType: Chainmail\rMetal rings woven together into a shirt, leggings, and a hood make up a suit of chainmail. Chainmail grants good protection, but it's cumbersome, so it reduces your mobility and agility.",
+   "Item Slot": "Body",
+   "Armor Type": "Heavy",
+   "Armor Bonus": "6",
+   "Armor Category": "Chain"
+  },
+  "ID_FMP_ARMOR_8": {
+   "Gold": "10",
+   "Check": "-2",
+   "Speed": "-",
+   "Weight": "15",
+   "Full Text": "Heavy Shield\rDescription: While you're using a heavy shield, you can't use your shield hand for any other task, since you must use that hand to handle the shield.\rAC Bonus: +2\rCheck: -2\rWeight: 15 lb.\rCost: 10 gp.\rType: Heavy Shields\rWhen you use a heavy shield, you gain a greater bonus to your AC and Reflex defense, but you can't use your shield hand for any other task.",
+   "Item Slot": "Off-hand",
+   "Armor Type": "Shield",
+   "Shield Bonus": "2",
+   "Armor Category": "Heavy Shields"
+  },
+  "ID_FMP_GEAR_33": {
+   "Gold": "50",
+   "count": "1",
+   "Weight": "3",
+   "Category": "Gear",
+   "Full Text": "Spellbook\rCategory: Gear\rPrice: 50 gp \rWeight: 3 lb\rDescription: Wizards keep the spells they've learned in a spellbook."
+  },
+  "ID_FMP_RITUAL_1": {
+   "Time": "1 hour",
+   "type": "Ritual",
+   "Level": "1",
+   "Category": "Creation",
+   "Duration": "Permanent until consumed",
+   "Key Skill": "Arcana or Religion (no check)",
+   "Market Price": "75 gp",
+   "Component Cost": "Special"
+  },
+  "ID_FMP_RITUAL_195": {
+   "Time": "10 minutes",
+   "type": "Ritual",
+   "Level": "1",
+   "Category": "Exploration",
+   "Duration": "8 hours",
+   "Key Skill": "Nature",
+   "Market Price": "50 gp",
+   "Component Cost": "15 gp"
+  },
+  "ID_FMP_RITUAL_206": {
+   "Time": "10 minutes",
+   "type": "Ritual",
+   "Level": "1",
+   "Category": "Exploration",
+   "Duration": "8 hours",
+   "Key Skill": "Arcana (no check)",
+   "Market Price": "75 gp",
+   "Prerequisite": "Bard",
+   "Component Cost": "10 gp, plus a focus worth 5 gp"
+  },
+  "ID_FMP_RITUAL_32": {
+   "Time": "1 hour",
+   "type": "Ritual",
+   "Level": "4",
+   "Category": "Exploration",
+   "Duration": "24 hours",
+   "Key Skill": "Nature (no check)",
+   "Market Price": "175 gp",
+   "Component Cost": "35 gp"
+  },
+  "ID_FMP_RITUAL_111": {
+   "Time": "10 minutes",
+   "type": "Ritual",
+   "Level": "1",
+   "Category": "Exploration",
+   "Duration": "8 hours",
+   "Key Skill": "Arcana or Nature",
+   "Market Price": "50 gp",
+   "Component Cost": "10 gp"
+  },
+  "ID_FMP_RITUAL_225": {
+   "Time": "1 hour",
+   "type": "Ritual",
+   "Level": "5",
+   "Category": "Divination",
+   "Duration": "5 minutes",
+   "Key Skill": "Arcana",
+   "Market Price": "250 gp",
+   "Component Cost": "25 gp"
+  },
+  "ID_FMP_ARMOR_1": {
+   "Gold": "1",
+   "Check": "-",
+   "Speed": "-",
+   "Weight": "4",
+   "Full Text": "Cloth Armor (Basic Clothing)\rDescription: Jackets, mantles, woven robes, and padded vests don't, by themselves, provide any significant protection. However, you can imbue them with protective magic. Cloth armor doesn't slow you down or hinder your movement at all. All characters have proficiency with cloth armor.\rWeight: 4 lb.\rCost: 1 gp.\rType: Cloth\rJackets, mantles, woven robes, and padded vests don't, by themselves, provide any significant protection. However, you can imbue them with protective magic. Cloth armor doesn't slow you down or hinder your movement at all. All characters are proficient with cloth armor.",
+   "Item Slot": "Body",
+   "Armor Type": "Light",
+   "Armor Category": "Cloth"
+  },
+  "ID_FMP_MAGIC_ITEM_611": {
+   "Gold": "1800",
+   "Armor": "Any",
+   "Level": "6",
+   "Rarity": "Common",
+   "Enhancement": "+2 AC",
+   "Magic Item Type": "Armor"
+  },
+  "ID_FMP_MAGIC_ITEM_9389": {
+   "Gold": "1000",
+   "Level": "5",
+   "Power": "Power (Daily • Psychic): Immediate Reaction. Trigger: An enemy you can see hits or misses you using a power that has the charm, fear, or psychic keyword. Effect: The triggering enemy takes 10 psychic damage.",
+   "Rarity": "Uncommon",
+   "Property": "You make saving throws to end charm, fear, or psychic effects at the start of your turn. If you fail any of these saving throws, you do not make a saving throw to end that effect at the end of your turn.",
+   "Item Slot": "Neck",
+   "Enhancement": "+1 Fortitude, Reflex, and Will",
+   "Magic Item Type": "Neck Slot Item"
+  },
+  "ID_FMP_GEAR_14": {
+   "Gold": "7",
+   "count": "1",
+   "Category": "Gear",
+   "Full Text": "Wand Implement\rCategory: Gear\rPrice: 7 gp \rDescription: Using an ordinary implement confers no benefit, but you can purchase an enchanted implement to gain an enhancement bonus to attack rolls and damage rolls with your arcane powers.",
+   "Item Slot": "Off-hand"
+  },
+  "ID_FMP_SUPERIOR_IMPLEMENT_109": {
+   "Gold": "13",
+   "Group": "Staff",
+   "Weight": "4",
+   "Full Text": "Guardian staff\rSuperior implement \rCost: 13 gp\rWeight: 4 lb.\r\rA guardian staff is formed from an uncut branch of a watcher tree, a variety of oak that grows only in the Feywild.\r\rProperties: \rEnergized (force) (When you use an attack power through an energized implement, you gain a +2 bonus to damage rolls if the power has the keyword that matches the implement's damage type. The bonus increases to +3 at 11th level and +4 at 21st level.).\rShielding (Whenever you hit at least one target with an attack power using a shielding implement, you gain a +1 shield bonus to AC and Reflex until the start of your next turn.).\r\rGroup: \rStaff (In its most basic form, a staff is a long piece of wood or some other substance, roughly the same diameter along its whole length.).",
+   "Item Slot": "Off-hand",
+   "Properties": "Energized (force), Shielding",
+   "WeaponEquiv": "ID_FMP_WEAPON_10"
+  },
+  "ID_FMP_MAGIC_ITEM_2977": {
+   "Gold": "2600",
+   "Level": "7",
+   "Power": "Power (Daily): Free Action. Use this power when you cast magic missile. Target one or two creatures with the attack. No target can be more than 5 squares from any other target.",
+   "Rarity": "Uncommon",
+   "Critical": "+2d6 damage",
+   "Property": "When you use magic missile with this implement, you gain an item bonus to the damage equal to the staff 's enhancement bonus.",
+   "Item Slot": "Off-hand",
+   "Enhancement": "+2 attack rolls and damage rolls",
+   "Magic Item Type": "Staff"
+  }
+ }
+}

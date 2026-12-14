@@ -1,0 +1,652 @@
+{
+  "snapshot": "production-20260908",
+  "items": [
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10146",
+      "name": "Controller's Holy Symbol +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Holy Symbol"
+      },
+      "sourceHash": "4a84ae2dfd923024d6db3f94da79e409d42c38b3c93993f48cd379d8e4c60ad4"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10145",
+      "name": "Controller's Holy Symbol +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Holy Symbol"
+      },
+      "sourceHash": "2701478d27740162bf1aebae0997b1883d85db28ed5828c2489dec7e15ba80cf"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10147",
+      "name": "Controller's Holy Symbol +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Holy Symbol"
+      },
+      "sourceHash": "240d955bf6f930b6aa72853b08870c6f586d6e3e32fb0623576eb9c1113a2e4d"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10137",
+      "name": "Controller's Rod +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Rod"
+      },
+      "sourceHash": "31bc83ef4047f07e2e2c377ae531c4820ef16350c0d9d70a5f698789e15dd5cc"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10135",
+      "name": "Controller's Orb +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Orb"
+      },
+      "sourceHash": "a46a847a38a8c6b8fc7fffa3f54ad00d91a00d609919c07d262dd5bc02b65de0"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10130",
+      "name": "Controller's Totem +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Totem"
+      },
+      "sourceHash": "dde2e409a33a995871a5ffacc3ac75a38268be5c2690bf06ebac3f221ae4fadd"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_8080",
+      "name": "Controller's Implement +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Any"
+      },
+      "sourceHash": "1ecda653bff8b6c416dbe5e0d9d781241b4b3e0b953e0f86bfec81f98338d71f"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10134",
+      "name": "Controller's Orb +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Orb"
+      },
+      "sourceHash": "46506fe6f7ec028400607520a6a8eb59fa8a40482501a16a1e6d2c2bb15c5cfa"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10142",
+      "name": "Controller's Tome +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Tome"
+      },
+      "sourceHash": "aa65e34b6c3a7902088db4931c02f9df3f847514c4c4b7d9bdcc545a6cc84942"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10118",
+      "name": "Controller's Rod +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Rod"
+      },
+      "sourceHash": "0da9ad0ffd71099e9bfcfb0a1029fc902bf871b7916e57a2adf87b2357e01d1a"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10124",
+      "name": "Controller's Ki Focus +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Ki Focus",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Requirement": "Must be able to use Ki Focuses as an implement.",
+        "Magic Item Type": "Ki Focus"
+      },
+      "sourceHash": "e69cedb5ab860466f348d609acbe7e5416dfe8219b913ad35aae2e28084c0ee2"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10143",
+      "name": "Controller's Tome +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Tome"
+      },
+      "sourceHash": "9969bf34f325f563479bd85e16672c17dd6854892d9065a9d24c60e677768c8d"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10148",
+      "name": "Controller's Ki Focus +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Ki Focus",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Requirement": "Must be able to use Ki Focuses as an implement.",
+        "Magic Item Type": "Ki Focus"
+      },
+      "sourceHash": "244a27b691abc9289abe4bc6cadbb71c0e606f3a8b8e1ac8f11443e654a7a2bd"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10144",
+      "name": "Controller's Tome +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Tome"
+      },
+      "sourceHash": "63328a15d19548cf141a67a6af2bdc0954c397967585d6a77ee303d5a8936eca"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10122",
+      "name": "Controller's Tome +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Tome"
+      },
+      "sourceHash": "ea18e34dfef27bd4f9adb26bbc366fdf1227fd55e0ac4c24368c6aac07f986bd"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10138",
+      "name": "Controller's Rod +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Rod"
+      },
+      "sourceHash": "de8789e4a557c56dc7d638fb362f3e8eedccfece972baa8ede460d17f8072d1c"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10153",
+      "name": "Controller's Staff +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Staff"
+      },
+      "sourceHash": "f62327c39dda562ebad60f13496537a101bb3f3252eb08cf037f68327ede71e3"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10150",
+      "name": "Controller's Ki Focus +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Ki Focus",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Requirement": "Must be able to use Ki Focuses as an implement.",
+        "Magic Item Type": "Ki Focus"
+      },
+      "sourceHash": "f8b08829e5f4f83347866c6bcf7106d50e3eeaa8c1a9403af0cfbea763abfff1"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10123",
+      "name": "Controller's Holy Symbol +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Holy Symbol"
+      },
+      "sourceHash": "39e9e4bd25d11609c02859c2e565ef02e2f5cba260b2975cece175de07c92d08"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10149",
+      "name": "Controller's Ki Focus +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Ki Focus",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Requirement": "Must be able to use Ki Focuses as an implement.",
+        "Magic Item Type": "Ki Focus"
+      },
+      "sourceHash": "e5356490497ec8dacd9c0c097b6acb4b9e90d0cab4c275b12106ac7609a0c2d3"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10151",
+      "name": "Controller's Staff +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Staff"
+      },
+      "sourceHash": "521f15961cb55f162f82d39eab09aa8905f4ac47bf9a7653b4bd808ad4c82235"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_8078",
+      "name": "Controller's Implement +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Any"
+      },
+      "sourceHash": "9385afa1764e06059e54f965f682bcde8ca2cc620ef74254179c07b17f9a48b1"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10141",
+      "name": "Controller's Wand +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Wand"
+      },
+      "sourceHash": "62d0a31041991d45b723ed5b95c4d9f73def2268ae199c0279e7abe7faf1bcef"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10140",
+      "name": "Controller's Wand +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Wand"
+      },
+      "sourceHash": "6b322770f838f8a010dd9c59cf47f54e04d7cf971b614994e896f02ee5d95534"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10154",
+      "name": "Controller's Totem +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Totem"
+      },
+      "sourceHash": "82c855fbda487599fb0b6bfaea22a208706fc4eebbd1f5b6a658513212fc6235"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10156",
+      "name": "Controller's Totem +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Totem"
+      },
+      "sourceHash": "aa144d798daffab0bc6c5f10053f31081b8ccb84a15d5ee2a91313a71830abb3"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10155",
+      "name": "Controller's Totem +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Totem"
+      },
+      "sourceHash": "765f62ed97cd5541abd7433bbe53193107d058561650b39c88352692260212e2"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10139",
+      "name": "Controller's Wand +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Wand"
+      },
+      "sourceHash": "95094158c27235733cbc5c3e8124043541c858077ee3493b0cd094fae25bee18"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_8079",
+      "name": "Controller's Implement +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Any"
+      },
+      "sourceHash": "fcb5b54c3a51cf1a3bf07e133e534d66a2441256595c0983b8760ca79d0fa0f7"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10127",
+      "name": "Controller's Staff +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Staff"
+      },
+      "sourceHash": "a1d7ccbf656cf2aed51b6d58d38c5b584ad32505bc97b092a3ce81a7dabd9804"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10136",
+      "name": "Controller's Rod +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Rod"
+      },
+      "sourceHash": "83f86ca10aeac550d8f73bab95edbb22432bc5ebf7342b3acfc5f029e78d868d"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10133",
+      "name": "Controller's Orb +4",
+      "fields": {
+        "Gold": "85000",
+        "Level": "18",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+4d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+4 attack rolls and damage rolls",
+        "Magic Item Type": "Orb"
+      },
+      "sourceHash": "065245566e28acb8b09a10da15aa2b81910b79e5a971acc8fae315ce812e362e"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10121",
+      "name": "Controller's Wand +3",
+      "fields": {
+        "Gold": "17000",
+        "Level": "13",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+3d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+3 attack rolls and damage rolls",
+        "Magic Item Type": "Wand"
+      },
+      "sourceHash": "298a21393d0682f4a0947bb294a692fd297fbd26c21f8bd9cffeecd3ffc2d840"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_10152",
+      "name": "Controller's Staff +5",
+      "fields": {
+        "Gold": "425000",
+        "Level": "23",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+5d6 damage",
+        "Item Slot": "Off-Hand",
+        "Enhancement": "+5 attack rolls and damage rolls",
+        "Magic Item Type": "Staff"
+      },
+      "sourceHash": "3f76d4d8eae4aaf460d18fc5e58803da3a636f476b0ad65203a4eb3b911367f0"
+    },
+    {
+      "id": "ID_FMP_MAGIC_ITEM_8081",
+      "name": "Controller's Implement +6",
+      "fields": {
+        "Gold": "2125000",
+        "Level": "28",
+        "Power": "Power (Daily): Minor Action. Until the end of your next turn, your attacks also weaken any targets they hit (save ends) .",
+        "Rarity": "Uncommon",
+        "Critical": "+6d6 damage",
+        "Item Slot": "Off-hand",
+        "Enhancement": "+6 attack rolls and damage rolls",
+        "Magic Item Type": "Any"
+      },
+      "sourceHash": "d7648438b54561596a615a55c38a0d08e673857d558b430d8cc7e2c8b6c8c8de"
+    }
+  ],
+  "monsters": [
+    {
+      "id": "sheepy_monster_monster44",
+      "source": {
+        "id": "12f576e4-a67a-4b4c-8d40-eb891eb91ac6",
+        "name": "Adult Blue Dragon",
+        "tier": "paragon",
+        "level": 13,
+        "fields": {
+          "ID": "monster44",
+          "Name": "Adult Blue Dragon",
+          "Size": "Large",
+          "Level": "13",
+          "GroupRole": "Solo",
+          "CombatRole": "Artillery",
+          "SourceBook": "MM, Dun176",
+          "CreatureType": "Beast, Dragon, Magical, Natural"
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "monster",
+        "keywords": [
+          "dragon"
+        ],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T15:59:08.746276+00:00",
+        "groupRole": "Solo",
+        "powerType": null,
+        "rulesText": null,
+        "updatedAt": "2026-08-24T02:16:56.687727+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": "Artillery",
+        "description": "<h1 class=monster>Adult Blue Dragon<br><span class=type>Large natural magical beast (dragon)</span><br><span class=level>Level 13 Solo Artillery<span class=xp> XP 4000</span></span> </h1> <p class=flavor><b>Initiative</b> +9        <b>Senses</b> Perception +13; Darkvision<br><b>HP</b> 655; <b>Bloodied</b> 327<br><b>AC</b> 30; <b>Fortitude</b> 31, <b>Reflex</b> 28, <b>Will</b> 27<br><b>Resist</b> 20 lightning<br><b>Saving Throws</b> +5<br><b>Speed</b> 8, fly 10 (hover), overland flight 15<br><b>Action Points</b> 2</p><p class='flavor alt'>(⚔) <b>Gore</b> (standard, at-will) ✦ <b>Lightning</b></p><p class=flavorIndent>Reach 2; +18 vs AC; 1d8+6 damage, plus 1d6 lightning damage, and the target is pushed 1 square and knocked prone.</p><p class='flavor alt'>(⚔) <b>Claw</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +16 vs AC; 1d6+6 damage.</p><p class='flavor alt'>⚔ <b>Draconic Fury</b> (standard, at-will) </p><p class=flavorIndent>The dragon makes a gore attack and two claw attacks.</p><p class='flavor alt'>➶ <b>Breath Weapon</b> (standard, recharge ⚄⚅) ✦ <b>Lightning</b></p><p class=flavorIndent>+18 vs Reflex; 2d12+10 lightning damage. Miss: Half damage. This attack does not provoke opportunity attacks.</p><p class='flavor alt'>➶ <b>Bloodied Breath</b> (free, when first bloodied, encounter) ✦ <b>Lightning</b></p><p class=flavorIndent>The dragon's breath weapon recharges, and the dragon uses it immediately. This attack does not provoke opportunity attacks.</p><p class='flavor alt'>ᗕ <b>Frightful Presence</b> (standard, encounter) ✦ <b>Fear</b></p><p class=flavorIndent>Close burst 5; targets enemies; +18 vs Will; the target is stunned until the end of the dragon's next turn. Aftereffect: The target takes a -2 penalty to attack rolls (save ends).</p><p class='flavor alt'>✻ <b>Lightning Burst </b> (standard, at-will) ✦ <b>Lightning</b></p><p class=flavorIndent>Area burst 3 within 20; +18 vs Reflex; 2d6+4 lightning damage. Miss: Half damage.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Common, Draconic<br><b>Skills</b> Athletics +22, Insight +13, Nature +13<br><b>Str</b> 23 (+12)      <b>Dex</b> 16 (+9)      <b>Wis</b> 14 (+8)<br><b>Con</b> 19 (+10)      <b>Int</b> 13 (+7)      <b>Cha</b> 14 (+8)</p><br><p class=publishedIn>Published in Monster Manual, page(s) 78, Dungeon Magazine 176, page(s) 78.</p>",
+        "internalId": "sheepy_monster_monster44",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Adult Blue Dragon MM, Dun176 ID monster44 Name Adult Blue Dragon Size Large Level 13 GroupRole Solo CombatRole Artillery SourceBook MM, Dun176 CreatureType Beast, Dragon, Magical, Natural Adult Blue Dragon Large natural magical beast (dragon) Level 13 Solo Artillery XP 4000 Initiative +9         Senses Perception +13; Darkvision HP 655; Bloodied 327 AC 30; Fortitude 31, Reflex 28, Will 27 Resist 20 lightning Saving Throws +5 Speed 8, fly 10 (hover), overland flight 15 Action Points 2 (⚔) Gore (standard, at-will) ✦ Lightning Reach 2; +18 vs AC; 1d8+6 damage, plus 1d6 lightning damage, and the target is pushed 1 square and knocked prone. (⚔) Claw (standard, at-will) Reach 2; +16 vs AC; 1d6+6 damage. ⚔ Draconic Fury (standard, at-will) The dragon makes a gore attack and two claw attacks. ➶ Breath Weapon (standard, recharge ⚄⚅) ✦ Lightning +18 vs Reflex; 2d12+10 lightning damage. Miss: Half damage. This attack does not provoke opportunity attacks. ➶ Bloodied Breath (free, when first bloodied, encounter) ✦ Lightning The dragon's breath weapon recharges, and the dragon uses it immediately. This attack does not provoke opportunity attacks. ᗕ Frightful Presence (standard, encounter) ✦ Fear Close burst 5; targets enemies; +18 vs Will; the target is stunned until the end of the dragon's next turn. Aftereffect: The target takes a -2 penalty to attack rolls (save ends). ✻ Lightning Burst (standard, at-will) ✦ Lightning Area burst 3 within 20; +18 vs Reflex; 2d6+4 lightning damage. Miss: Half damage. Alignment Evil        Languages Common, Draconic Skills Athletics +22, Insight +13, Nature +13 Str 23 (+12)       Dex 16 (+9)       Wis 14 (+8) Con 19 (+10)       Int 13 (+7)       Cha 14 (+8) Published in Monster Manual, page(s) 78, Dungeon Magazine 176, page(s) 78.",
+        "sourceBook": "MM, Dun176",
+        "displayText": null,
+        "creatureSize": "Large",
+        "creatureType": "Magical Beast",
+        "printPrereqs": null,
+        "sourceSystem": "sheepy_export",
+        "lastImportId": "6aedbab2-621b-4d32-b960-a7e2a3f540f2",
+        "sourceBookId": "f836a064-24c2-44e5-ad00-44aee30dcab6",
+        "creatureOrigin": "Natural",
+        "firstImportId": "6aedbab2-621b-4d32-b960-a7e2a3f540f2",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": null,
+        "attackTypeDetail": null
+      },
+      "sourceHash": "828e0cacc93f30fbd0a8710e1401a0c2a675cc1848409ef65e99e81d6d39454c"
+    },
+    {
+      "id": "sheepy_monster_monster1098",
+      "source": {
+        "id": "dee9d394-7e4d-49a2-97cc-7a7ff65299b2",
+        "name": "Animated Carriage",
+        "tier": "paragon",
+        "level": 12,
+        "fields": {
+          "ID": "monster1098",
+          "Name": "Animated Carriage",
+          "Size": "Large",
+          "Level": "12",
+          "GroupRole": "Solo",
+          "CombatRole": "Brute",
+          "SourceBook": "Dun156",
+          "CreatureType": "Animate, Construct, Natural"
+        },
+        "flavor": null,
+        "rarity": null,
+        "prereqs": null,
+        "category": "monster",
+        "keywords": [
+          "construct"
+        ],
+        "goldCost": null,
+        "itemSlot": null,
+        "className": null,
+        "createdAt": "2026-03-25T15:58:49.61778+00:00",
+        "groupRole": "Solo",
+        "powerType": null,
+        "rulesText": null,
+        "updatedAt": "2026-08-24T02:16:56.687727+00:00",
+        "actionType": null,
+        "attackType": null,
+        "combatRole": "Brute",
+        "description": "<h1 class=monster>Animated Carriage<br><span class=type>Large natural animate (construct)</span><br><span class=level>Level 12 Solo Brute<span class=xp> XP 3500</span></span> </h1> <p class=flavor><b>Initiative</b> +5        <b>Senses</b> Perception +5; Darkvision<br><b>HP</b> 765; <b>Bloodied</b> 382<br><b>AC</b> 25; <b>Fortitude</b> 28, <b>Reflex</b> 22, <b>Will</b> 22<br><b>Immune</b> disease, poison, sleep; <b>Resist</b> 5 to all damage<br><b>Saving Throws</b> +5<br><b>Speed</b> 12<br><b>Action Points</b> 2</p><p class='flavor alt'>(⚔) <b>Slam</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +15 vs AC; 3d6+6 damage, and the target is pushed 1 square and dazed (save ends).</p><p class='flavor alt'>⚔ <b>Rumbling Charge</b> (standard, at-will) </p><p class=flavorIndent>The animated carriage makes a charge attack; +13 vs Fortitude; 2d10+6 damage, and a Medium or smaller target is pushed 3 squares and knocked prone.</p><p class='flavor alt'>⚔ <b>Trample</b> (standard, at-will) </p><p class=flavorIndent>The animated carriage can move up to its speed and enter enemies' spaces. This movement provokes opportunity attacks, and the carriage must end its move in an unoccupied space. When it enters an enemy's space, the carriage makes a trample attack; +13 vs Reflex; 1d8+6 damage, and the target is knocked prone.</p><p class='flavor alt'>⚔ <b>Double Attack</b> (standard, at-will) </p><p class=flavorIndent>The animated carriage makes a slam attack and either a rumbling charge or a trample attack (in any order), or makes two slam attacks.</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> -<br><b>Str</b> 22 (+12)      <b>Dex</b> 9 (+5)      <b>Wis</b> 8 (+5)<br><b>Con</b> 23 (+12)      <b>Int</b> 3 (+2)      <b>Cha</b> 2 (+2)</p><br><p class=publishedIn>Published in Dungeon Magazine 156, page(s) 60.</p>",
+        "internalId": "sheepy_monster_monster1098",
+        "isHomebrew": false,
+        "powerUsage": null,
+        "searchText": "Animated Carriage Dun156 ID monster1098 Name Animated Carriage Size Large Level 12 GroupRole Solo CombatRole Brute SourceBook Dun156 CreatureType Animate, Construct, Natural Animated Carriage Large natural animate (construct) Level 12 Solo Brute XP 3500 Initiative +5         Senses Perception +5; Darkvision HP 765; Bloodied 382 AC 25; Fortitude 28, Reflex 22, Will 22 Immune disease, poison, sleep; Resist 5 to all damage Saving Throws +5 Speed 12 Action Points 2 (⚔) Slam (standard, at-will) Reach 2; +15 vs AC; 3d6+6 damage, and the target is pushed 1 square and dazed (save ends). ⚔ Rumbling Charge (standard, at-will) The animated carriage makes a charge attack; +13 vs Fortitude; 2d10+6 damage, and a Medium or smaller target is pushed 3 squares and knocked prone. ⚔ Trample (standard, at-will) The animated carriage can move up to its speed and enter enemies' spaces. This movement provokes opportunity attacks, and the carriage must end its move in an unoccupied space. When it enters an enemy's space, the carriage makes a trample attack; +13 vs Reflex; 1d8+6 damage, and the target is knocked prone. ⚔ Double Attack (standard, at-will) The animated carriage makes a slam attack and either a rumbling charge or a trample attack (in any order), or makes two slam attacks. Alignment Unaligned        Languages - Str 22 (+12)       Dex 9 (+5)       Wis 8 (+5) Con 23 (+12)       Int 3 (+2)       Cha 2 (+2) Published in Dungeon Magazine 156, page(s) 60.",
+        "sourceBook": "Dun156",
+        "displayText": null,
+        "creatureSize": "Large",
+        "creatureType": "Animate",
+        "printPrereqs": null,
+        "sourceSystem": "sheepy_export",
+        "lastImportId": "6aedbab2-621b-4d32-b960-a7e2a3f540f2",
+        "sourceBookId": "28cf9227-c63b-4460-a0cd-1aec084671b5",
+        "creatureOrigin": "Natural",
+        "firstImportId": "6aedbab2-621b-4d32-b960-a7e2a3f540f2",
+        "homebrewSource": null,
+        "magicItemType": null,
+        "attackTypeBase": null,
+        "shortDescription": null,
+        "attackTypeDetail": null
+      },
+      "sourceHash": "285464101649b3552ef3497404dbcdd5b6768dc0df3a127af5e5b26a85e18027"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "identity": {
+    "race": "Human",
+    "class": "Battlemind",
+    "hybridClassName": null,
+    "level": 3
+  },
+  "abilities": {
+    "Str": 10,
+    "Con": 10,
+    "Dex": 10,
+    "Int": 10,
+    "Wis": 10,
+    "Cha": 10
+  },
+  "vitals": {
+    "hpBase": 15,
+    "hpPerLevel": 6,
+    "surges": 9,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 11,
+    "fortitude": 12,
+    "reflex": 12,
+    "will": 14
+  },
+  "pendingSelectionCount": 24,
+  "pendingSelections": [
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Build",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_CLASS_124"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_2175",
+      "count": 1,
+      "source": "ID_FMP_CLASS_FEATURE_2175"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_29"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 1,
+      "source": "ID_FMP_CLASS_124"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 1,
+      "source": "ID_FMP_CLASS_124"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,3",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_AUGMENT_POWERS"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,utility,2",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_2"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Racial Trait",
+      "category": "Human Power Selection",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_2966"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_124",
+      "count": 3,
+      "source": "ID_FMP_CLASS_124"
+    },
+    {
+      "type": "Skill Training",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_34"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Battlemind",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Battlemind",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 3,
+      "source": "Augment Powers",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Utility",
+      "slotLevel": 2,
+      "source": "2",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [],
+  "grantedIdsCount": 131,
+  "grantedNames": [
+    "1",
+    "2",
+    "3",
+    "Acrobatics",
+    "Arcana",
+    "Armor Proficiency (Chainmail)",
+    "Armor Proficiency (Cloth)",
+    "Armor Proficiency (Hide)",
+    "Armor Proficiency (Leather)",
+    "Armor Proficiency (Scale)",
+    "Athletics",
+    "Augment Powers",
+    "Background Benefit",
+    "Battlemind",
+    "Battlemind Implements",
+    "Battlemind's Demand",
+    "Bluff",
+    "Blurred Step",
+    "Bonus Feat",
+    "Bonus Skill",
+    "Bull Rush Attack",
+    "Common",
+    "Defender",
+    "DetailsRules",
+    "Diplomacy",
+    "Dungeoneering",
+    "Endurance",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Heroic",
+    "History",
+    "Human",
+    "Human Defense Bonuses",
+    "Human Power Selection",
+    "Insight",
+    "Intimidate",
+    "Level1Rules",
+    "Medium",
+    "Melee Basic Attack",
+    "Military Melee",
+    "Mind Spike",
+    "Nature",
+    "No Encounter Powers",
+    "No Level 1 Encounter Power",
+    "No Level 13 Encounter Power",
+    "No Level 17 Encounter Power",
+    "No Level 23 Encounter Power",
+    "No Level 27 Encounter Power",
+    "No Level 3 Encounter Power",
+    "No Level 7 Encounter Power",
+    "Normal",
+    "Opportunity Attack",
+    "Perception",
+    "Psionic",
+    "Psionic Augmentation",
+    "Psionic Defense",
+    "Psionic First Class",
+    "Psionic Study",
+    "Ranged Basic Attack",
+    "Religion",
+    "Second Wind",
+    "Shield Proficiency (Heavy)",
+    "Shield Proficiency (Light)",
+    "Simple Melee",
+    "Simple Ranged",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Thievery",
+    "Weapon Proficiency (Alhulak)",
+    "Weapon Proficiency (Battleaxe)",
+    "Weapon Proficiency (Broadsword)",
+    "Weapon Proficiency (Carrikal)",
+    "Weapon Proficiency (Claw Fighter Claw)",
+    "Weapon Proficiency (Climbing Claw)",
+    "Weapon Proficiency (Club)",
+    "Weapon Proficiency (Crossbow)",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Dejada)",
+    "Weapon Proficiency (Dragontooth Shield (heroic tier))",
+    "Weapon Proficiency (Falchion)",
+    "Weapon Proficiency (Feral Armor Claw)",
+    "Weapon Proficiency (Fighting Shield (heroic tier))",
+    "Weapon Proficiency (Flail)",
+    "Weapon Proficiency (Glaive)",
+    "Weapon Proficiency (Greataxe)",
+    "Weapon Proficiency (Greatclub)",
+    "Weapon Proficiency (Greatsword)",
+    "Weapon Proficiency (Halberd)",
+    "Weapon Proficiency (Hand Crossbow)",
+    "Weapon Proficiency (Handaxe)",
+    "Weapon Proficiency (Heavy flail)",
+    "Weapon Proficiency (Heavy war pick)",
+    "Weapon Proficiency (Javelin)",
+    "Weapon Proficiency (Khopesh)",
+    "Weapon Proficiency (Lance)",
+    "Weapon Proficiency (Light Mace)",
+    "Weapon Proficiency (Light war pick)",
+    "Weapon Proficiency (Longspear)",
+    "Weapon Proficiency (Longsword)",
+    "Weapon Proficiency (Mace)",
+    "Weapon Proficiency (Maul)",
+    "Weapon Proficiency (Morningstar)",
+    "Weapon Proficiency (Pike)",
+    "Weapon Proficiency (Quarterstaff)",
+    "Weapon Proficiency (Rapier)",
+    "Weapon Proficiency (Repeating crossbow)",
+    "Weapon Proficiency (Rod of Seven Parts (Weapon))",
+    "Weapon Proficiency (Scimitar)",
+    "Weapon Proficiency (Scourge)",
+    "Weapon Proficiency (Scythe)",
+    "Weapon Proficiency (Shadowblade)",
+    "Weapon Proficiency (Short Spear)",
+    "Weapon Proficiency (Short sword)",
+    "Weapon Proficiency (Sickle)",
+    "Weapon Proficiency (Sling)",
+    "Weapon Proficiency (Soul Shield (paragon tier))",
+    "Weapon Proficiency (Spear)",
+    "Weapon Proficiency (Spiked gauntlet)",
+    "Weapon Proficiency (Sun Shield (paragon tier))",
+    "Weapon Proficiency (Talid)",
+    "Weapon Proficiency (Throwing hammer)",
+    "Weapon Proficiency (Trident)",
+    "Weapon Proficiency (Trikal)",
+    "Weapon Proficiency (War Pick)",
+    "Weapon Proficiency (Warhammer)",
+    "Weapon Proficiency (Widow's Knife)",
+    "Weapon Proficiency (Wrist Razors)"
+  ]
+}

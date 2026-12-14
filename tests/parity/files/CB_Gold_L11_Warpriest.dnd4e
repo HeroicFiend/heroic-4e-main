@@ -1,0 +1,1906 @@
+﻿<D20Character game-system="D&amp;D4E" Version="0.07a" legality="rules-legal" >
+   <!--
+      Dungeons and Dragons Insider: Character Builder character save file
+   -->
+
+
+   <!--
+      This section provides computed data for applications
+      without access to the rules engine and rules data.
+   -->
+   <CharacterSheet>
+
+
+      <Details>
+         <name> Jonn </name>
+         <Level> 11 </Level>
+         <Player>  </Player>
+         <Height>  </Height>
+         <Weight>  </Weight>
+         <Gender>  </Gender>
+         <Age>  </Age>
+         <Alignment>  </Alignment>
+         <Company>  </Company>
+         <Portrait>  </Portrait>
+         <Experience> 26000 </Experience>
+         <CarriedMoney> 100 gp </CarriedMoney>
+         <StoredMoney> 0 gp </StoredMoney>
+         <Traits>  </Traits>
+         <Appearance>  </Appearance>
+         <Companions>  </Companions>
+         <Notes>  </Notes>
+      </Details>
+
+      <!--
+         Base ability scores (see stats of same name for final adjusted score)
+      -->
+      <AbilityScores legality="rules-legal" >
+         <Strength score="11" />
+         <Constitution score="14" />
+         <Dexterity score="10" />
+         <Intelligence score="10" />
+         <Wisdom score="18" />
+         <Charisma score="8" />
+      </AbilityScores>
+
+
+      <!--
+         Final computed stat values - the various numbers
+         on the character sheet are here along with behind the scenes
+         values to build them.
+      -->
+      <StatBlock>
+         <Stat value="15" >
+            <alias name="Strength" />
+            <alias name="str" />
+            <statadd value="11" />
+            <statadd Level="1" value="2" charelem="2d72a080" />
+            <statadd Level="4" value="1" charelem="2d72d3c0" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="16" >
+            <alias name="Constitution" />
+            <alias name="con" />
+            <statadd value="14" />
+            <statadd Level="4" value="1" charelem="2d72d5f0" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="11" >
+            <alias name="Dexterity" />
+            <alias name="dex" />
+            <statadd value="10" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="12" >
+            <alias name="Intelligence" />
+            <alias name="int" />
+            <statadd value="10" />
+            <statadd Level="8" value="1" charelem="2d72e4a0" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="20" >
+            <alias name="Wisdom" />
+            <alias name="wis" />
+            <statadd value="18" />
+            <statadd Level="8" value="1" charelem="2d72dfa0" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="9" >
+            <alias name="Charisma" />
+            <alias name="cha" />
+            <statadd value="8" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Strength modifier" />
+            <statadd Level="1" value="1" statlink="Strength" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Dexterity modifier" />
+            <statadd Level="1" value="1" statlink="Dexterity" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="3" >
+            <alias name="Constitution modifier" />
+            <statadd Level="1" value="1" statlink="Constitution" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="1" >
+            <alias name="Intelligence modifier" />
+            <statadd Level="1" value="1" statlink="Intelligence" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Wisdom modifier" />
+            <statadd Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="-1" >
+            <alias name="Charisma modifier" />
+            <statadd Level="1" value="1" statlink="Charisma" abilmod="true" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="16" >
+            <alias name="AC" />
+            <alias name="Armor Class" />
+            <statadd Level="1" value="10" charelem="2d728eb0" />
+            <statadd Level="1" requires="!Companion Class" value="1" statlink="HALF-LEVEL" charelem="2d728eb0" />
+            <statadd Level="1" requires="Companion Class" value="1" statlink="Level" charelem="2d728eb0" />
+            <statadd type="Class" Level="1" requires="Companion Class" value="1" statlink="AC Defense Class Bonus" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" not-wearing="armor:heavy" value="1" statlink="Dexterity" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" not-wearing="armor:heavy" value="1" statlink="Intelligence" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Defensive" Level="1" wearing="DEFENSIVE:" value="1" charelem="2d728eb0" />
+            <statadd Level="2" requires="WearingRod" value="1" charelem="2d72d9b0" />
+            <statadd Level="8" conditional="against opportunity attacks" value="2" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="20" >
+            <alias name="Fortitude Defense" />
+            <alias name="Fortitude" />
+            <statadd Level="1" value="10" charelem="2d728eb0" />
+            <statadd Level="1" requires="!Companion Class" value="1" statlink="HALF-LEVEL" charelem="2d728eb0" />
+            <statadd Level="1" requires="Companion Class" value="1" statlink="Level" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Strength" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Constitution" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Class" Level="1" value="1" statlink="Fortitude Defense Class Bonus" charelem="2d728eb0" />
+            <statadd type="Racial" Level="1" value="1" statlink="Human Defense Bonuses" charelem="2d729a40" />
+            <statadd Level="8" conditional="against opportunity attacks" value="2" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="17" >
+            <alias name="Reflex Defense" />
+            <alias name="Reflex" />
+            <statadd Level="1" value="10" charelem="2d728eb0" />
+            <statadd Level="1" requires="!Companion Class" value="1" statlink="HALF-LEVEL" charelem="2d728eb0" />
+            <statadd Level="1" requires="Companion Class" value="1" statlink="Level" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Dexterity" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Intelligence" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Class" Level="1" value="1" statlink="Reflex Defense Class Bonus" charelem="2d728eb0" />
+            <statadd type="Racial" Level="1" value="1" statlink="Human Defense Bonuses" charelem="2d729a40" />
+            <statadd Level="2" requires="WearingRod" value="1" charelem="2d72d9b0" />
+            <statadd Level="8" conditional="against opportunity attacks" value="2" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="24" >
+            <alias name="Will Defense" />
+            <alias name="Will" />
+            <statadd Level="1" value="10" charelem="2d728eb0" />
+            <statadd Level="1" requires="!Companion Class" value="1" statlink="HALF-LEVEL" charelem="2d728eb0" />
+            <statadd Level="1" requires="Companion Class" value="1" statlink="Level" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Wisdom" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" requires="!Companion Class" value="1" statlink="Charisma" abilmod="true" charelem="2d728eb0" />
+            <statadd type="Class" Level="1" value="1" statlink="Will Defense Class Bonus" charelem="2d728eb0" />
+            <statadd type="Feat" Level="1" value="1" statlink="Frozen Soul Will" charelem="2d72a260" />
+            <statadd type="Racial" Level="1" value="1" statlink="Human Defense Bonuses" charelem="2d729a40" />
+            <statadd Level="8" conditional="against opportunity attacks" value="2" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="3" >
+            <alias name="Death Saves Count" />
+            <statadd Level="1" value="3" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="11" >
+            <alias name="Level" />
+            <statadd Level="1" value="1" charelem="2d728eb0" />
+            <statadd Level="2" value="1" charelem="2d72d320" />
+            <statadd Level="3" value="1" charelem="2d72d050" />
+            <statadd Level="4" value="1" charelem="2d72cd30" />
+            <statadd Level="5" value="1" charelem="2d72cd80" />
+            <statadd Level="6" value="1" charelem="2d72d370" />
+            <statadd Level="7" value="1" charelem="2d72ce70" />
+            <statadd Level="8" value="1" charelem="2d72d1e0" />
+            <statadd Level="9" value="1" charelem="2d72cab0" />
+            <statadd Level="10" value="1" charelem="2d72d870" />
+            <statadd Level="11" value="1" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="78" >
+            <alias name="Hit Points" />
+            <statadd type="Level 1" Level="1" value="1" statlink="Constitution" charelem="2d728eb0" />
+            <statadd Level="1" value="1" statlink="_LEVEL-ONE-HPS" charelem="2d728eb0" />
+            <statadd Level="2" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d320" />
+            <statadd Level="3" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d050" />
+            <statadd Level="4" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72cd30" />
+            <statadd Level="5" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72cd80" />
+            <statadd Level="6" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d370" />
+            <statadd Level="7" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72ce70" />
+            <statadd Level="8" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d1e0" />
+            <statadd Level="9" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72cab0" />
+            <statadd Level="10" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d870" />
+            <statadd Level="11" value="1" statlink="_PER-LEVEL-HPS" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="12" >
+            <alias name="_LEVEL-ONE-HPS" />
+            <statadd Level="1" value="12" charelem="2d7294f0" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="Healing Surges" />
+            <statadd type="Level 1" Level="1" value="1" statlink="Constitution" abilmod="true" charelem="2d728eb0" />
+            <statadd Level="1" value="7" charelem="2d7294f0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="HALF-LEVEL" />
+            <statadd Level="2" value="1" charelem="2d72d320" />
+            <statadd Level="4" value="1" charelem="2d72cd30" />
+            <statadd Level="6" value="1" charelem="2d72d370" />
+            <statadd Level="8" value="1" charelem="2d72d1e0" />
+            <statadd Level="10" value="1" charelem="2d72d870" />
+         </Stat>
+
+         <Stat value="1" >
+            <alias name="Fortitude Defense Class Bonus" />
+            <statadd Level="1" value="1" charelem="2d7294f0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Reflex Defense Class Bonus" />
+         </Stat>
+
+         <Stat value="1" >
+            <alias name="Will Defense Class Bonus" />
+            <statadd Level="1" value="1" charelem="2d7294f0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="AC Defense Class Bonus" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Initiative" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d728eb0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Dexterity" abilmod="true" charelem="2d728eb0" />
+            <statadd Level="1" value="1" statlink="Initiative Misc" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Initiative Misc" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Ring Slots" />
+            <statadd Level="1" value="2" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="1" >
+            <alias name="_BaseActionPoints" />
+            <statadd Level="1" value="1" charelem="2d728eb0" />
+         </Stat>
+
+         <Stat value="32000" >
+            <alias name="XP Needed" />
+            <statadd Level="1" value="1000" charelem="2d728eb0" />
+            <statadd Level="2" value="1250" charelem="2d72d320" />
+            <statadd Level="3" value="1500" charelem="2d72d050" />
+            <statadd Level="4" value="1750" charelem="2d72cd30" />
+            <statadd Level="5" value="2000" charelem="2d72cd80" />
+            <statadd Level="6" value="2500" charelem="2d72d370" />
+            <statadd Level="7" value="3000" charelem="2d72ce70" />
+            <statadd Level="8" value="3500" charelem="2d72d1e0" />
+            <statadd Level="9" value="4000" charelem="2d72cab0" />
+            <statadd Level="10" value="5500" charelem="2d72d870" />
+            <statadd Level="11" value="6000" charelem="2d72d410" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="PowersAsClass" />
+            <statadd String="ID_FMP_CLASS_0" Level="1" value="0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Acrobatics" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Dexterity" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Acrobatics Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Acrobatics Misc" charelem="2d7296d0" />
+            <statadd type="Armor Penalty" Level="1" value="1" statlink="Armor Penalty" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Acrobatics Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Acrobatics Misc" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Armor Penalty" />
+         </Stat>
+
+         <Stat value="11" >
+            <alias name="Arcana" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Intelligence" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Arcana Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Arcana Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Arcana Trained" />
+            <statadd type="trained" Level="1" value="5" charelem="2d72a3f0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Arcana Misc" />
+         </Stat>
+
+         <Stat value="4" >
+            <alias name="Bluff" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Charisma" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Bluff Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Bluff Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Bluff Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Bluff Misc" />
+         </Stat>
+
+         <Stat value="9" >
+            <alias name="Diplomacy" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Charisma" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Diplomacy Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Diplomacy Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Diplomacy Trained" />
+            <statadd type="trained" Level="1" value="5" charelem="2d72a3a0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Diplomacy Misc" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="Dungeoneering" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Dungeoneering Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Dungeoneering Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Dungeoneering Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Dungeoneering Misc" />
+         </Stat>
+
+         <Stat value="8" >
+            <alias name="Endurance" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Constitution" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Endurance Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Endurance Misc" charelem="2d7296d0" />
+            <statadd type="Armor Penalty" Level="1" value="1" statlink="Armor Penalty" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Endurance Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Endurance Misc" />
+         </Stat>
+
+         <Stat value="15" >
+            <alias name="Heal" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Heal Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Heal Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Heal Trained" />
+            <statadd type="trained" Level="1" value="5" charelem="2d72a4e0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Heal Misc" />
+         </Stat>
+
+         <Stat value="6" >
+            <alias name="History" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Intelligence" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="History Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="History Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="History Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="History Misc" />
+         </Stat>
+
+         <Stat value="15" >
+            <alias name="Insight" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Insight Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Insight Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Insight Trained" />
+            <statadd type="trained" Level="1" value="5" charelem="2d72a620" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Insight Misc" />
+         </Stat>
+
+         <Stat value="4" >
+            <alias name="Intimidate" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Charisma" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Intimidate Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Intimidate Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Intimidate Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Intimidate Misc" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="Nature" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Nature Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Nature Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Nature Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Nature Misc" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="Perception" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Wisdom" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Perception Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Perception Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Perception Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Perception Misc" />
+            <statadd type="Feat" Level="1" conditional="to find creatures that are hidden from you" value="5" charelem="2d729630" />
+         </Stat>
+
+         <Stat value="11" >
+            <alias name="Religion" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Intelligence" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Religion Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Religion Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Religion Trained" />
+            <statadd type="trained" Level="1" value="5" charelem="2d72b3e0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Religion Misc" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Stealth" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Dexterity" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Stealth Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Stealth Misc" charelem="2d7296d0" />
+            <statadd type="Armor Penalty" Level="1" value="1" statlink="Armor Penalty" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Stealth Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Stealth Misc" />
+         </Stat>
+
+         <Stat value="4" >
+            <alias name="Streetwise" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Charisma" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Streetwise Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Streetwise Misc" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Streetwise Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Streetwise Misc" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="Thievery" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Dexterity" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Thievery Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Thievery Misc" charelem="2d7296d0" />
+            <statadd type="Armor Penalty" Level="1" value="1" statlink="Armor Penalty" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Thievery Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Thievery Misc" />
+         </Stat>
+
+         <Stat value="7" >
+            <alias name="Athletics" />
+            <statadd Level="1" value="1" statlink="HALF-LEVEL" charelem="2d7296d0" />
+            <statadd type="Ability" Level="1" value="1" statlink="Strength" abilmod="true" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Athletics Trained" charelem="2d7296d0" />
+            <statadd Level="1" value="1" statlink="Athletics Misc" charelem="2d7296d0" />
+            <statadd type="Armor Penalty" Level="1" value="1" statlink="Armor Penalty" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Athletics Trained" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Athletics Misc" />
+         </Stat>
+
+         <Stat value="20" >
+            <alias name="Passive Perception" />
+            <statadd Level="1" value="1" statlink="Perception" charelem="2d7296d0" />
+            <statadd Level="1" value="10" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="25" >
+            <alias name="Passive Insight" />
+            <statadd Level="1" value="1" statlink="Insight" charelem="2d7296d0" />
+            <statadd Level="1" value="10" charelem="2d7296d0" />
+         </Stat>
+
+         <Stat value="6" >
+            <alias name="Speed" />
+            <statadd Level="1" value="6" charelem="2d729180" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Average Height" />
+            <statadd String="5&apos; 6&quot;-6&apos;2&quot;" Level="1" value="0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Average Weight" />
+            <statadd String="135-220 lb." Level="1" value="0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Size" />
+            <statadd String="Medium" Level="1" value="0" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="Frozen Soul Cold" />
+            <statadd Level="1" value="5" charelem="2d72a260" />
+            <statadd Level="1" requires="Paragon Tier" value="5" charelem="2d72a260" />
+            <statadd Level="1" requires="Epic Tier" value="5" charelem="2d72a260" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Frozen Soul Will" />
+            <statadd Level="1" value="1" charelem="2d72a260" />
+            <statadd Level="1" requires="Paragon Tier" value="1" charelem="2d72a260" />
+            <statadd Level="1" requires="Epic Tier" value="1" charelem="2d72a260" />
+         </Stat>
+
+         <Stat value="10" >
+            <alias name="resist:cold" />
+            <statadd type="resist" Level="1" value="1" statlink="Frozen Soul Cold" charelem="2d72a260" />
+         </Stat>
+
+         <Stat value="1" >
+            <alias name="Human Defense Bonuses" />
+            <statadd Level="1" value="1" charelem="2d729a40" />
+         </Stat>
+
+         <Stat value="3" >
+            <alias name="Language Count" />
+            <statadd Level="1" value="1" charelem="2d729c70" />
+            <statadd Level="1" value="1" charelem="2d729bd0" />
+            <statadd Level="11" value="1" charelem="2d72e900" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="_CLASSNAME" />
+            <statadd String="ID_FMP_CLASS_2 (ID_FMP_CLASS_705)" Level="1" value="0" />
+         </Stat>
+
+         <Stat value="5" >
+            <alias name="_PER-LEVEL-HPS" />
+            <statadd Level="1" value="5" charelem="2d7294f0" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Death Saving Throws" />
+            <statadd Level="1" value="2" charelem="2d72f760" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="attack rolls" />
+            <statadd Level="1" conditional="against invisible creatures" value="2" charelem="2d729630" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="rod implement,implement:attack" />
+            <statadd type="Feat" Level="2" value="1" charelem="2d72d9b0" />
+            <statadd type="Feat" Level="2" requires="11 level" value="2" charelem="2d72d9b0" />
+            <statadd type="Feat" Level="2" requires="21 level" value="3" charelem="2d72d9b0" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Spear Expertise" />
+            <statadd Level="6" value="1" charelem="2d72e1d0" />
+            <statadd Level="6" requires="Paragon Tier" value="1" charelem="2d72e1d0" />
+            <statadd Level="6" requires="Epic Tier" value="1" charelem="2d72e1d0" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Spear Expertise 2" />
+            <statadd Level="6" requires="!ID_INTERNAL_ARENA_WEAPON_CATEGORY_SPEAR" value="1" charelem="2d72e1d0" />
+            <statadd Level="6" requires="(!ID_INTERNAL_ARENA_WEAPON_CATEGORY_SPEAR)&amp;Paragon Tier" value="1" charelem="2d72e1d0" />
+            <statadd Level="6" requires="(!ID_INTERNAL_ARENA_WEAPON_CATEGORY_SPEAR)&amp;Epic Tier" value="1" charelem="2d72e1d0" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="weapon,spear group:attack" />
+            <statadd type="Feat" Level="6" value="1" statlink="Spear Expertise" charelem="2d72e1d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="weapon,spear group:damage" />
+            <statadd Level="6" conditional="when you are charging" value="1" statlink="Spear Expertise 2" charelem="2d72e1d0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="weapon,arena group:attack" />
+            <statadd type="Feat" Level="6" requires="ID_INTERNAL_ARENA_WEAPON_CATEGORY_SPEAR" value="1" statlink="Spear Expertise" charelem="2d72e1d0" />
+            <statadd type="Feat" Level="8" requires="ID_INTERNAL_ARENA_WEAPON_CATEGORY_HEAVY_BLADE" value="1" statlink="Heavy Blade Expertise" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="weapon,arena group:damage" />
+            <statadd Level="6" requires="ID_INTERNAL_ARENA_WEAPON_CATEGORY_SPEAR" conditional="when you are charging" value="1" statlink="Spear Expertise" charelem="2d72e1d0" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="Heavy Blade Expertise" />
+            <statadd Level="8" value="1" charelem="2d72df00" />
+            <statadd Level="8" requires="Paragon Tier" value="1" charelem="2d72df00" />
+            <statadd Level="8" requires="Epic Tier" value="1" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="weapon,heavy blade group:attack" />
+            <statadd type="Feat" Level="8" value="1" statlink="Heavy Blade Expertise" charelem="2d72df00" />
+         </Stat>
+
+         <Stat value="2" >
+            <alias name="holy symbol implement,implement:attack" />
+            <statadd type="Feat" Level="10" value="1" charelem="2d72e720" />
+            <statadd type="Feat" Level="10" requires="11 level" value="2" charelem="2d72e720" />
+            <statadd type="Feat" Level="10" requires="21 level" value="3" charelem="2d72e720" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Action Point" />
+            <statadd String="Devout Action:When you spend an action point to take an extra action, you (if you are bloodied) and each bloodied ally within 5 squares of you regain hit points equal to 5 + your Wisdom modifier." Level="11" value="0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Hybrid Power Points" />
+            <statadd value="0" />
+         </Stat>
+
+         <Stat value="0" >
+            <alias name="Weight" />
+            <statadd value="0" />
+         </Stat>
+
+      </StatBlock>
+
+      <!--
+         The list of all rules elements the character has, after taking into
+         account retraining, multiclass power swapping, etc.
+      -->
+      <RulesElementTally>
+         <RulesElement name="1" type="Level" internal-id="ID_INTERNAL_LEVEL_1" charelem="2d728eb0" legality="rules-legal" />
+         <RulesElement name="Level1Rules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_LEVEL1RULES" charelem="2d7290e0" legality="rules-legal" />
+         <RulesElement name="SkillRules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_SKILLRULES" charelem="2d7296d0" legality="rules-legal" />
+         <RulesElement name="Acrobatics" type="Skill" internal-id="ID_FMP_SKILL_1" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=1" charelem="2d728fa0" legality="rules-legal" />
+         <RulesElement name="Arcana" type="Skill" internal-id="ID_FMP_SKILL_2" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=2" charelem="2d729270" legality="rules-legal" />
+         <RulesElement name="Bluff" type="Skill" internal-id="ID_FMP_SKILL_3" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=3" charelem="2d729040" legality="rules-legal" />
+         <RulesElement name="Diplomacy" type="Skill" internal-id="ID_FMP_SKILL_6" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=6" charelem="2d7292c0" legality="rules-legal" />
+         <RulesElement name="Dungeoneering" type="Skill" internal-id="ID_FMP_SKILL_7" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=7" charelem="2d729360" legality="rules-legal" />
+         <RulesElement name="Endurance" type="Skill" internal-id="ID_FMP_SKILL_8" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=8" charelem="2d7293b0" legality="rules-legal" />
+         <RulesElement name="Heal" type="Skill" internal-id="ID_FMP_SKILL_9" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=9" charelem="2d729810" legality="rules-legal" />
+         <RulesElement name="History" type="Skill" internal-id="ID_FMP_SKILL_11" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=11" charelem="2d729cc0" legality="rules-legal" />
+         <RulesElement name="Insight" type="Skill" internal-id="ID_FMP_SKILL_13" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=13" charelem="2d729d10" legality="rules-legal" />
+         <RulesElement name="Intimidate" type="Skill" internal-id="ID_FMP_SKILL_14" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=14" charelem="2d729db0" legality="rules-legal" />
+         <RulesElement name="Nature" type="Skill" internal-id="ID_FMP_SKILL_16" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=16" charelem="2d729b30" legality="rules-legal" />
+         <RulesElement name="Perception" type="Skill" internal-id="ID_FMP_SKILL_17" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=17" charelem="2d729ef0" legality="rules-legal" />
+         <RulesElement name="Religion" type="Skill" internal-id="ID_FMP_SKILL_18" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=18" charelem="2d729f90" legality="rules-legal" />
+         <RulesElement name="Stealth" type="Skill" internal-id="ID_FMP_SKILL_20" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=20" charelem="2d729f40" legality="rules-legal" />
+         <RulesElement name="Streetwise" type="Skill" internal-id="ID_FMP_SKILL_21" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=21" charelem="2d729ae0" legality="rules-legal" />
+         <RulesElement name="Thievery" type="Skill" internal-id="ID_FMP_SKILL_23" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=23" charelem="2d7297c0" legality="rules-legal" />
+         <RulesElement name="Athletics" type="Skill" internal-id="ID_FMP_SKILL_27" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=27" charelem="2d729a90" legality="rules-legal" />
+         <RulesElement name="Heroic" type="Tier" internal-id="ID_INTERNAL_TIER_HEROIC" charelem="2d728f00" legality="rules-legal" />
+         <RulesElement name="Melee Basic Attack" type="Power" internal-id="ID_INTERNAL_POWER_MELEE_BASIC_ATTACK" charelem="2d729720" legality="rules-legal" />
+         <RulesElement name="Ranged Basic Attack" type="Power" internal-id="ID_INTERNAL_POWER_RANGED_BASIC_ATTACK" charelem="2d729770" legality="rules-legal" />
+         <RulesElement name="Bull Rush Attack" type="Power" internal-id="ID_INTERNAL_POWER_BULL_RUSH_ATTACK" charelem="2d728dc0" legality="rules-legal" />
+         <RulesElement name="Grab Attack" type="Power" internal-id="ID_INTERNAL_POWER_GRAB_ATTACK" charelem="2d729220" legality="rules-legal" />
+         <RulesElement name="Opportunity Attack" type="Power" internal-id="ID_INTERNAL_POWER_OPPORTUNITY_ATTACK" charelem="2d728e10" legality="rules-legal" />
+         <RulesElement name="Second Wind" type="Power" internal-id="ID_KDM_POWER_SECOND_WIND" charelem="2d728f50" legality="rules-legal" />
+         <RulesElement name="DetailsRules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_DETAILSRULES" charelem="2d728ff0" legality="rules-legal" />
+         <RulesElement name="Expansion1" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION1" charelem="2d729450" legality="rules-legal" />
+         <RulesElement name="Background Benefit" type="Internal" internal-id="ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT" charelem="2d72a120" legality="rules-legal" />
+         <RulesElement name="Expansion2" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION2" charelem="2d729590" legality="rules-legal" />
+         <RulesElement name="Expansion3" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION3" charelem="2d728e60" legality="rules-legal" />
+         <RulesElement name="Expansion4" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION4" charelem="2d729310" legality="rules-legal" />
+         <RulesElement name="Expansion5" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION5" charelem="2d729090" legality="rules-legal" />
+         <RulesElement name="Human" type="Race" internal-id="ID_FMP_RACE_7" url="http://www.wizards.com/dndinsider/compendium/race.aspx?id=7" charelem="2d729180" legality="rules-legal" >
+            <specific name="Short Description" > The most ambitious of races, humans count among their number the greatest heroes ...and the greatest villains. </specific>
+         </RulesElement>
+         <RulesElement name="Human" type="Grants" internal-id="ID_INTERNAL_GRANTS_HUMAN" charelem="2d72a030" legality="rules-legal" />
+         <RulesElement name="Medium" type="Size" internal-id="ID_INTERNAL_SIZE_MEDIUM" charelem="2d72a0d0" legality="rules-legal" />
+         <RulesElement name="Normal" type="Vision" internal-id="ID_INTERNAL_VISION_NORMAL" charelem="2d7298b0" legality="rules-legal" />
+         <RulesElement name="Bonus Feat" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_29" charelem="2d729950" legality="rules-legal" >
+            <specific name="Short Description" > Gain extra feat at 1st level </specific>
+         </RulesElement>
+         <RulesElement name="Frozen Soul" type="Feat" internal-id="ID_FMP_FEAT_3562" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3562" charelem="2d72a260" legality="rules-legal" >
+            <specific name="Short Description" > Gain resist 5/10/15 (by tier) cold, and +1/+2/+3 (by tier) to Will </specific>
+         </RulesElement>
+         <RulesElement name="Bonus Skill" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_34" charelem="2d7299f0" legality="rules-legal" >
+            <specific name="Short Description" > Gain training in one additional class skill </specific>
+         </RulesElement>
+         <RulesElement name="Insight" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_INSIGHT" charelem="2d72a620" legality="rules-legal" />
+         <RulesElement name="Human Defense Bonuses" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_646" charelem="2d729a40" legality="rules-legal" >
+            <specific name="Short Description" > +1 to Fortitude, Reflex, and Will </specific>
+         </RulesElement>
+         <RulesElement name="Human Power Selection" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_2966" charelem="2d729b80" legality="rules-legal" >
+            <specific name="Short Description" > Choose an option for your human character. </specific>
+         </RulesElement>
+         <RulesElement name="Heroic Effort" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_2965" charelem="2d72a350" legality="rules-legal" >
+            <specific name="Short Description" > You have the heroic effort power </specific>
+         </RulesElement>
+         <RulesElement name="Heroic Effort" type="Power" internal-id="ID_FMP_POWER_13213" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13213" charelem="2d72f710" legality="rules-legal" />
+         <RulesElement name="Common" type="Language" internal-id="ID_FMP_LANGUAGE_1" charelem="2d729c70" legality="rules-legal" />
+         <RulesElement name="Strength" type="Race Ability Bonus" internal-id="ID_INTERNAL_RACE_ABILITY_BONUS_STRENGTH" charelem="2d72a080" legality="rules-legal" />
+         <RulesElement name="Dwarven" type="Language" internal-id="ID_FMP_LANGUAGE_3" charelem="2d729bd0" legality="rules-legal" />
+         <RulesElement name="Warpriest" type="Class" internal-id="ID_FMP_CLASS_705" url="http://www.wizards.com/dndinsider/compendium/class.aspx?id=705" charelem="2d7294f0" legality="rules-legal" >
+            <specific name="Short Description" > Combining potent divine prayers with martial prowess, you are a shield of faith. </specific>
+         </RulesElement>
+         <RulesElement name="Warpriest" type="Grants" internal-id="ID_INTERNAL_GRANTS_WARPRIEST" charelem="2d72a6c0" legality="rules-legal" />
+         <RulesElement name="Leader" type="Role" internal-id="ID_FMP_ROLE_2" charelem="2d72a210" legality="rules-legal" />
+         <RulesElement name="Divine" type="Power Source" internal-id="ID_FMP_POWER_SOURCE_3" charelem="2d72a710" legality="rules-legal" />
+         <RulesElement name="Armor Proficiency (Cloth)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)" charelem="2d72a300" legality="rules-legal" />
+         <RulesElement name="Armor Proficiency (Leather)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)" charelem="2d72a760" legality="rules-legal" />
+         <RulesElement name="Armor Proficiency (Hide)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)" charelem="2d72aad0" legality="rules-legal" />
+         <RulesElement name="Armor Proficiency (Chainmail)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)" charelem="2d72ab20" legality="rules-legal" />
+         <RulesElement name="Shield Proficiency (Heavy)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(HEAVY)" charelem="2d72aa80" legality="rules-legal" />
+         <RulesElement name="Shield Proficiency (Light)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(LIGHT)" charelem="2d72a2b0" legality="rules-legal" />
+         <RulesElement name="Shield Proficiency (Spiked)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(SPIKED)" charelem="2d72afd0" legality="rules-legal" />
+         <RulesElement name="Simple Melee" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SIMPLE_MELEE" charelem="2d72a7b0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Club)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLUB)" charelem="2d72b430" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Dagger)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)" charelem="2d72ada0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Javelin)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(JAVELIN)" charelem="2d72b480" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Mace)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MACE)" charelem="2d72b020" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Sickle)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SICKLE)" charelem="2d72b250" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Spear)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPEAR)" charelem="2d72af80" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Greatclub)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATCLUB)" charelem="2d72b070" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Morningstar)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MORNINGSTAR)" charelem="2d72b160" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Quarterstaff)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)" charelem="2d72b520" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Scythe)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCYTHE)" charelem="2d72b1b0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Spiked gauntlet)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPIKED_GAUNTLET)" charelem="2d72b200" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Claw Fighter Claw)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLAW_FIGHTER_CLAW)" charelem="2d72bbb0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Shadowblade)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHADOWBLADE)" charelem="2d72b750" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Climbing Claw)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLIMBING_CLAW)" charelem="2d72bb10" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Dragontooth Shield (heroic tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DRAGONTOOTH_SHIELD_(HEROIC_TIER))" charelem="2d72bde0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Fighting Shield (heroic tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FIGHTING_SHIELD_(HEROIC_TIER))" charelem="2d72bf20" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Soul Shield (paragon tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SOUL_SHIELD_(PARAGON_TIER))" charelem="2d72bd40" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Sun Shield (paragon tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SUN_SHIELD_(PARAGON_TIER))" charelem="2d72bb60" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Rod of Seven Parts (Weapon))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ROD_OF_SEVEN_PARTS_(WEAPON))" charelem="2d72b7a0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Talid)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TALID)" charelem="2d72be30" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Wrist Razors)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WRIST_RAZORS)" charelem="2d72b7f0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Widow&apos;s Knife)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WIDOW&apos;S_KNIFE)" charelem="2d72bc00" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Light Mace)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_MACE)" charelem="2d72be80" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Short Spear)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SPEAR)" charelem="2d72b840" legality="rules-legal" />
+         <RulesElement name="Simple Ranged" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SIMPLE_RANGED" charelem="2d72a5d0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Hand Crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HAND_CROSSBOW)" charelem="2d72bcf0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Sling)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SLING)" charelem="2d72bc50" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CROSSBOW)" charelem="2d72bca0" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Repeating crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(REPEATING_CROSSBOW)" charelem="2d72bd90" legality="rules-legal" />
+         <RulesElement name="Weapon Proficiency (Dejada)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DEJADA)" charelem="2d72bf70" legality="rules-legal" />
+         <RulesElement name="Channel Divinity Powers" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2740" charelem="2d72aa30" legality="rules-legal" >
+            <specific name="Short Description" > Gain the smite undead power plus a channel divinity power associated with your domain. May use 1/encounter. </specific>
+         </RulesElement>
+         <RulesElement name="Smite Undead" type="Power" internal-id="ID_FMP_POWER_12601" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12601" charelem="2d72bac0" legality="rules-legal" />
+         <RulesElement name="Channel Divinity" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_324" charelem="2d72ba70" legality="rules-legal" >
+            <specific name="Short Description" > Invoke a channel divinity class feature or other power; encounter. </specific>
+         </RulesElement>
+         <RulesElement name="Domain Features" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2988" charelem="2d72a530" legality="rules-legal" >
+            <specific name="Short Description" > Gain domain benefits: special features, 2 at-will attack powers, 1 utility power, and 1 encounter attack power. </specific>
+         </RulesElement>
+         <RulesElement name="Sun Domain" type="Trait Package" internal-id="ID_FMP_TRAIT_PACKAGE_708" charelem="2d72c1a0" legality="rules-legal" />
+         <RulesElement name="Sun Domain Features" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2841" charelem="2d72f760" legality="rules-legal" >
+            <specific name="Short Description" > +2 to death saving throws for self and allies within 5sq.  +2/4/6 hp (by tier) to self or ally in healing word&apos;s burst </specific>
+         </RulesElement>
+         <RulesElement name="Healing Word" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_64" charelem="2d72a850" legality="rules-legal" >
+            <specific name="Short Description" > Gain the healing word power; minor action. </specific>
+         </RulesElement>
+         <RulesElement name="Healing Word" type="Power" internal-id="ID_FMP_POWER_1455" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=1455" charelem="2d72c240" legality="rules-legal" />
+         <RulesElement name="Healing Word" type="CountsAsFeature" internal-id="ID_INTERNAL_COUNTSASFEATURE_HEALING_WORD" charelem="2d72c1f0" legality="rules-legal" />
+         <RulesElement name="Level 1 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2953" charelem="2d72a8f0" legality="rules-legal" >
+            <specific name="Short Description" > Gain one daily power </specific>
+         </RulesElement>
+         <RulesElement name="Inflict Wounds" type="Power" internal-id="ID_FMP_POWER_13922" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13922" charelem="2d72c5b0" legality="rules-legal" />
+         <RulesElement name="Religion" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_RELIGION" charelem="2d72b3e0" legality="rules-legal" />
+         <RulesElement name="Warpriest Implements" type="Grants" internal-id="ID_INTERNAL_GRANTS_WARPRIEST_IMPLEMENTS" charelem="2d72abc0" legality="rules-legal" />
+         <RulesElement name="Implement Proficiency (Holy Symbol)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(HOLY_SYMBOL)" charelem="2d72c830" legality="rules-legal" />
+         <RulesElement name="Essentials Class" type="Internal" internal-id="ID_INTERNAL_INTERNAL_ESSENTIALS_CLASS" charelem="2d72ac10" legality="rules-legal" />
+         <RulesElement name="No Encounter Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS" charelem="2d72c880" legality="rules-legal" />
+         <RulesElement name="No Level 17 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV17_ENCOUNTER_POWER" charelem="2d72c0b0" legality="rules-legal" />
+         <RulesElement name="No Level 7 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV7_ENCOUNTER_POWER" charelem="2d72c560" legality="rules-legal" />
+         <RulesElement name="No Level 3 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV3_ENCOUNTER_POWER" charelem="2d72c150" legality="rules-legal" />
+         <RulesElement name="No Level 1 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV1_ENCOUNTER_POWER" charelem="2d72c2e0" legality="rules-legal" />
+         <RulesElement name="No Level 13 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV13_ENCOUNTER_POWER" charelem="2d72c290" legality="rules-legal" />
+         <RulesElement name="No Level 23 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV23_ENCOUNTER_POWER" charelem="2d72c330" legality="rules-legal" />
+         <RulesElement name="No Level 27 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV27_ENCOUNTER_POWER" charelem="2d72c6a0" legality="rules-legal" />
+         <RulesElement name="No Daily Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_DAILY_POWERS" charelem="2d72c650" legality="rules-legal" />
+         <RulesElement name="No Level 1 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV1_DAILY_POWER" charelem="2d72c6f0" legality="rules-legal" />
+         <RulesElement name="No Level 5 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV5_DAILY_POWER" charelem="2d72c740" legality="rules-legal" />
+         <RulesElement name="No Level 9 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV9_DAILY_POWER" charelem="2d72c920" legality="rules-legal" />
+         <RulesElement name="No Level 15 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV15_DAILY_POWER" charelem="2d72c790" legality="rules-legal" />
+         <RulesElement name="No Level 19 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV19_DAILY_POWER" charelem="2d72c7e0" legality="rules-legal" />
+         <RulesElement name="No Level 25 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV25_DAILY_POWER" charelem="2d72cba0" legality="rules-legal" />
+         <RulesElement name="No Level 29 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV29_DAILY_POWER" charelem="2d72d230" legality="rules-legal" />
+         <RulesElement name="No Utility Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_UTILITY_POWERS" charelem="2d72c600" legality="rules-legal" />
+         <RulesElement name="No Level 2 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV2_UTILITY_POWER" charelem="2d72cc40" legality="rules-legal" />
+         <RulesElement name="No Level 6 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV6_UTILITY_POWER" charelem="2d72cfb0" legality="rules-legal" />
+         <RulesElement name="No Level 10 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV10_UTILITY_POWER" charelem="2d72d2d0" legality="rules-legal" />
+         <RulesElement name="No Level 16 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV16_UTILITY_POWER" charelem="2d72cc90" legality="rules-legal" />
+         <RulesElement name="No Level 22 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV22_UTILITY_POWER" charelem="2d72d140" legality="rules-legal" />
+         <RulesElement name="Warpriest" type="CountsAsClass" internal-id="ID_INTERNAL_COUNTSASCLASS_WARPRIEST" charelem="2d72b4d0" legality="rules-legal" />
+         <RulesElement name="Cleric" type="CountsAsClass" internal-id="ID_INTERNAL_COUNTSASCLASS_CLERIC" charelem="2d72ac60" legality="rules-legal" />
+         <RulesElement name="Diplomacy" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_DIPLOMACY" charelem="2d72a3a0" legality="rules-legal" />
+         <RulesElement name="Arcana" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_ARCANA" charelem="2d72a3f0" legality="rules-legal" />
+         <RulesElement name="Heal" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_HEAL" charelem="2d72a4e0" legality="rules-legal" />
+         <RulesElement name="Ghost Eyes" type="Feat" internal-id="ID_FMP_FEAT_3563" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3563" charelem="2d729630" legality="rules-legal" >
+            <specific name="Short Description" > +2 to attacks vs. invisible creatures; +5 to Perception for actively searching for hidden creatures </specific>
+         </RulesElement>
+         <RulesElement name="Channel Divinity (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2866" charelem="2d72b980" legality="rules-legal" >
+            <specific name="Short Description" > Gain the soothing light power. </specific>
+         </RulesElement>
+         <RulesElement name="Soothing Light" type="Power" internal-id="ID_FMP_POWER_12651" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12651" charelem="2d72f3f0" legality="rules-legal" />
+         <RulesElement name="Blessing of Battle" type="Power" internal-id="ID_FMP_POWER_12647" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12647" charelem="2d72f4e0" legality="rules-legal" />
+         <RulesElement name="Brand of the Sun" type="Power" internal-id="ID_FMP_POWER_12648" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12648" charelem="2d72f7b0" legality="rules-legal" />
+         <RulesElement name="Sun&apos;s Glow" type="Power" internal-id="ID_FMP_POWER_12649" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12649" charelem="2d72f530" legality="rules-legal" />
+         <RulesElement name="Sun Burst" type="Power" internal-id="ID_FMP_POWER_12650" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12650" charelem="2d72f350" legality="rules-legal" />
+         <RulesElement name="2" type="Level" internal-id="ID_INTERNAL_LEVEL_2" charelem="2d72d320" legality="rules-legal" />
+         <RulesElement name="Rod Expertise" type="Feat" internal-id="ID_FMP_FEAT_3522" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3522" charelem="2d72d9b0" legality="rules-legal" >
+            <specific name="Short Description" > +1/+2/+3 (by tier) to implement attacks with rods; +1 to AC and Reflex when holding rod </specific>
+         </RulesElement>
+         <RulesElement name="Level 2 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2954" charelem="2d72a800" legality="rules-legal" >
+            <specific name="Short Description" > Choose one utility power </specific>
+         </RulesElement>
+         <RulesElement name="Veil of Darkness" type="Power" internal-id="ID_FMP_POWER_13924" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13924" charelem="2d72daf0" legality="rules-legal" />
+         <RulesElement name="3" type="Level" internal-id="ID_INTERNAL_LEVEL_3" charelem="2d72d050" legality="rules-legal" />
+         <RulesElement name="Level 3 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3098" charelem="2d72a8a0" legality="rules-legal" >
+            <specific name="Short Description" > Gain domain-associated encounter attack power </specific>
+         </RulesElement>
+         <RulesElement name="Level 3 Sun Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2983" charelem="2d72d820" legality="rules-legal" >
+            <specific name="Short Description" > You gain the resurgent sun power. </specific>
+         </RulesElement>
+         <RulesElement name="Resurgent Sun" type="Power" internal-id="ID_FMP_POWER_12652" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12652" charelem="2d72f2b0" legality="rules-legal" />
+         <RulesElement name="4" type="Level" internal-id="ID_INTERNAL_LEVEL_4" charelem="2d72cd30" legality="rules-legal" />
+         <RulesElement name="Hidden Sniper" type="Feat" internal-id="ID_FMP_FEAT_3520" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3520" charelem="2d72d5a0" legality="rules-legal" >
+            <specific name="Short Description" > Partial concealment from target grants CA with ranged attacks </specific>
+         </RulesElement>
+         <RulesElement name="Strength" type="Ability Increase (Level 4)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_4)_STRENGTH" charelem="2d72d3c0" legality="rules-legal" />
+         <RulesElement name="Constitution" type="Ability Increase (Level 4)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_4)_CONSTITUTION" charelem="2d72d5f0" legality="rules-legal" />
+         <RulesElement name="Holy Cleansing" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2739" charelem="2d72a580" legality="rules-legal" >
+            <specific name="Short Description" > You gain the holy cleansing power. </specific>
+         </RulesElement>
+         <RulesElement name="Holy Cleansing" type="Power" internal-id="ID_FMP_POWER_12608" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12608" charelem="2d72d460" legality="rules-legal" />
+         <RulesElement name="5" type="Level" internal-id="ID_INTERNAL_LEVEL_5" charelem="2d72cd80" legality="rules-legal" />
+         <RulesElement name="Level 5 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2955" charelem="2d72a990" legality="rules-legal" >
+            <specific name="Short Description" > Choose one daily power </specific>
+         </RulesElement>
+         <RulesElement name="Servitude in Death" type="Power" internal-id="ID_FMP_POWER_13925" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13925" charelem="2d72d6e0" legality="rules-legal" />
+         <RulesElement name="Level 5 Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3099" charelem="2d72a940" legality="rules-legal" >
+            <specific name="Short Description" > Gain a feature associated with your domain. </specific>
+         </RulesElement>
+         <RulesElement name="Level 5 Sun Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2984" charelem="2d72dc30" legality="rules-legal" >
+            <specific name="Short Description" > When you use healing word, the target of the power gains temporary hit points equal to your Constitution modifier. </specific>
+         </RulesElement>
+         <RulesElement name="6" type="Level" internal-id="ID_INTERNAL_LEVEL_6" charelem="2d72d370" legality="rules-legal" />
+         <RulesElement name="Spear Expertise" type="Feat" internal-id="ID_FMP_FEAT_3150" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3150" charelem="2d72e1d0" legality="rules-legal" >
+            <specific name="Short Description" > +1/+2/+3 (by tier) to weapon attacks with spears; +1/+2/+3 (by tier) to weapon damage with spear when charging </specific>
+         </RulesElement>
+         <RulesElement name="Level 6 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2956" charelem="2d72a9e0" legality="rules-legal" >
+            <specific name="Short Description" > Choose one utility power </specific>
+         </RulesElement>
+         <RulesElement name="Mark of Victory" type="Power" internal-id="ID_FMP_POWER_12613" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12613" charelem="2d72e040" legality="rules-legal" />
+         <RulesElement name="7" type="Level" internal-id="ID_INTERNAL_LEVEL_7" charelem="2d72ce70" legality="rules-legal" />
+         <RulesElement name="Level 7 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3100" charelem="2d72ae90" legality="rules-legal" >
+            <specific name="Short Description" > Gain domain-associated encounter attack power </specific>
+         </RulesElement>
+         <RulesElement name="Level 7 Sun Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2986" charelem="2d72dff0" legality="rules-legal" >
+            <specific name="Short Description" > Gain the searing brand power. </specific>
+         </RulesElement>
+         <RulesElement name="Searing Brand" type="Power" internal-id="ID_FMP_POWER_12653" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12653" charelem="2d72f3a0" legality="rules-legal" />
+         <RulesElement name="8" type="Level" internal-id="ID_INTERNAL_LEVEL_8" charelem="2d72d1e0" legality="rules-legal" />
+         <RulesElement name="Heavy Blade Expertise" type="Feat" internal-id="ID_FMP_FEAT_3141" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3141" charelem="2d72df00" legality="rules-legal" >
+            <specific name="Short Description" > +1/+2/+3 (by tier) to weapon attacks with heavy blades; +2 to defenses against OAs when wielding heavy blade </specific>
+         </RulesElement>
+         <RulesElement name="Wisdom" type="Ability Increase (Level 8)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_8)_WISDOM" charelem="2d72dfa0" legality="rules-legal" />
+         <RulesElement name="Intelligence" type="Ability Increase (Level 8)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_8)_INTELLIGENCE" charelem="2d72e4a0" legality="rules-legal" />
+         <RulesElement name="Resurrection" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2741" charelem="2d72acb0" legality="rules-legal" >
+            <specific name="Short Description" > You gain the resurrection power. </specific>
+         </RulesElement>
+         <RulesElement name="Resurrection" type="Power" internal-id="ID_FMP_POWER_12614" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12614" charelem="2d72e540" legality="rules-legal" />
+         <RulesElement name="9" type="Level" internal-id="ID_INTERNAL_LEVEL_9" charelem="2d72cab0" legality="rules-legal" />
+         <RulesElement name="Level 9 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2957" charelem="2d72b110" legality="rules-legal" >
+            <specific name="Short Description" > Choose one daily power </specific>
+         </RulesElement>
+         <RulesElement name="Vengeful Ghosts" type="Power" internal-id="ID_FMP_POWER_13929" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13929" charelem="2d72e630" legality="rules-legal" />
+         <RulesElement name="10" type="Level" internal-id="ID_INTERNAL_LEVEL_10" charelem="2d72d870" legality="rules-legal" />
+         <RulesElement name="Holy Symbol Expertise" type="Feat" internal-id="ID_FMP_FEAT_3565" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3565" charelem="2d72e720" legality="rules-legal" >
+            <specific name="Short Description" > +1/+2/+3 (by tier) to holy symbol implement attacks; when you attack with holy symbol, don&apos;t grant CA until SoNT unless you use effect that makes you grant CA </specific>
+         </RulesElement>
+         <RulesElement name="Level 10 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2958" charelem="2d72b2f0" legality="rules-legal" >
+            <specific name="Short Description" > Choose one utility power </specific>
+         </RulesElement>
+         <RulesElement name="Battle Surge" type="Power" internal-id="ID_FMP_POWER_12618" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12618" charelem="2d72de10" legality="rules-legal" />
+         <RulesElement name="Level 10 Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3101" charelem="2d72aee0" legality="rules-legal" >
+            <specific name="Short Description" > Gain a feature associated with your domain. </specific>
+         </RulesElement>
+         <RulesElement name="Level 10 Sun Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2985" charelem="2d72ecc0" legality="rules-legal" >
+            <specific name="Short Description" > If using a divine encounter attack power with the radiant keyword, you have combat advantage against the targets. </specific>
+         </RulesElement>
+         <RulesElement name="11" type="Level" internal-id="ID_INTERNAL_LEVEL_11" charelem="2d72d410" legality="rules-legal" />
+         <RulesElement name="Paragon" type="Tier" internal-id="ID_INTERNAL_TIER_PARAGON" charelem="2d72ed10" legality="rules-legal" />
+         <RulesElement name="Stoneroot&apos;s Endurance" type="Feat" internal-id="ID_FMP_FEAT_3523" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3523" charelem="2d72ef40" legality="rules-legal" >
+            <specific name="Short Description" > On crit against you, roll d20: 10+ converts to normal hit </specific>
+         </RulesElement>
+         <RulesElement name="Devout Warpriest" type="Paragon Path" internal-id="ID_FMP_PARAGON_PATH_710" url="http://www.wizards.com/dndinsider/compendium/paragonpath.aspx?id=710" charelem="2d72ee50" legality="rules-legal" />
+         <RulesElement name="Divine Resurgence" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3493" charelem="2d72e950" legality="rules-legal" >
+            <specific name="Short Description" > You gain the divine resurgence power. </specific>
+         </RulesElement>
+         <RulesElement name="Divine Resurgence" type="Power" internal-id="ID_FMP_POWER_12621" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12621" charelem="2d72efe0" legality="rules-legal" />
+         <RulesElement name="Transcendent Blessing" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2828" charelem="2d72ea90" legality="rules-legal" >
+            <specific name="Short Description" > You learn the Supernal language. You also gain a benefit associated with your domain. </specific>
+         </RulesElement>
+         <RulesElement name="Supernal" type="Language" internal-id="ID_FMP_LANGUAGE_8" charelem="2d72e900" legality="rules-legal" />
+         <RulesElement name="Devout Action" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2829" charelem="2d72e8b0" legality="rules-legal" >
+            <specific name="Short Description" > You gain a benefit associated with your domain. </specific>
+         </RulesElement>
+         <RulesElement name="Transcendent Blessing (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2750" charelem="2d72ee00" legality="rules-legal" >
+            <specific name="Short Description" > When you use brand of the sun, the saving throw is made with a +2 power bonus. </specific>
+         </RulesElement>
+         <RulesElement name="Devout Action (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2749" charelem="2d72ec70" legality="rules-legal" >
+            <specific name="Short Description" > Spend action point for an action: bloodied allies (self included) within 5 sq. regain hp equal to 5 + your Wis mod </specific>
+         </RulesElement>
+      </RulesElementTally>
+
+
+      <!--
+         The tally of the character&apos;s loot
+      -->
+      <LootTally>
+      </LootTally>
+
+      <!--
+         The fields for your powers. Each power is then followed
+         by the stats with that power paired with each legal weapon.
+         The weapons are listed in priority as the builder sees it.
+         Particularly, the first weapon listed is the default.
+      -->
+      <PowerStats>
+         <Power name="Melee Basic Attack" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 7 </AttackBonus>
+               <Damage> 1d4+2 </Damage>
+               <AttackStat> Strength </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +2 Strength modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +2 Strength modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Ranged Basic Attack" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 5 </AttackBonus>
+               <Damage> 1d4 </Damage>
+               <AttackStat> Dexterity </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +0 Dexterity modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +0 Dexterity modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Bull Rush Attack" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 7 </AttackBonus>
+               <Damage>  </Damage>
+               <AttackStat> Strength </AttackStat>
+               <Defense> Fortitude </Defense>
+               <HitComponents> +2 Strength modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> 
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Grab Attack" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 7 </AttackBonus>
+               <Damage>  </Damage>
+               <AttackStat> Strength </AttackStat>
+               <Defense> Reflex </Defense>
+               <HitComponents> +2 Strength modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> 
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Opportunity Attack" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Opportunity Action </specific>
+         </Power>
+
+         <Power name="Second Wind" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Standard Action </specific>
+         </Power>
+
+         <Power name="Heroic Effort" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > No Action </specific>
+         </Power>
+
+         <Power name="Smite Undead" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 3d4+5 </Damage>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> Will </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Healing Word" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Minor Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 5 </AttackBonus>
+               <Damage>  </Damage>
+               <AttackStat> Unknown </AttackStat>
+               <Defense> Unknown </Defense>
+               <HitComponents> +5 half your level.
+
+               </HitComponents>
+               <DamageComponents> 
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Inflict Wounds" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Standard Action </specific>
+         </Power>
+
+         <Power name="Soothing Light" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+         <Power name="Blessing of Battle" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 1d4+5 </Damage>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Brand of the Sun" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 1d4+5 </Damage>
+               <DamageType> Radiant </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Sun&apos;s Glow" >
+            <specific name="Power Usage" > At-Will </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+         <Power name="Sun Burst" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 1d4+5 </Damage>
+               <DamageType> Radiant </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Veil of Darkness" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+         <Power name="Resurgent Sun" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 2d4+5 </Damage>
+               <DamageType> Radiant </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Holy Cleansing" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+         <Power name="Servitude in Death" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 2d8+5 </Damage>
+               <DamageType> Necrotic </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> Will </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Mark of Victory" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+         <Power name="Searing Brand" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 1d4+5 </Damage>
+               <DamageType> Radiant </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> AC </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Resurrection" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 5 </AttackBonus>
+               <Damage>  </Damage>
+               <AttackStat> Unknown </AttackStat>
+               <Defense> Unknown </Defense>
+               <HitComponents> +5 half your level.
+
+               </HitComponents>
+               <DamageComponents> 
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Vengeful Ghosts" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 10 </AttackBonus>
+               <Damage> 2d8+5 </Damage>
+               <DamageType> Necrotic </DamageType>
+               <AttackStat> Wisdom </AttackStat>
+               <Defense> Will </Defense>
+               <HitComponents> +5 Wisdom modifier.
++5 half your level.
+
+               </HitComponents>
+               <DamageComponents> +5 Wisdom modifier.
+
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Battle Surge" >
+            <specific name="Power Usage" > Daily </specific>
+            <specific name="Action Type" > Standard Action </specific>
+            <Weapon name="Unarmed" >
+               <AttackBonus> 5 </AttackBonus>
+               <Damage>  </Damage>
+               <AttackStat> Unknown </AttackStat>
+               <Defense> Unknown </Defense>
+               <HitComponents> +5 half your level.
+
+               </HitComponents>
+               <DamageComponents> 
+               </DamageComponents>
+               <Conditions> +2 to attack rolls against invisible creatures - Ghost Eyes.               </Conditions>
+            </Weapon>
+         </Power>
+
+         <Power name="Divine Resurgence" >
+            <specific name="Power Usage" > Encounter </specific>
+            <specific name="Action Type" > Minor Action </specific>
+         </Power>
+
+      </PowerStats>
+
+
+      <!--
+         The character&apos;s companions
+      -->
+      <Companions>
+      </Companions>
+
+
+      <!--
+         The character&apos;s journal entries
+      -->
+      <Journal>
+      </Journal>
+
+   </CharacterSheet>
+
+   <D20CampaignSetting name="" >
+      <!--
+         Dungeons and Dragons Insider: Character Builder campaign save file
+      -->
+   </D20CampaignSetting>
+
+
+   <!--
+      Level tags are an internal tree of rules elements, see RulesElementTally
+      above for the final list of rules elements,  taking into account
+      retraining, etc.
+   -->
+   <Level>
+      <RulesElement name="1" type="Level" internal-id="ID_INTERNAL_LEVEL_1" charelem="2d728eb0" legality="rules-legal" >
+         <RulesElement name="Level1Rules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_LEVEL1RULES" charelem="2d7290e0" legality="rules-legal" >
+            <RulesElement name="SkillRules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_SKILLRULES" charelem="2d7296d0" legality="rules-legal" >
+               <RulesElement name="Acrobatics" type="Skill" internal-id="ID_FMP_SKILL_1" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=1" charelem="2d728fa0" legality="rules-legal" />
+               <RulesElement name="Arcana" type="Skill" internal-id="ID_FMP_SKILL_2" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=2" charelem="2d729270" legality="rules-legal" />
+               <RulesElement name="Bluff" type="Skill" internal-id="ID_FMP_SKILL_3" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=3" charelem="2d729040" legality="rules-legal" />
+               <RulesElement name="Diplomacy" type="Skill" internal-id="ID_FMP_SKILL_6" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=6" charelem="2d7292c0" legality="rules-legal" />
+               <RulesElement name="Dungeoneering" type="Skill" internal-id="ID_FMP_SKILL_7" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=7" charelem="2d729360" legality="rules-legal" />
+               <RulesElement name="Endurance" type="Skill" internal-id="ID_FMP_SKILL_8" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=8" charelem="2d7293b0" legality="rules-legal" />
+               <RulesElement name="Heal" type="Skill" internal-id="ID_FMP_SKILL_9" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=9" charelem="2d729810" legality="rules-legal" />
+               <RulesElement name="History" type="Skill" internal-id="ID_FMP_SKILL_11" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=11" charelem="2d729cc0" legality="rules-legal" />
+               <RulesElement name="Insight" type="Skill" internal-id="ID_FMP_SKILL_13" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=13" charelem="2d729d10" legality="rules-legal" />
+               <RulesElement name="Intimidate" type="Skill" internal-id="ID_FMP_SKILL_14" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=14" charelem="2d729db0" legality="rules-legal" />
+               <RulesElement name="Nature" type="Skill" internal-id="ID_FMP_SKILL_16" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=16" charelem="2d729b30" legality="rules-legal" />
+               <RulesElement name="Perception" type="Skill" internal-id="ID_FMP_SKILL_17" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=17" charelem="2d729ef0" legality="rules-legal" />
+               <RulesElement name="Religion" type="Skill" internal-id="ID_FMP_SKILL_18" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=18" charelem="2d729f90" legality="rules-legal" />
+               <RulesElement name="Stealth" type="Skill" internal-id="ID_FMP_SKILL_20" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=20" charelem="2d729f40" legality="rules-legal" />
+               <RulesElement name="Streetwise" type="Skill" internal-id="ID_FMP_SKILL_21" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=21" charelem="2d729ae0" legality="rules-legal" />
+               <RulesElement name="Thievery" type="Skill" internal-id="ID_FMP_SKILL_23" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=23" charelem="2d7297c0" legality="rules-legal" />
+               <RulesElement name="Athletics" type="Skill" internal-id="ID_FMP_SKILL_27" url="http://www.wizards.com/dndinsider/compendium/skill.aspx?id=27" charelem="2d729a90" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Heroic" type="Tier" internal-id="ID_INTERNAL_TIER_HEROIC" charelem="2d728f00" legality="rules-legal" />
+            <RulesElement name="Melee Basic Attack" type="Power" internal-id="ID_INTERNAL_POWER_MELEE_BASIC_ATTACK" charelem="2d729720" legality="rules-legal" />
+            <RulesElement name="Ranged Basic Attack" type="Power" internal-id="ID_INTERNAL_POWER_RANGED_BASIC_ATTACK" charelem="2d729770" legality="rules-legal" />
+            <RulesElement name="Bull Rush Attack" type="Power" internal-id="ID_INTERNAL_POWER_BULL_RUSH_ATTACK" charelem="2d728dc0" legality="rules-legal" />
+            <RulesElement name="Grab Attack" type="Power" internal-id="ID_INTERNAL_POWER_GRAB_ATTACK" charelem="2d729220" legality="rules-legal" />
+            <RulesElement name="Opportunity Attack" type="Power" internal-id="ID_INTERNAL_POWER_OPPORTUNITY_ATTACK" charelem="2d728e10" legality="rules-legal" />
+            <RulesElement name="Second Wind" type="Power" internal-id="ID_KDM_POWER_SECOND_WIND" charelem="2d728f50" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="DetailsRules" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_DETAILSRULES" charelem="2d728ff0" legality="rules-legal" >
+            <RulesElement name="" type="" charelem="2d729e50" legality="rules-legal" />
+            <RulesElement name="" type="" charelem="2d729e00" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="Expansion1" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION1" charelem="2d729450" legality="rules-legal" >
+            <RulesElement name="" type="" charelem="2d729d60" legality="rules-legal" />
+            <RulesElement name="Background Benefit" type="Internal" internal-id="ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT" charelem="2d72a120" legality="rules-legal" >
+               <RulesElement name="" type="" charelem="2d7299a0" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="" type="" charelem="2d729fe0" legality="rules-legal" />
+            <RulesElement name="" type="" charelem="2d72a170" legality="rules-legal" />
+            <RulesElement name="" type="" charelem="2d729c20" legality="rules-legal" />
+            <RulesElement name="" type="" charelem="2d729860" legality="rules-legal" />
+            <RulesElement name="" type="" charelem="2d729900" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="Expansion2" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION2" charelem="2d729590" legality="rules-legal" >
+            <RulesElement name="" type="" charelem="2d729ea0" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="Expansion3" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION3" charelem="2d728e60" legality="rules-legal" />
+         <RulesElement name="Expansion4" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION4" charelem="2d729310" legality="rules-legal" />
+         <RulesElement name="Expansion5" type="Level1Rules" internal-id="ID_INTERNAL_LEVEL1RULES_EXPANSION5" charelem="2d729090" legality="rules-legal" />
+         <RulesElement name="Human" type="Race" internal-id="ID_FMP_RACE_7" url="http://www.wizards.com/dndinsider/compendium/race.aspx?id=7" charelem="2d729180" legality="rules-legal" >
+            <RulesElement name="Human" type="Grants" internal-id="ID_INTERNAL_GRANTS_HUMAN" charelem="2d72a030" legality="rules-legal" >
+               <RulesElement name="Medium" type="Size" internal-id="ID_INTERNAL_SIZE_MEDIUM" charelem="2d72a0d0" legality="rules-legal" />
+               <RulesElement name="Normal" type="Vision" internal-id="ID_INTERNAL_VISION_NORMAL" charelem="2d7298b0" legality="rules-legal" />
+               <RulesElement name="Bonus Feat" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_29" charelem="2d729950" legality="rules-legal" >
+                  <RulesElement name="Frozen Soul" type="Feat" internal-id="ID_FMP_FEAT_3562" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3562" charelem="2d72a260" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Bonus Skill" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_34" charelem="2d7299f0" legality="rules-legal" >
+                  <RulesElement name="Insight" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_INSIGHT" charelem="2d72a620" legality="rules-legal" />
+                  <RulesElement name="" type="" charelem="2d72ab70" legality="rules-legal" />
+                  <RulesElement name="" type="" charelem="2d72a670" legality="rules-legal" />
+                  <RulesElement name="" type="" charelem="2d72a1c0" legality="rules-legal" />
+                  <RulesElement name="" type="" charelem="2d72a440" legality="rules-legal" />
+                  <RulesElement name="" type="" charelem="2d72a490" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Human Defense Bonuses" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_646" charelem="2d729a40" legality="rules-legal" />
+               <RulesElement name="Human Power Selection" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_2966" charelem="2d729b80" legality="rules-legal" >
+                  <RulesElement name="Heroic Effort" type="Racial Trait" internal-id="ID_FMP_RACIAL_TRAIT_2965" charelem="2d72a350" legality="rules-legal" >
+                     <RulesElement name="Heroic Effort" type="Power" internal-id="ID_FMP_POWER_13213" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13213" charelem="2d72f710" legality="rules-legal" />
+                  </RulesElement>
+               </RulesElement>
+               <RulesElement name="Common" type="Language" internal-id="ID_FMP_LANGUAGE_1" charelem="2d729c70" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Strength" type="Race Ability Bonus" internal-id="ID_INTERNAL_RACE_ABILITY_BONUS_STRENGTH" charelem="2d72a080" legality="rules-legal" />
+            <RulesElement name="Dwarven" type="Language" internal-id="ID_FMP_LANGUAGE_3" charelem="2d729bd0" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="Warpriest" type="Class" internal-id="ID_FMP_CLASS_705" url="http://www.wizards.com/dndinsider/compendium/class.aspx?id=705" charelem="2d7294f0" legality="rules-legal" >
+            <RulesElement name="Warpriest" type="Grants" internal-id="ID_INTERNAL_GRANTS_WARPRIEST" charelem="2d72a6c0" legality="rules-legal" >
+               <RulesElement name="Leader" type="Role" internal-id="ID_FMP_ROLE_2" charelem="2d72a210" legality="rules-legal" />
+               <RulesElement name="Divine" type="Power Source" internal-id="ID_FMP_POWER_SOURCE_3" charelem="2d72a710" legality="rules-legal" />
+               <RulesElement name="Armor Proficiency (Cloth)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CLOTH)" charelem="2d72a300" legality="rules-legal" />
+               <RulesElement name="Armor Proficiency (Leather)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)" charelem="2d72a760" legality="rules-legal" />
+               <RulesElement name="Armor Proficiency (Hide)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)" charelem="2d72aad0" legality="rules-legal" />
+               <RulesElement name="Armor Proficiency (Chainmail)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)" charelem="2d72ab20" legality="rules-legal" />
+               <RulesElement name="Shield Proficiency (Heavy)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(HEAVY)" charelem="2d72aa80" legality="rules-legal" />
+               <RulesElement name="Shield Proficiency (Light)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(LIGHT)" charelem="2d72a2b0" legality="rules-legal" >
+                  <RulesElement name="Shield Proficiency (Spiked)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(SPIKED)" charelem="2d72afd0" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Simple Melee" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SIMPLE_MELEE" charelem="2d72a7b0" legality="rules-legal" >
+                  <RulesElement name="Weapon Proficiency (Club)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLUB)" charelem="2d72b430" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Dagger)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DAGGER)" charelem="2d72ada0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Javelin)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(JAVELIN)" charelem="2d72b480" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Mace)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MACE)" charelem="2d72b020" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Sickle)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SICKLE)" charelem="2d72b250" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Spear)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPEAR)" charelem="2d72af80" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Greatclub)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(GREATCLUB)" charelem="2d72b070" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Morningstar)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(MORNINGSTAR)" charelem="2d72b160" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Quarterstaff)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(QUARTERSTAFF)" charelem="2d72b520" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Scythe)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SCYTHE)" charelem="2d72b1b0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Spiked gauntlet)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SPIKED_GAUNTLET)" charelem="2d72b200" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Claw Fighter Claw)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLAW_FIGHTER_CLAW)" charelem="2d72bbb0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Shadowblade)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHADOWBLADE)" charelem="2d72b750" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Climbing Claw)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CLIMBING_CLAW)" charelem="2d72bb10" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Dragontooth Shield (heroic tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DRAGONTOOTH_SHIELD_(HEROIC_TIER))" charelem="2d72bde0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Fighting Shield (heroic tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(FIGHTING_SHIELD_(HEROIC_TIER))" charelem="2d72bf20" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Soul Shield (paragon tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SOUL_SHIELD_(PARAGON_TIER))" charelem="2d72bd40" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Sun Shield (paragon tier))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SUN_SHIELD_(PARAGON_TIER))" charelem="2d72bb60" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Rod of Seven Parts (Weapon))" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(ROD_OF_SEVEN_PARTS_(WEAPON))" charelem="2d72b7a0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Talid)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(TALID)" charelem="2d72be30" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Wrist Razors)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WRIST_RAZORS)" charelem="2d72b7f0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Widow&apos;s Knife)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(WIDOW&apos;S_KNIFE)" charelem="2d72bc00" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Light Mace)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(LIGHT_MACE)" charelem="2d72be80" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Short Spear)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SHORT_SPEAR)" charelem="2d72b840" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Simple Ranged" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_SIMPLE_RANGED" charelem="2d72a5d0" legality="rules-legal" >
+                  <RulesElement name="Weapon Proficiency (Hand Crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(HAND_CROSSBOW)" charelem="2d72bcf0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Sling)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(SLING)" charelem="2d72bc50" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(CROSSBOW)" charelem="2d72bca0" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Repeating crossbow)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(REPEATING_CROSSBOW)" charelem="2d72bd90" legality="rules-legal" />
+                  <RulesElement name="Weapon Proficiency (Dejada)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_WEAPON_PROFICIENCY_(DEJADA)" charelem="2d72bf70" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Channel Divinity Powers" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2740" charelem="2d72aa30" legality="rules-legal" >
+                  <RulesElement name="Smite Undead" type="Power" internal-id="ID_FMP_POWER_12601" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12601" charelem="2d72bac0" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Storm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2865" charelem="2d72b930" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2866" charelem="2d72b980" legality="rules-legal" >
+                     <RulesElement name="Soothing Light" type="Power" internal-id="ID_FMP_POWER_12651" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12651" charelem="2d72f3f0" legality="rules-legal" />
+                  </RulesElement>
+                  <RulesElement name="Channel Divinity (Earth)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3439" charelem="2d72b9d0" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Death)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3715" charelem="2d72bed0" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Corellon)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3969" charelem="2d72b5c0" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Oghma)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3984" charelem="2d72b610" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Selûne)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4000" charelem="2d72b660" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Torm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4015" charelem="2d72ba20" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity (Domination)" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-1" charelem="2d72b6b0" legality="rules-legal" />
+                  <RulesElement name="Channel Divinity" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_324" charelem="2d72ba70" legality="rules-legal" >
+                     <RulesElement name="" type="" charelem="2d72b700" legality="rules-legal" />
+                     <RulesElement name="" type="" charelem="2d72b890" legality="rules-legal" />
+                     <RulesElement name="Divine Mettle" type="Power" internal-id="ID_FMP_POWER_1746" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=1746" charelem="2d72b8e0" legality="rules-legal" />
+                     <RulesElement name="Divine Strength" type="Power" internal-id="ID_FMP_POWER_1747" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=1747" charelem="2d72c100" legality="rules-legal" />
+                     <RulesElement name="Abjure Undead" type="Power" internal-id="ID_FMP_POWER_5330" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=5330" charelem="2d72c4c0" legality="rules-legal" />
+                     <RulesElement name="Divine Guidance" type="Power" internal-id="ID_FMP_POWER_5331" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=5331" charelem="2d72c010" legality="rules-legal" />
+                     <RulesElement name="Rebuke Undead" type="Power" internal-id="ID_FMP_POWER_5186" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=5186" charelem="2d72c8d0" legality="rules-legal" />
+                  </RulesElement>
+               </RulesElement>
+               <RulesElement name="Domain Features" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2988" charelem="2d72a530" legality="rules-legal" >
+                  <RulesElement name="Sun Domain" type="Trait Package" internal-id="ID_FMP_TRAIT_PACKAGE_708" charelem="2d72c1a0" legality="rules-legal" >
+                     <RulesElement name="Sun Domain Features" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2841" charelem="2d72f760" legality="rules-legal" >
+                        <RulesElement name="Blessing of Battle" type="Power" internal-id="ID_FMP_POWER_12647" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12647" charelem="2d72f4e0" legality="rules-legal" />
+                        <RulesElement name="Brand of the Sun" type="Power" internal-id="ID_FMP_POWER_12648" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12648" charelem="2d72f7b0" legality="rules-legal" />
+                        <RulesElement name="Sun&apos;s Glow" type="Power" internal-id="ID_FMP_POWER_12649" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12649" charelem="2d72f530" legality="rules-legal" />
+                        <RulesElement name="Sun Burst" type="Power" internal-id="ID_FMP_POWER_12650" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12650" charelem="2d72f350" legality="rules-legal" />
+                     </RulesElement>
+                  </RulesElement>
+               </RulesElement>
+               <RulesElement name="Healing Word" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_64" charelem="2d72a850" legality="rules-legal" >
+                  <RulesElement name="Healing Word" type="Power" internal-id="ID_FMP_POWER_1455" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=1455" charelem="2d72c240" legality="rules-legal" />
+                  <RulesElement name="Healing Word" type="CountsAsFeature" internal-id="ID_INTERNAL_COUNTSASFEATURE_HEALING_WORD" charelem="2d72c1f0" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 1 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2953" charelem="2d72a8f0" legality="rules-legal" >
+                  <RulesElement name="Inflict Wounds" type="Power" internal-id="ID_FMP_POWER_13922" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13922" charelem="2d72c5b0" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 2 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2954" charelem="2d72a800" legality="rules-legal" >
+                  <RulesElement name="Veil of Darkness" type="Power" internal-id="ID_FMP_POWER_13924" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13924" charelem="2d72daf0" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 3 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3098" charelem="2d72a8a0" legality="rules-legal" >
+                  <RulesElement name="Level 3 Storm Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2969" charelem="2d72dcd0" legality="rules-legal" />
+                  <RulesElement name="Level 3 Sun Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2983" charelem="2d72d820" legality="rules-legal" >
+                     <RulesElement name="Resurgent Sun" type="Power" internal-id="ID_FMP_POWER_12652" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12652" charelem="2d72f2b0" legality="rules-legal" />
+                  </RulesElement>
+                  <RulesElement name="Level 3 Earth Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3440" charelem="2d72d780" legality="rules-legal" />
+                  <RulesElement name="Level 3 Death Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3716" charelem="2d72db40" legality="rules-legal" />
+                  <RulesElement name="Level 3 Corellon Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3971" charelem="2d72d550" legality="rules-legal" />
+                  <RulesElement name="Level 3 Oghma Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3986" charelem="2d72d960" legality="rules-legal" />
+                  <RulesElement name="Level 3 Selûne Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4001" charelem="2d72db90" legality="rules-legal" />
+                  <RulesElement name="Level 3 Torm Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4016" charelem="2d72dd70" legality="rules-legal" />
+                  <RulesElement name="Level 3 Domination Domain Encounter Power" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-3" charelem="2d72d640" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Holy Cleansing" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2739" charelem="2d72a580" legality="rules-legal" >
+                  <RulesElement name="Holy Cleansing" type="Power" internal-id="ID_FMP_POWER_12608" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12608" charelem="2d72d460" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 5 Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3099" charelem="2d72a940" legality="rules-legal" >
+                  <RulesElement name="Level 5 Storm Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2968" charelem="2d72d730" legality="rules-legal" />
+                  <RulesElement name="Level 5 Sun Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2984" charelem="2d72dc30" legality="rules-legal" />
+                  <RulesElement name="Level 5 Earth Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3442" charelem="2d72d7d0" legality="rules-legal" />
+                  <RulesElement name="Level 5 Death Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3717" charelem="2d72da00" legality="rules-legal" />
+                  <RulesElement name="Level 5 Corellon Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3972" charelem="2d72dc80" legality="rules-legal" />
+                  <RulesElement name="Level 5 Oghma Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3987" charelem="2d72e090" legality="rules-legal" />
+                  <RulesElement name="Level 5 Selûne Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4002" charelem="2d72e270" legality="rules-legal" />
+                  <RulesElement name="Level 5 Torm Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4017" charelem="2d72e0e0" legality="rules-legal" />
+                  <RulesElement name="Level 5 Domination Domain Feature" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-4" charelem="2d72e680" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 5 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2955" charelem="2d72a990" legality="rules-legal" >
+                  <RulesElement name="Servitude in Death" type="Power" internal-id="ID_FMP_POWER_13925" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13925" charelem="2d72d6e0" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 6 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2956" charelem="2d72a9e0" legality="rules-legal" >
+                  <RulesElement name="Mark of Victory" type="Power" internal-id="ID_FMP_POWER_12613" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12613" charelem="2d72e040" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 7 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3100" charelem="2d72ae90" legality="rules-legal" >
+                  <RulesElement name="Level 7 Storm Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2970" charelem="2d72e2c0" legality="rules-legal" />
+                  <RulesElement name="Level 7 Sun Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2986" charelem="2d72dff0" legality="rules-legal" >
+                     <RulesElement name="Searing Brand" type="Power" internal-id="ID_FMP_POWER_12653" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12653" charelem="2d72f3a0" legality="rules-legal" />
+                  </RulesElement>
+                  <RulesElement name="Level 7 Earth Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3443" charelem="2d72e310" legality="rules-legal" />
+                  <RulesElement name="Level 7 Death Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3718" charelem="2d72de60" legality="rules-legal" />
+                  <RulesElement name="Level 7 Corellon Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3973" charelem="2d72e360" legality="rules-legal" />
+                  <RulesElement name="Level 7 Oghma Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3988" charelem="2d72e180" legality="rules-legal" />
+                  <RulesElement name="Level 7 Selûne Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4003" charelem="2d72e3b0" legality="rules-legal" />
+                  <RulesElement name="Level 7 Torm Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4018" charelem="2d72e450" legality="rules-legal" />
+                  <RulesElement name="Level 7 Domination Domain Encounter Power" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-5" charelem="2d72e130" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Resurrection" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2741" charelem="2d72acb0" legality="rules-legal" >
+                  <RulesElement name="Resurrection" type="Power" internal-id="ID_FMP_POWER_12614" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12614" charelem="2d72e540" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 9 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2957" charelem="2d72b110" legality="rules-legal" >
+                  <RulesElement name="Vengeful Ghosts" type="Power" internal-id="ID_FMP_POWER_13929" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=13929" charelem="2d72e630" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 10 Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3101" charelem="2d72aee0" legality="rules-legal" >
+                  <RulesElement name="Level 10 Storm Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2971" charelem="2d72df50" legality="rules-legal" />
+                  <RulesElement name="Level 10 Sun Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2985" charelem="2d72ecc0" legality="rules-legal" />
+                  <RulesElement name="Level 10 Earth Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3444" charelem="2d72eb30" legality="rules-legal" />
+                  <RulesElement name="Level 10 Death Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3719" charelem="2d72ef90" legality="rules-legal" />
+                  <RulesElement name="Level 10 Corellon Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3974" charelem="2d72eef0" legality="rules-legal" />
+                  <RulesElement name="Level 10 Oghma Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3989" charelem="2d72e7c0" legality="rules-legal" />
+                  <RulesElement name="Level 10 Selûne Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4004" charelem="2d72f0d0" legality="rules-legal" />
+                  <RulesElement name="Level 10 Torm Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4019" charelem="2d72ed60" legality="rules-legal" />
+                  <RulesElement name="Level 10 Domination Domain Feature" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-6" charelem="2d72e860" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 10 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2958" charelem="2d72b2f0" legality="rules-legal" >
+                  <RulesElement name="Battle Surge" type="Power" internal-id="ID_FMP_POWER_12618" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12618" charelem="2d72de10" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Level 13 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3102" charelem="2d72b2a0" legality="rules-legal" />
+               <RulesElement name="Level 15 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2959" charelem="2d72adf0" legality="rules-legal" />
+               <RulesElement name="Level 16 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2960" charelem="2d72b340" legality="rules-legal" />
+               <RulesElement name="Level 17 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3103" charelem="2d72b390" legality="rules-legal" />
+               <RulesElement name="Level 19 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2961" charelem="2d72af30" legality="rules-legal" />
+               <RulesElement name="Level 22 Warpriest Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2962" charelem="2d72b0c0" legality="rules-legal" />
+               <RulesElement name="Level 23 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3104" charelem="2d72b570" legality="rules-legal" />
+               <RulesElement name="Level 25 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2963" charelem="2d72ae40" legality="rules-legal" />
+               <RulesElement name="Level 27 Domain Encounter Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3105" charelem="2d72ad00" legality="rules-legal" />
+               <RulesElement name="Level 29 Warpriest Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2964" charelem="2d72ad50" legality="rules-legal" />
+               <RulesElement name="Religion" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_RELIGION" charelem="2d72b3e0" legality="rules-legal" />
+               <RulesElement name="Warpriest Implements" type="Grants" internal-id="ID_INTERNAL_GRANTS_WARPRIEST_IMPLEMENTS" charelem="2d72abc0" legality="rules-legal" >
+                  <RulesElement name="Implement Proficiency (Holy Symbol)" type="Proficiency" internal-id="ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(HOLY_SYMBOL)" charelem="2d72c830" legality="rules-legal" />
+               </RulesElement>
+               <RulesElement name="Essentials Class" type="Internal" internal-id="ID_INTERNAL_INTERNAL_ESSENTIALS_CLASS" charelem="2d72ac10" legality="rules-legal" >
+                  <RulesElement name="No Encounter Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_ENCOUNTER_POWERS" charelem="2d72c880" legality="rules-legal" >
+                     <RulesElement name="No Level 17 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV17_ENCOUNTER_POWER" charelem="2d72c0b0" legality="rules-legal" />
+                     <RulesElement name="No Level 7 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV7_ENCOUNTER_POWER" charelem="2d72c560" legality="rules-legal" />
+                     <RulesElement name="No Level 3 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV3_ENCOUNTER_POWER" charelem="2d72c150" legality="rules-legal" />
+                     <RulesElement name="No Level 1 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV1_ENCOUNTER_POWER" charelem="2d72c2e0" legality="rules-legal" />
+                     <RulesElement name="No Level 13 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV13_ENCOUNTER_POWER" charelem="2d72c290" legality="rules-legal" />
+                     <RulesElement name="No Level 23 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV23_ENCOUNTER_POWER" charelem="2d72c330" legality="rules-legal" />
+                     <RulesElement name="No Level 27 Encounter Power" type="Internal" internal-id="ID_INTERNAL_NO_LV27_ENCOUNTER_POWER" charelem="2d72c6a0" legality="rules-legal" />
+                  </RulesElement>
+                  <RulesElement name="No Daily Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_DAILY_POWERS" charelem="2d72c650" legality="rules-legal" >
+                     <RulesElement name="No Level 1 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV1_DAILY_POWER" charelem="2d72c6f0" legality="rules-legal" />
+                     <RulesElement name="No Level 5 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV5_DAILY_POWER" charelem="2d72c740" legality="rules-legal" />
+                     <RulesElement name="No Level 9 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV9_DAILY_POWER" charelem="2d72c920" legality="rules-legal" />
+                     <RulesElement name="No Level 15 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV15_DAILY_POWER" charelem="2d72c790" legality="rules-legal" />
+                     <RulesElement name="No Level 19 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV19_DAILY_POWER" charelem="2d72c7e0" legality="rules-legal" />
+                     <RulesElement name="No Level 25 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV25_DAILY_POWER" charelem="2d72cba0" legality="rules-legal" />
+                     <RulesElement name="No Level 29 Daily Power" type="Internal" internal-id="ID_INTERNAL_NO_LV29_DAILY_POWER" charelem="2d72d230" legality="rules-legal" />
+                  </RulesElement>
+                  <RulesElement name="No Utility Powers" type="Internal" internal-id="ID_INTERNAL_INTERNAL_NO_UTILITY_POWERS" charelem="2d72c600" legality="rules-legal" >
+                     <RulesElement name="No Level 2 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV2_UTILITY_POWER" charelem="2d72cc40" legality="rules-legal" />
+                     <RulesElement name="No Level 6 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV6_UTILITY_POWER" charelem="2d72cfb0" legality="rules-legal" />
+                     <RulesElement name="No Level 10 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV10_UTILITY_POWER" charelem="2d72d2d0" legality="rules-legal" />
+                     <RulesElement name="No Level 16 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV16_UTILITY_POWER" charelem="2d72cc90" legality="rules-legal" />
+                     <RulesElement name="No Level 22 Utility Power" type="Internal" internal-id="ID_INTERNAL_NO_LV22_UTILITY_POWER" charelem="2d72d140" legality="rules-legal" />
+                  </RulesElement>
+               </RulesElement>
+               <RulesElement name="Warpriest" type="CountsAsClass" internal-id="ID_INTERNAL_COUNTSASCLASS_WARPRIEST" charelem="2d72b4d0" legality="rules-legal" />
+               <RulesElement name="Cleric" type="CountsAsClass" internal-id="ID_INTERNAL_COUNTSASCLASS_CLERIC" charelem="2d72ac60" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Diplomacy" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_DIPLOMACY" charelem="2d72a3a0" legality="rules-legal" />
+            <RulesElement name="Arcana" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_ARCANA" charelem="2d72a3f0" legality="rules-legal" />
+            <RulesElement name="Heal" type="Skill Training" internal-id="ID_INTERNAL_SKILL_TRAINING_HEAL" charelem="2d72a4e0" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="Ghost Eyes" type="Feat" internal-id="ID_FMP_FEAT_3563" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3563" charelem="2d729630" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d729540" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d7295e0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d7291d0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="2" type="Level" internal-id="ID_INTERNAL_LEVEL_2" charelem="2d72d320" legality="rules-legal" >
+         <RulesElement name="Rod Expertise" type="Feat" internal-id="ID_FMP_FEAT_3522" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3522" charelem="2d72d9b0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72d8c0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72d4b0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="3" type="Level" internal-id="ID_INTERNAL_LEVEL_3" charelem="2d72d050" legality="rules-legal" >
+         <RulesElement name="" type="" charelem="2d72d500" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72dd20" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="4" type="Level" internal-id="ID_INTERNAL_LEVEL_4" charelem="2d72cd30" legality="rules-legal" >
+         <RulesElement name="Hidden Sniper" type="Feat" internal-id="ID_FMP_FEAT_3520" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3520" charelem="2d72d5a0" legality="rules-legal" />
+         <RulesElement name="Strength" type="Ability Increase (Level 4)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_4)_STRENGTH" charelem="2d72d3c0" legality="rules-legal" />
+         <RulesElement name="Constitution" type="Ability Increase (Level 4)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_4)_CONSTITUTION" charelem="2d72d5f0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72d910" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="5" type="Level" internal-id="ID_INTERNAL_LEVEL_5" charelem="2d72cd80" legality="rules-legal" >
+         <RulesElement name="" type="" charelem="2d72d690" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72dbe0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="6" type="Level" internal-id="ID_INTERNAL_LEVEL_6" charelem="2d72d370" legality="rules-legal" >
+         <RulesElement name="Spear Expertise" type="Feat" internal-id="ID_FMP_FEAT_3150" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3150" charelem="2d72e1d0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72deb0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72e6d0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="7" type="Level" internal-id="ID_INTERNAL_LEVEL_7" charelem="2d72ce70" legality="rules-legal" >
+         <RulesElement name="" type="" charelem="2d72e400" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72e220" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="8" type="Level" internal-id="ID_INTERNAL_LEVEL_8" charelem="2d72d1e0" legality="rules-legal" >
+         <RulesElement name="Heavy Blade Expertise" type="Feat" internal-id="ID_FMP_FEAT_3141" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3141" charelem="2d72df00" legality="rules-legal" />
+         <RulesElement name="Wisdom" type="Ability Increase (Level 8)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_8)_WISDOM" charelem="2d72dfa0" legality="rules-legal" />
+         <RulesElement name="Intelligence" type="Ability Increase (Level 8)" internal-id="ID_INTERNAL_ABILITY_INCREASE_(LEVEL_8)_INTELLIGENCE" charelem="2d72e4a0" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72e4f0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="9" type="Level" internal-id="ID_INTERNAL_LEVEL_9" charelem="2d72cab0" legality="rules-legal" >
+         <RulesElement name="" type="" charelem="2d72e590" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72e5e0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="10" type="Level" internal-id="ID_INTERNAL_LEVEL_10" charelem="2d72d870" legality="rules-legal" >
+         <RulesElement name="Holy Symbol Expertise" type="Feat" internal-id="ID_FMP_FEAT_3565" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3565" charelem="2d72e720" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72e770" legality="rules-legal" />
+         <RulesElement name="" type="" charelem="2d72ddc0" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+   <Level>
+      <RulesElement name="11" type="Level" internal-id="ID_INTERNAL_LEVEL_11" charelem="2d72d410" legality="rules-legal" >
+         <RulesElement name="Paragon" type="Tier" internal-id="ID_INTERNAL_TIER_PARAGON" charelem="2d72ed10" legality="rules-legal" />
+         <RulesElement name="Stoneroot&apos;s Endurance" type="Feat" internal-id="ID_FMP_FEAT_3523" url="http://www.wizards.com/dndinsider/compendium/feat.aspx?id=3523" charelem="2d72ef40" legality="rules-legal" />
+         <RulesElement name="Devout Warpriest" type="Paragon Path" internal-id="ID_FMP_PARAGON_PATH_710" url="http://www.wizards.com/dndinsider/compendium/paragonpath.aspx?id=710" charelem="2d72ee50" legality="rules-legal" >
+            <RulesElement name="Divine Resurgence" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3493" charelem="2d72e950" legality="rules-legal" >
+               <RulesElement name="Divine Resurgence" type="Power" internal-id="ID_FMP_POWER_12621" url="http://www.wizards.com/dndinsider/compendium/power.aspx?id=12621" charelem="2d72efe0" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Transcendent Blessing" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2828" charelem="2d72ea90" legality="rules-legal" >
+               <RulesElement name="Supernal" type="Language" internal-id="ID_FMP_LANGUAGE_8" charelem="2d72e900" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Storm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2745" charelem="2d72ea40" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2750" charelem="2d72ee00" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Earth)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3446" charelem="2d72f030" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Death)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3721" charelem="2d72eea0" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Corellon)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3976" charelem="2d72e9a0" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Oghma)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3991" charelem="2d72eae0" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Selûne)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4006" charelem="2d72e9f0" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Torm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4021" charelem="2d72eb80" legality="rules-legal" />
+               <RulesElement name="Transcendent Blessing (Domination)" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-8" charelem="2d72ebd0" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Devout Action" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2829" charelem="2d72e8b0" legality="rules-legal" >
+               <RulesElement name="Devout Action (Storm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2744" charelem="2d72ec20" legality="rules-legal" />
+               <RulesElement name="Devout Action (Sun)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2749" charelem="2d72ec70" legality="rules-legal" />
+               <RulesElement name="Devout Action (Earth)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3445" charelem="2d72f080" legality="rules-legal" />
+               <RulesElement name="Devout Action (Death)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3720" charelem="2d72f6c0" legality="rules-legal" />
+               <RulesElement name="Devout Action (Corellon)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3975" charelem="2d72f620" legality="rules-legal" />
+               <RulesElement name="Devout Action (Oghma)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_3990" charelem="2d72f580" legality="rules-legal" />
+               <RulesElement name="Devout Action (Selûne)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4005" charelem="2d72f300" legality="rules-legal" />
+               <RulesElement name="Devout Action (Torm)" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_4020" charelem="2d72fb20" legality="rules-legal" />
+               <RulesElement name="Devout Action (Domination)" type="Class Feature" internal-id="ID_TIV_CLASS_FEATURE_DRAGON_409-7" charelem="2d72f670" legality="rules-legal" />
+            </RulesElement>
+            <RulesElement name="Level 12 Domain Utility Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2974" charelem="2d72f120" legality="rules-legal" />
+            <RulesElement name="Level 16 Devout Warpriest Domain Feature" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2975" charelem="2d72f170" legality="rules-legal" />
+            <RulesElement name="Level 20 Domain Daily Power" type="Class Feature" internal-id="ID_FMP_CLASS_FEATURE_2978" charelem="2d72edb0" legality="rules-legal" />
+         </RulesElement>
+         <RulesElement name="" type="" charelem="2d72e810" legality="rules-legal" />
+      </RulesElement>
+   </Level>
+
+
+   <!--
+      Textstrings are builder variables and contain entered text data, such
+      as character names, as well as internal data
+   -->
+   <textstring name="_PER_LEVEL_1_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_1_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_1_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_2_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_2_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_2_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_3_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_3_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_3_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_4_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_4_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_4_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_5_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_5_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_5_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_6_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_6_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_6_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_7_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_7_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_7_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_8_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_8_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_8_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_9_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_9_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_9_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_10_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_10_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_10_Residuum" >
+      0
+   </textstring>
+   <textstring name="_PER_LEVEL_11_Carried Money" >
+      100 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_11_Stored Money" >
+      0 gp
+   </textstring>
+   <textstring name="_PER_LEVEL_11_Residuum" >
+      0
+   </textstring>
+   <textstring name="Experience Points" >
+      26000
+   </textstring>
+   <textstring name="Name" >
+      Jonn
+   </textstring>
+
+
+</D20Character>

@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+packages/client/dist/
+*.tsbuildinfo
+
+# Local dev database
+.pg-data/
+
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+# Which deployed site the scripts work on (scripts/lib/site-settings.mjs); covered by the line above, named for clarity
+.env.site.local
+packages/client/.env.local
+
+# Firebase
+.firebase/
+# npm run local: its generated emulator config, and the Functions emulator's placeholder secrets (npm run setup)
+/firebase.local-run.json
+functions/.secret.local
+
+# IDE
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (large, not in repo)
+combined.dnd40.xml
+data/raw/
+
+test-results/
+reference/
+
+# Discord role map (real ids stay local; example is committed)
+scripts/discord-role-map.json
+
+# Compendium audit caches (scripts/audit-pc-power-coverage.mjs)
+data/cache/
+
+# Scratch output from scripts/qa-tmp/* probes and the scripts/cb-verify/ harness (screenshots, .dnd4e probes)
+scripts/qa-tmp/out/
+
+# Working files of local runs (coverage audit records and the like) in a checkout without the private notes folder
+.local/
+
+# Data packs (large; published as a release download, never committed)
+*.jsonl.gz
+*.jsonl.gz.partial
+*.jsonl.gz.rows.partial
+
+# Made on your own machine, never committed (docs/SELF-HOSTING.md).
+# The start-up data the client loads first, written by `npm run export:static-data`:
+/packages/client/public/data/
+# Your own site's settings:
+/packages/client/.env.*
+/functions/.env.*
+!.env.example
+# The map textures, fetched by `npm run textures` (about 1,100 public-domain files, 1.4 GB):
+/packages/client/public/textures/
+# A site's own licensed map art and the lists of its file names. They are never part of this repository:
+/packages/client/public/assets/dndungeon/
+/packages/client/public/assets/dndungeon_whimsical/
+/packages/client/public/images/dndungeon_*
+/packages/client/src/data/site-art/

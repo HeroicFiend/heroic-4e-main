@@ -1,0 +1,1293 @@
+[
+ {
+  "id": "sample-01",
+  "campaignId": "table-01",
+  "ts": 1767225600000,
+  "round": 2,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 4,
+    "bonus": 7,
+    "total": 11,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   },
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 17,
+    "bonus": 7,
+    "total": 24,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": 12,
+    "damageType": "fire",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-02",
+  "campaignId": "table-02",
+  "ts": 1767225660000,
+  "round": 5,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 02",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 8,
+    "bonus": 8,
+    "total": 16,
+    "vsDefense": "Will",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-03",
+  "campaignId": "table-03",
+  "ts": 1767225720000,
+  "round": 2,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 03",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 7,
+    "bonus": 10,
+    "total": 17,
+    "vsDefense": "Reflex",
+    "defenseValue": 19,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-04",
+  "campaignId": "table-04",
+  "ts": 1767225780000,
+  "round": 1,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 04",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 11,
+    "bonus": 9,
+    "total": 20,
+    "vsDefense": "Fortitude",
+    "defenseValue": 16,
+    "outcome": "hit",
+    "damageTotal": 12,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-05",
+  "campaignId": "table-05",
+  "ts": 1767225840000,
+  "round": 1,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 05",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 10,
+    "bonus": 4,
+    "total": 14,
+    "vsDefense": "AC",
+    "defenseValue": 16,
+    "outcome": "hit",
+    "damageTotal": 6,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-06",
+  "campaignId": "table-05",
+  "ts": 1767225900000,
+  "round": 2,
+  "actor": {
+   "name": "Monster B",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 06",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 9,
+    "bonus": 5,
+    "total": 14,
+    "vsDefense": "Reflex",
+    "defenseValue": 16,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-07",
+  "campaignId": "table-05",
+  "ts": 1767225960000,
+  "round": 3,
+  "actor": {
+   "name": "Monster B",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 06",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 10,
+    "bonus": 5,
+    "total": 15,
+    "vsDefense": "Reflex",
+    "defenseValue": 16,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-08",
+  "campaignId": "table-06",
+  "ts": 1767226020000,
+  "round": 1,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 07",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 13,
+    "bonus": 7,
+    "total": 20,
+    "vsDefense": "Fortitude",
+    "defenseValue": 16,
+    "outcome": "hit",
+    "damageTotal": 6,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-09",
+  "campaignId": "table-06",
+  "ts": 1767226080000,
+  "round": 2,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 08",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 18,
+    "bonus": 7,
+    "total": 25,
+    "vsDefense": "Fortitude",
+    "defenseValue": 16,
+    "outcome": "hit",
+    "damageTotal": 6,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-10",
+  "campaignId": "table-06",
+  "ts": 1767226140000,
+  "round": 6,
+  "actor": {
+   "name": "Hero B",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 09",
+   "usage": "encounter"
+  },
+  "targets": [
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 18,
+    "bonus": 6,
+    "total": 24,
+    "vsDefense": "AC",
+    "defenseValue": 17,
+    "outcome": "hit",
+    "damageTotal": 8,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 17,
+    "bonus": 6,
+    "total": 23,
+    "vsDefense": "AC",
+    "defenseValue": 17,
+    "outcome": "hit",
+    "damageTotal": 8,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-11",
+  "campaignId": "table-07",
+  "ts": 1767226200000,
+  "round": 12,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 14,
+    "bonus": 10,
+    "total": 24,
+    "vsDefense": "AC",
+    "defenseValue": 21,
+    "outcome": "hit",
+    "damageTotal": 9,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 13,
+    "bonus": 10,
+    "total": 23,
+    "vsDefense": "AC",
+    "defenseValue": 21,
+    "outcome": "hit",
+    "damageTotal": 9,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-12",
+  "campaignId": "table-08",
+  "ts": 1767226260000,
+  "round": 1,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 10",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 13,
+    "bonus": 8,
+    "total": 21,
+    "vsDefense": "Reflex",
+    "defenseValue": 17,
+    "outcome": "hit",
+    "damageTotal": 5,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-13",
+  "campaignId": "table-09",
+  "ts": 1767226320000,
+  "round": 3,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 11",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 13,
+    "bonus": 4,
+    "total": 17,
+    "vsDefense": "Will",
+    "defenseValue": 13,
+    "outcome": "hit",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-14",
+  "campaignId": "table-10",
+  "ts": 1767226380000,
+  "round": 4,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 04",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 3,
+    "bonus": 9,
+    "total": 12,
+    "vsDefense": "Fortitude",
+    "defenseValue": 15,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-15",
+  "campaignId": "table-11",
+  "ts": 1767226440000,
+  "round": 5,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 12",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 6,
+    "total": 26,
+    "vsDefense": "AC",
+    "defenseValue": 18,
+    "outcome": "crit",
+    "damageTotal": 13,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-16",
+  "campaignId": "table-11",
+  "ts": 1767226500000,
+  "round": 6,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 12",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 6,
+    "total": 26,
+    "vsDefense": "AC",
+    "defenseValue": 16,
+    "outcome": "crit",
+    "damageTotal": 13,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-17",
+  "campaignId": "table-11",
+  "ts": 1767226560000,
+  "round": 7,
+  "actor": {
+   "name": "Monster C",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 13",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 9,
+    "total": 29,
+    "vsDefense": "AC",
+    "defenseValue": 21,
+    "outcome": "crit",
+    "damageTotal": 5,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-18",
+  "campaignId": "table-12",
+  "ts": 1767226620000,
+  "round": 2,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 14",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 6,
+    "bonus": 5,
+    "total": 11,
+    "vsDefense": "Reflex",
+    "defenseValue": 14,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-19",
+  "campaignId": "table-13",
+  "ts": 1767226680000,
+  "round": 3,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 15",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 18,
+    "bonus": 6,
+    "total": 24,
+    "vsDefense": "Fortitude",
+    "defenseValue": 11,
+    "outcome": "hit",
+    "damageTotal": 3,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-20",
+  "campaignId": "table-13",
+  "ts": 1767226740000,
+  "round": 3,
+  "actor": {
+   "name": "Monster B",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 16",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 7,
+    "total": 27,
+    "vsDefense": "AC",
+    "defenseValue": 16,
+    "outcome": "crit",
+    "damageTotal": 4,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-21",
+  "campaignId": "table-14",
+  "ts": 1767226800000,
+  "round": 6,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 17",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 16,
+    "bonus": 6,
+    "total": 22,
+    "vsDefense": "AC",
+    "defenseValue": 20,
+    "outcome": "hit",
+    "damageTotal": 4,
+    "damageType": "untyped",
+    "intake": [
+     {
+      "label": "Temporary HP (5)",
+      "kind": "tempHp",
+      "delta": -4,
+      "after": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sample-22",
+  "campaignId": "table-14",
+  "ts": 1767226860000,
+  "round": 6,
+  "actor": {
+   "name": "Monster B",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 18",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 13,
+    "bonus": 8,
+    "total": 21,
+    "vsDefense": "AC",
+    "defenseValue": 20,
+    "outcome": "hit",
+    "damageTotal": 4,
+    "damageType": "untyped",
+    "intake": [
+     {
+      "label": "Temporary HP (1)",
+      "kind": "tempHp",
+      "delta": -1,
+      "after": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sample-23",
+  "campaignId": "table-14",
+  "ts": 1767226920000,
+  "round": 6,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 19",
+   "usage": "encounter"
+  },
+  "targets": [
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 6,
+    "total": 26,
+    "vsDefense": "AC",
+    "defenseValue": 16,
+    "outcome": "crit",
+    "damageTotal": 23,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-24",
+  "campaignId": "table-14",
+  "ts": 1767226980000,
+  "round": 8,
+  "actor": {
+   "name": "Monster D",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 17",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 6,
+    "total": 26,
+    "vsDefense": "AC",
+    "defenseValue": 20,
+    "outcome": "crit",
+    "damageTotal": 4,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-25",
+  "campaignId": "table-15",
+  "ts": 1767227040000,
+  "round": 1,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 20",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 14,
+    "total": 34,
+    "vsDefense": "AC",
+    "defenseValue": 22,
+    "outcome": "crit",
+    "damageTotal": 12,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-26",
+  "campaignId": "table-16",
+  "ts": 1767227100000,
+  "round": 19,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 21",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 17,
+    "bonus": 12,
+    "total": 29,
+    "vsDefense": "Reflex",
+    "defenseValue": 22,
+    "outcome": "hit",
+    "damageTotal": 9,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-27",
+  "campaignId": "table-16",
+  "ts": 1767227160000,
+  "round": 19,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 22",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 3,
+    "bonus": 14,
+    "total": 17,
+    "vsDefense": "Will",
+    "defenseValue": 23,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-28",
+  "campaignId": "table-16",
+  "ts": 1767227220000,
+  "round": 20,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 23",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 15,
+    "total": 35,
+    "vsDefense": "AC",
+    "defenseValue": 22,
+    "outcome": "crit",
+    "damageTotal": 15,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-29",
+  "campaignId": "table-16",
+  "ts": 1767227280000,
+  "round": 20,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 22",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 14,
+    "bonus": 14,
+    "total": 28,
+    "vsDefense": "Will",
+    "defenseValue": 23,
+    "outcome": "hit",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-30",
+  "campaignId": "table-17",
+  "ts": 1767227340000,
+  "round": 6,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 5,
+    "bonus": 8,
+    "total": 13,
+    "vsDefense": "AC",
+    "defenseValue": 19,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   },
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 8,
+    "total": 28,
+    "vsDefense": "AC",
+    "defenseValue": 19,
+    "outcome": "crit",
+    "damageTotal": 8,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-31",
+  "campaignId": "table-17",
+  "ts": 1767227400000,
+  "round": 7,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 4,
+    "bonus": 8,
+    "total": 12,
+    "vsDefense": "AC",
+    "defenseValue": 19,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   },
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 7,
+    "bonus": 8,
+    "total": 15,
+    "vsDefense": "AC",
+    "defenseValue": 19,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-32",
+  "campaignId": "table-18",
+  "ts": 1767227460000,
+  "round": 8,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 15,
+    "bonus": 8,
+    "total": 23,
+    "vsDefense": "AC",
+    "defenseValue": 18,
+    "outcome": "hit",
+    "damageTotal": 5,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 3,
+    "bonus": 8,
+    "total": 11,
+    "vsDefense": "AC",
+    "defenseValue": 18,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-33",
+  "campaignId": "table-18",
+  "ts": 1767227520000,
+  "round": 9,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster A",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 8,
+    "total": 28,
+    "vsDefense": "AC",
+    "defenseValue": 18,
+    "outcome": "crit",
+    "damageTotal": 8,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-34",
+  "campaignId": "table-16",
+  "ts": 1767227580000,
+  "round": 21,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 22",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 4,
+    "bonus": 14,
+    "total": 18,
+    "vsDefense": "Will",
+    "defenseValue": 23,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-35",
+  "campaignId": "table-18",
+  "ts": 1767227640000,
+  "round": 20,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 24",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster B",
+    "side": "enemy",
+    "d20": 20,
+    "bonus": 8,
+    "total": 28,
+    "vsDefense": "AC",
+    "defenseValue": 16,
+    "outcome": "crit",
+    "damageTotal": 18,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-36",
+  "campaignId": "table-18",
+  "ts": 1767227700000,
+  "round": 22,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 19,
+    "bonus": 8,
+    "total": 27,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": 5,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 5,
+    "bonus": 8,
+    "total": 13,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-37",
+  "campaignId": "table-18",
+  "ts": 1767227760000,
+  "round": 24,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 19,
+    "bonus": 8,
+    "total": 27,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": 2,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 1,
+    "bonus": 8,
+    "total": 9,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-38",
+  "campaignId": "table-18",
+  "ts": 1767227820000,
+  "round": 25,
+  "actor": {
+   "name": "Hero A",
+   "side": "pc"
+  },
+  "power": {
+   "name": "Power 01",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 16,
+    "bonus": 8,
+    "total": 24,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": 6,
+    "damageType": "untyped",
+    "intake": null
+   },
+   {
+    "name": "Monster C",
+    "side": "enemy",
+    "d20": 13,
+    "bonus": 8,
+    "total": 21,
+    "vsDefense": "AC",
+    "defenseValue": 15,
+    "outcome": "hit",
+    "damageTotal": 3,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-39",
+  "campaignId": "table-18",
+  "ts": 1767227880000,
+  "round": 26,
+  "actor": {
+   "name": "Monster C",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 25",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 20,
+    "bonus": 9,
+    "total": 29,
+    "vsDefense": "AC",
+    "defenseValue": 21,
+    "outcome": "crit",
+    "damageTotal": 12,
+    "damageType": "untyped",
+    "intake": null
+   }
+  ]
+ },
+ {
+  "id": "sample-40",
+  "campaignId": "table-19",
+  "ts": 1767227940000,
+  "round": 1,
+  "actor": {
+   "name": "Monster A",
+   "side": "enemy"
+  },
+  "power": {
+   "name": "Power 26",
+   "usage": "at-will"
+  },
+  "targets": [
+   {
+    "name": "Hero A",
+    "side": "pc",
+    "d20": 4,
+    "bonus": 12,
+    "total": 16,
+    "vsDefense": "Will",
+    "defenseValue": 23,
+    "outcome": "miss",
+    "damageTotal": null,
+    "damageType": null,
+    "intake": null
+   }
+  ]
+ }
+]

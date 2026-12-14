@@ -1,0 +1,41 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_171",
+   "name": "Toughness",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Toughness",
+      "value": "+5"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "value": "+Toughness"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Toughness",
+      "value": "+5",
+      "requires": "Paragon Tier"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Toughness",
+      "value": "+5",
+      "requires": "Epic Tier"
+     }
+    }
+   ]
+  }
+ ]
+}

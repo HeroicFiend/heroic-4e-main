@@ -1,0 +1,36 @@
+# Nightly data-invariant sweep against prod — data shape is a bug surface
+# equal to code (see docs/TESTING.md). A red run means prod data violates
+# something the client silently depends on.
+name: data-invariants
+on:
+  schedule:
+    - cron: '0 9 * * *'   # 09:00 UTC ≈ 5 AM ET, after any late-night ships
+  workflow_dispatch: {}
+
+# Reads the repository and the site's public API; it can write nothing.
+permissions:
+  contents: read
+
+concurrency:
+  group: data-invariants
+  cancel-in-progress: true
+
+jobs:
+  sweep:
+    # Site-only: a nightly read of the live site's data. Runs where the repository variable SITE_AUTOMATIONS is "on"
+    # (Settings > Secrets and variables > Actions > Variables). A fork does not inherit it, so this job is skipped there.
+    # The site read is the repository variable SITE_ORIGIN (the script stops when it is empty).
+    if: vars.SITE_AUTOMATIONS == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Data invariants vs prod
+        run: node --import tsx scripts/data-invariants.mjs
+        env:
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}

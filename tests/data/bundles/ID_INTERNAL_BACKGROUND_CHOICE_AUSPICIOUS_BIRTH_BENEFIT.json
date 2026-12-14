@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_AUSPICIOUS_BIRTH_BENEFIT",
+   "name": "Auspicious Birth Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Strength"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Dexterity"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Intelligence"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Wisdom"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Hit Points",
+      "type": "Level 1",
+      "value": "+Charisma"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "ID_FMP_CLASS_FEATURE_3098": {
+  "internalId": "ID_FMP_CLASS_FEATURE_3098",
+  "name": "Level 3 Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_2969",
+     "type": "Class Feature",
+     "requires": "Storm Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_2983",
+     "type": "Class Feature",
+     "requires": "Sun Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_3440",
+     "type": "Class Feature",
+     "requires": "Earth Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_3716",
+     "type": "Class Feature",
+     "requires": "Death Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_3971",
+     "type": "Class Feature",
+     "requires": "Corellon Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_3986",
+     "type": "Class Feature",
+     "requires": "Oghma Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4001",
+     "type": "Class Feature",
+     "requires": "Selûne Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_4016",
+     "type": "Class Feature",
+     "requires": "Torm Domain"
+    }
+   },
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_TIV_CLASS_FEATURE_DRAGON_409-3",
+     "type": "Class Feature",
+     "requires": "Domination Domain"
+    }
+   }
+  ]
+ },
+ "ID_FMP_CLASS_FEATURE_2969": {
+  "internalId": "ID_FMP_CLASS_FEATURE_2969",
+  "name": "Level 3 Storm Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_12639",
+     "type": "Power",
+     "Level": "3-16"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_12639": {
+  "internalId": "ID_FMP_POWER_12639",
+  "name": "Hammering Wind",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_2983": {
+  "internalId": "ID_FMP_CLASS_FEATURE_2983",
+  "name": "Level 3 Sun Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_12652",
+     "type": "Power",
+     "Level": "3-16"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_12652": {
+  "internalId": "ID_FMP_POWER_12652",
+  "name": "Resurgent Sun",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_3440": {
+  "internalId": "ID_FMP_CLASS_FEATURE_3440",
+  "name": "Level 3 Earth Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_13711",
+     "type": "Power",
+     "Level": "3-16"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_13711": {
+  "internalId": "ID_FMP_POWER_13711",
+  "name": "Granite Shield",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_3716": {
+  "internalId": "ID_FMP_CLASS_FEATURE_3716",
+  "name": "Level 3 Death Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_13944",
+     "type": "Power",
+     "Level": "3-16"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_13944": {
+  "internalId": "ID_FMP_POWER_13944",
+  "name": "Death Surge",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_3971": {
+  "internalId": "ID_FMP_CLASS_FEATURE_3971",
+  "name": "Level 3 Corellon Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_14237",
+     "type": "Power"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_14237": {
+  "internalId": "ID_FMP_POWER_14237",
+  "name": "Allied Accuracy",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_3986": {
+  "internalId": "ID_FMP_CLASS_FEATURE_3986",
+  "name": "Level 3 Oghma Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_14250",
+     "type": "Power"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_14250": {
+  "internalId": "ID_FMP_POWER_14250",
+  "name": "Inspired Steel",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_4001": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4001",
+  "name": "Level 3 Selûne Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_14263",
+     "type": "Power"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_14263": {
+  "internalId": "ID_FMP_POWER_14263",
+  "name": "Moonshadow Blow",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_4016": {
+  "internalId": "ID_FMP_CLASS_FEATURE_4016",
+  "name": "Level 3 Torm Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_POWER_14276",
+     "type": "Power"
+    }
+   }
+  ]
+ },
+ "ID_FMP_POWER_14276": {
+  "internalId": "ID_FMP_POWER_14276",
+  "name": "Heartening Strike",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_TIV_CLASS_FEATURE_DRAGON_409-3": {
+  "internalId": "ID_TIV_CLASS_FEATURE_DRAGON_409-3",
+  "name": "Level 3 Domination Domain Encounter Power",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_TIV_POWER_DRAGON_409_DOMINATION-6",
+     "type": "Power",
+     "Level": "3-16"
+    }
+   }
+  ]
+ },
+ "ID_TIV_POWER_DRAGON_409_DOMINATION-6": {
+  "internalId": "ID_TIV_POWER_DRAGON_409_DOMINATION-6",
+  "name": "Conquering Blow",
+  "elementType": "Power",
+  "rules": []
+ },
+ "ID_FMP_CLASS_FEATURE_2988": {
+  "internalId": "ID_FMP_CLASS_FEATURE_2988",
+  "name": "Domain Features",
+  "elementType": "Class Feature",
+  "rules": [
+   {
+    "tag": "select",
+    "attrs": {
+     "type": "Trait Package",
+     "number": "1",
+     "Category": "ID_FMP_CLASS_705"
+    }
+   }
+  ]
+ },
+ "ID_FMP_TRAIT_PACKAGE_708": {
+  "internalId": "ID_FMP_TRAIT_PACKAGE_708",
+  "name": "Sun Domain",
+  "elementType": "Trait Package",
+  "rules": [
+   {
+    "tag": "grant",
+    "attrs": {
+     "name": "ID_FMP_CLASS_FEATURE_2841",
+     "type": "Class Feature"
+    }
+   }
+  ]
+ }
+}

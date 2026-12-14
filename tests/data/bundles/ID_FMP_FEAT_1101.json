@@ -1,0 +1,18 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_1101",
+   "name": "Undead Hunter",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Healing Surge Value",
+      "value": "+1"
+     }
+    }
+   ]
+  }
+ ]
+}

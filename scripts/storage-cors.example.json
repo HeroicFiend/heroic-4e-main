@@ -1,0 +1,25 @@
+[
+  {
+    "origin": [
+      "https://tabletop.example",
+      "https://your-project-id.web.app",
+      "https://your-project-id.firebaseapp.com",
+      "http://localhost:5173",
+      "http://127.0.0.1:5173"
+    ],
+    "method": [
+      "GET",
+      "HEAD",
+      "POST",
+      "PUT",
+      "DELETE"
+    ],
+    "responseHeader": [
+      "Content-Type",
+      "Content-Length",
+      "Content-Disposition",
+      "Cache-Control"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

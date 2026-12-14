@@ -1,0 +1,38 @@
+# Golden snapshots are compared byte-for-byte by tests/run-golden.mjs —
+# a CRLF checkout on Windows made snapshots "diverge" with visually
+# identical diffs. Pin everything the golden harness reads to LF.
+tests/snapshots/*.json text eol=lf
+tests/fixtures/*.json text eol=lf
+tests/data/** text eol=lf
+
+# Masterplan fixtures are .NET BinaryFormatter streams — NEVER text-normalize
+*.library binary
+*.masterplan binary
+
+# Byte-pinned combat fixtures — the pass44/pass46/pass47 and gap suites assert the
+# raw SHA-256 of these files AS READ FROM THE WORKING TREE, so whatever a checkout
+# writes to disk is what the pin sees. A checkout with core.autocrlf=true silently
+# rewrote these and failed the pins. Pin both directions explicitly; do NOT convert.
+#   - the shared combat fixtures are stored LF, so pin the checkout to LF
+#   - completion-probe-sources.json is stored CRLF and its pin hashes the CRLF bytes,
+#     so it is marked -text: never normalised in either direction. Its line must
+#     come after the fixtures line so its -text wins.
+packages/shared/tests/combat/fixtures/** text eol=lf
+packages/shared/tests/combat/fixtures/completion-probe-sources.json -text
+
+# Client and shared SOURCE is read as text by ~20 tests that regex against it
+# (tests/unit/rest-surges-banner.test.ts matches `} else {\n  const res = await
+# engineClient.send(cmd);` in VttPage.vue, for one). Those regexes are written
+# against the LF the repo actually stores, so a CRLF checkout under
+# core.autocrlf=true breaks them on a tree whose committed bytes are correct.
+# Every one of these files is stored LF already, so this pins the checkout and
+# changes no stored byte.
+packages/client/src/** text eol=lf
+packages/shared/src/** text eol=lf
+
+# Shell scripts run on Linux (the bot's machine, CI) and under Git Bash on Windows.
+# A checkout with core.autocrlf=true wrote them with CRLF, and a script that
+# begins `#!/usr/bin/env bash\r` does not start on Linux when the folder is
+# copied or mounted there. All of them are stored LF already, so this pins the
+# checkout and changes no stored byte.
+*.sh text eol=lf

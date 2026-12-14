@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_FEAT_7",
+   "name": "Lost in the Crowd",
+   "elementType": "Feat",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "AC",
+      "type": "Feat",
+      "value": "+2",
+      "condition": "when you are adjacent to at least two enemies larger than you (Lost in the Crowd)"
+     }
+    }
+   ]
+  }
+ ]
+}

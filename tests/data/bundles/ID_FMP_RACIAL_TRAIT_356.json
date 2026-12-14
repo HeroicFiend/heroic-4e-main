@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_RACIAL_TRAIT_356","name":"Bonus At-Will Power","elementType":"Racial Trait","rules":[{"tag":"select","attrs":{"name":"Human Bonus At-Will","type":"Power","number":"1","Category":"$$CLASS,at-will,1"}}]}]}

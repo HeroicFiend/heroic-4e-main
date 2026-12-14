@@ -1,0 +1,9 @@
+{
+  "description": "Level 3 Human Battlemind — psionic defender with augmentation at a level that has gained an extra at-will discipline (L3). Locks psionic progression beyond L1.",
+  "level": 3,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_124",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

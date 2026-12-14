@@ -1,0 +1,160 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_THEME_950",
+   "name": "Primordial Adept",
+   "elementType": "Theme",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_4304",
+      "type": "Class Feature"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_4305",
+      "type": "Class Feature",
+      "level": "5"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_CLASS_FEATURE_4306",
+      "type": "Class Feature",
+      "level": "10"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_4304",
+   "name": "Primordial Adept Starting Feature",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Power",
+      "number": "1",
+      "Category": "ID_FMP_CLASS_FEATURE_4304"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_FMP_LANGUAGE_6",
+      "type": "Language"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(ROD)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_4305",
+   "name": "Primordial Adept Level 5 Feature",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Bluff Misc",
+      "type": "Class Feature",
+      "value": "+2",
+      "condition": "against creatures that have the elemental origin"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Diplomacy Misc",
+      "type": "Class Feature",
+      "value": "+2",
+      "condition": "against creatures that have the elemental origin"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Insight Misc",
+      "type": "Class Feature",
+      "value": "+2",
+      "condition": "against creatures that have the elemental origin"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Intimidate Misc",
+      "type": "Class Feature",
+      "value": "+2",
+      "condition": "against creatures that have the elemental origin"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_4306",
+   "name": "Primordial Adept Level 10 Feature",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "cold:damage",
+      "type": "power",
+      "value": "+2",
+      "requires": "ID_FMP_POWER_16093"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "fire:damage",
+      "type": "power",
+      "value": "+2",
+      "requires": "ID_FMP_POWER_16094"
+     }
+    },
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "thunder:damage",
+      "type": "power",
+      "value": "+2",
+      "requires": "ID_FMP_POWER_16093"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_FMP_LANGUAGE_6",
+   "name": "Primordial",
+   "elementType": "Language",
+   "rules": [
+    {
+     "tag": "statadd",
+     "attrs": {
+      "name": "Language Count",
+      "value": "+1"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_IMPLEMENT_PROFICIENCY_(ROD)",
+   "name": "Implement Proficiency (Rod)",
+   "elementType": "Proficiency",
+   "rules": []
+  }
+ ]
+}

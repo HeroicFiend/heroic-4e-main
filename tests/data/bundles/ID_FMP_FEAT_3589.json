@@ -1,0 +1,1 @@
+{"entries":[{"internalId":"ID_FMP_FEAT_3589","name":"Templar's Domain","elementType":"Feat","rules":[{"tag":"drop","attrs":{"name":"ID_FMP_CLASS_FEATURE_395","type":"Class Feature"}},{"tag":"select","attrs":{"type":"Trait Package","number":"1","Category":"ID_FMP_CLASS_705"}}]}]}

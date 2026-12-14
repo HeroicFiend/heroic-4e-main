@@ -1,0 +1,220 @@
+[
+ {
+  "id": "syn-resist-typed",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 1,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Fire Bolt", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Resistant Hero", "side": "pc",
+    "d20": 12, "bonus": 8, "total": 20, "vsDefense": "Reflex", "defenseValue": 18,
+    "outcome": "hit", "damageTotal": 12, "damageType": "fire",
+    "intake": [{ "label": "Resist fire 5", "kind": "resist", "delta": -5, "after": 7 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-vulnerable",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 1,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Frost Lance", "usage": "encounter" },
+  "targets": [
+   {
+    "name": "Vulnerable Hero", "side": "pc",
+    "d20": 15, "bonus": 6, "total": 21, "vsDefense": "AC", "defenseValue": 19,
+    "outcome": "hit", "damageTotal": 8, "damageType": "cold",
+    "intake": [{ "label": "Vulnerable 5 cold", "kind": "vuln", "delta": 5, "after": 13 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-temphp-absorbs-all",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 2,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Short Sword", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Warded Hero", "side": "pc",
+    "d20": 14, "bonus": 7, "total": 21, "vsDefense": "AC", "defenseValue": 20,
+    "outcome": "hit", "damageTotal": 4, "damageType": "untyped",
+    "intake": [{ "label": "Temporary HP (6)", "kind": "tempHp", "delta": -4, "after": 0 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-temphp-partial",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 2,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Maul", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Warded Hero", "side": "pc",
+    "d20": 9, "bonus": 9, "total": 18, "vsDefense": "AC", "defenseValue": 17,
+    "outcome": "hit", "damageTotal": 9, "damageType": "untyped",
+    "intake": [{ "label": "Temporary HP (3)", "kind": "tempHp", "delta": -3, "after": 6 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-resist-then-temphp",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 3,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Necrotic Grasp", "usage": "encounter" },
+  "targets": [
+   {
+    "name": "Warded Hero", "side": "pc",
+    "d20": 11, "bonus": 8, "total": 19, "vsDefense": "Fortitude", "defenseValue": 16,
+    "outcome": "hit", "damageTotal": 10, "damageType": "necrotic",
+    "intake": [
+     { "label": "Resist all 2", "kind": "resist", "delta": -2, "after": 8 },
+     { "label": "Temporary HP (5)", "kind": "tempHp", "delta": -5, "after": 3 }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syn-half-insubstantial",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 3,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Greataxe", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Insubstantial Hero", "side": "pc",
+    "d20": 13, "bonus": 7, "total": 20, "vsDefense": "AC", "defenseValue": 18,
+    "outcome": "hit", "damageTotal": 13, "damageType": "untyped",
+    "intake": [{ "label": "Insubstantial", "kind": "half", "delta": -7, "after": 6 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-vuln-then-half",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 4,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Radiant Brand", "usage": "daily" },
+  "targets": [
+   {
+    "name": "Insubstantial Hero", "side": "pc",
+    "d20": 16, "bonus": 5, "total": 21, "vsDefense": "Will", "defenseValue": 15,
+    "outcome": "hit", "damageTotal": 16, "damageType": "radiant",
+    "intake": [
+     { "label": "Vulnerable 5 radiant", "kind": "vuln", "delta": 5, "after": 21 },
+     { "label": "Insubstantial", "kind": "half", "delta": -11, "after": 10 }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syn-full-chain",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 4,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Thunder Hammer", "usage": "daily" },
+  "targets": [
+   {
+    "name": "Layered Hero", "side": "pc",
+    "d20": 18, "bonus": 4, "total": 22, "vsDefense": "Fortitude", "defenseValue": 17,
+    "outcome": "hit", "damageTotal": 20, "damageType": "thunder",
+    "intake": [
+     { "label": "Resist thunder 3", "kind": "resist", "delta": -3, "after": 17 },
+     { "label": "Insubstantial", "kind": "half", "delta": -9, "after": 8 },
+     { "label": "Temporary HP (4)", "kind": "tempHp", "delta": -4, "after": 4 }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "syn-resist-capped",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 5,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Ember Spray", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Resistant Hero", "side": "pc",
+    "d20": 7, "bonus": 12, "total": 19, "vsDefense": "Reflex", "defenseValue": 14,
+    "outcome": "hit", "damageTotal": 6, "damageType": "fire",
+    "intake": [{ "label": "Resist fire 10", "kind": "resist", "delta": -6, "after": 0 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-crit-with-resist",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 5,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Flame Bite", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Resistant Hero", "side": "pc",
+    "d20": 20, "bonus": 8, "total": 28, "vsDefense": "AC", "defenseValue": 18,
+    "outcome": "crit", "damageTotal": 15, "damageType": "fire",
+    "intake": [{ "label": "Resist fire 5", "kind": "resist", "delta": -5, "after": 10 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-temphp-exact",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 6,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Dagger", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Warded Hero", "side": "pc",
+    "d20": 3, "bonus": 9, "total": 12, "vsDefense": "AC", "defenseValue": 16,
+    "outcome": "miss", "damageTotal": null, "damageType": null, "intake": null
+   },
+   {
+    "name": "Warded Hero", "side": "pc",
+    "d20": 17, "bonus": 9, "total": 26, "vsDefense": "AC", "defenseValue": 16,
+    "outcome": "hit", "damageTotal": 5, "damageType": "untyped",
+    "intake": [{ "label": "Temporary HP (5)", "kind": "tempHp", "delta": -5, "after": 0 }]
+   }
+  ]
+ },
+ {
+  "id": "syn-autofail-nat1",
+  "synthetic": true,
+  "campaignId": null,
+  "ts": 0,
+  "round": 6,
+  "actor": { "name": "Synthetic Attacker", "side": "enemy" },
+  "power": { "name": "Spear", "usage": "at-will" },
+  "targets": [
+   {
+    "name": "Layered Hero", "side": "pc",
+    "d20": 1, "bonus": 20, "total": 21, "vsDefense": "AC", "defenseValue": 15,
+    "outcome": "miss", "damageTotal": null, "damageType": null, "intake": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_INTERNAL_BACKGROUND_CHOICE_NOBLE_SCION_BENEFIT",
+   "name": "Noble Scion Benefit",
+   "elementType": "Background Choice",
+   "rules": [
+    {
+     "tag": "select",
+     "attrs": {
+      "type": "Background Choice",
+      "number": "1",
+      "Category": "Noble Scion"
+     }
+    }
+   ]
+  }
+ ]
+}

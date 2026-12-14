@@ -1,0 +1,289 @@
+{
+ "_note": "Production compendium stat blocks (heroic4e.com/api/entries/<id>, fetched 2026-10-01, read-only) for the 0.8.330 lane pn-wrong-auto-3. source = the fields parseCompendiumMonster reads.",
+ "elturgardPaladin": {
+  "id": "0dba71e3-ad80-459f-b418-76388957491b",
+  "sourceHash": "eae95229610db11603cba2a684184f693a2b339561bdb546bf41787dbc6a6adb",
+  "source": {
+   "id": "0dba71e3-ad80-459f-b418-76388957491b",
+   "internalId": "sheepy_monster_monster6696",
+   "name": "Elturgard Paladin",
+   "level": 5,
+   "sourceBook": "Dun221",
+   "fields": {
+    "ID": "monster6696",
+    "Name": "Elturgard Paladin",
+    "Size": "Medium",
+    "Level": "5",
+    "GroupRole": "Standard",
+    "CombatRole": "No role",
+    "SourceBook": "Dun221",
+    "CreatureType": "Human, Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Elturgard Paladin<br><span class=type>Medium natural humanoid, human</span><br><span class=level>Level 5 Defender<span class=xp>-</span></span></h1><table class=bodytable><tr><td><b>HP</b> 52; <b>Bloodied</b> 26; <b>Healing Surges</b> 10; <b>Surge Value</b> 13<td class=rightalign><b>Initiative</b> +3<tr><td><b>AC</b> 22, <b>Fortitude</b> 19, <b>Reflex</b> 17, <b>Will</b> 18<td class=rightalign><b>Perception</b>+4<tr><td><b>Speed</b> 5<td class=rightalign><tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'>☼ <b>Defender Aura</b> ✦ <b>Aura</b> 1</p><p class=flavorIndent>Unmarked enemies in the aura take a –2 penalty to attack rolls when they make an attack that does not include the paladin or another creature that has an active defender aura as a target.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Longsword</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +11 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d8 + 7 damage.</p><p class='flavor alt'>ᗕ <b>Flashing Blade</b> (radiant) ✦ <b>Encounter</b></p><p class=flavorIndent><i>Attack:</i> Close burst 1 (enemies in the burst); +11 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d6 + 7 radiant damage, and the target is blinded until the end of the paladin's next turn.</p><p class='flavor alt'> <b>Lay on Hands</b> (healing) ✦ <b>Daily</b></p><p class=flavorIndent><i>Effect:</i> Melee 1 (one creature); the paladin loses a healing surge, and if the paladin does, the target regains 20 hit points and can make a saving throw.</p><h2>Triggered Actions</h2><p class='flavor alt'>⚔ <b>Righteous Radiance</b> (radiant) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Trigger:</i> An unmarked enemy in the paladin's aura shifts or makes an attack that does not include the paladin or another creature that has an active defender aura as a target.</p><p class=flavorIndent><i>Effect (Opportunity Action):</i> Melee 1 (the triggering enemy). 9 radiant damage.</p><p class='flavor alt'><b>Skills</b> Heal +9, Religion +7<br> <b>Str</b> 17 (+5)                <b>Dex</b> 12 (+3)                <b>Wis</b> 15 (+4)<br><b>Con</b> 13 (+3)                <b>Int</b> 11 (+2)                <b>Cha</b> 16 (+5)</p><p class=flavor><b>Alignment</b> Good       <b> Languages</b> Common<br><b>Equipment</b>: heavy shield, longsword, plate armor .</p><p class=publishedIn>Published in Dungeon Magazine 221.</p>"
+  }
+ },
+ "bromMartikova": {
+  "id": "4071d878-7753-4f6a-b8c4-f1f78398d229",
+  "sourceHash": "327df4fb409811752cfb07556ff3aab54282543b12d2cef813c93a1dd08dcf29",
+  "source": {
+   "id": "4071d878-7753-4f6a-b8c4-f1f78398d229",
+   "internalId": "sheepy_monster_monster6474",
+   "name": "Brom Martikova",
+   "level": 4,
+   "sourceBook": "Dun207",
+   "fields": {
+    "ID": "monster6474",
+    "Name": "Brom Martikova",
+    "Size": "Medium",
+    "Level": "4",
+    "GroupRole": "Standard",
+    "CombatRole": "No role",
+    "SourceBook": "Dun207",
+    "CreatureType": "Human, Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Brom Martikova<br><span class=type>Medium natural humanoid, human</span><br><span class=level>Level 4 Defender<span class=xp>-</span></span></h1><table class=bodytable><tr><td><b>HP</b> 47; <b>Bloodied</b> 23; <b>Healing Surges</b> 11; <b>Surge Value</b> 11<td class=rightalign><b>Initiative</b> +3<tr><td><b>AC</b> 21, <b>Fortitude</b> 17, <b>Reflex</b> 17, <b>Will</b> 17<td class=rightalign><b>Perception</b>+4<tr><td><b>Speed</b> 6<td class=rightalign><tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'>☼ <b>Defender Aura</b> ✦ <b>Aura</b> 1</p><p class=flavorIndent>Any enemy in the aura takes a -2 penalty to attack rolls when it makes an attack that does not include among its targets either Brom or an ally who has a similar aura active. Marked enemies are not subject to this aura.</p><p class='flavor alt'> <b>Mimicry</b> </p><p class=flavorIndent>Brom can mimic sounds and voices. A successful Insight check opposed by Brom's Bluff check allows a listener to determine that the effect is faked. Brom can also use this trait to talk to ravens as if they shared a common language.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Cudgel</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +10 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d6 + 4 damage.</p><p class='flavor alt'>(➶) <b>Dagger</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Ranged 10 (one creature); +11 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d4 + 3 damage.</p><p class='flavor alt'>⚔ <b>Dazing Strike</b> (weapon) ✦ <b>Recharge</b> if the attack misses</p><p class=flavorIndent><i>Effect:</i> Brom uses cudgel, and if he hits, the target is dazed until the end of Brom's next turn.</p><p class='flavor alt'><b>Skills</b> Bluff +8, Diplomacy +8, Insight +9, Streetwise +8<br> <b>Str</b> 15 (+4)                <b>Dex</b> 12 (+3)                <b>Wis</b> 15 (+4)<br><b>Con</b> 14 (+4)                <b>Int</b> 11 (+2)                <b>Cha</b> 12 (+3)</p><p class=flavor><b>Alignment</b> Good       <b> Languages</b> Common<br><b>Equipment</b>: cudgel, silver feather amulet, dagger x4, leather armor .</p><p class=publishedIn>Published in Dungeon Magazine 207.</p>"
+  }
+ },
+ "devlin": {
+  "id": "3435483a-9e29-461f-9e72-2ab9cfe0fe15",
+  "sourceHash": "adb94814f9153cc0a0dee62bd49cbcef247a737604d2e957b4785f64e49344a5",
+  "source": {
+   "id": "3435483a-9e29-461f-9e72-2ab9cfe0fe15",
+   "internalId": "sheepy_monster_monster1048",
+   "name": "Devlin",
+   "level": 3,
+   "sourceBook": "FR1",
+   "fields": {
+    "ID": "monster1048",
+    "Name": "Devlin",
+    "Size": "Medium",
+    "Level": "3",
+    "GroupRole": "Standard",
+    "CombatRole": "Brute, Leader",
+    "SourceBook": "FR1",
+    "CreatureType": "Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Devlin<br><span class=type>Medium natural humanoid </span><br><span class=level>Level 3 Brute (Leader)<span class=xp> XP 150</span></span> </h1> <p class=flavor><b>Initiative</b> +7        <b>Senses</b> Perception +1<br><b>Bloodthirsty Tactics</b> aura 5; allies in the aura score a critical hit on a roll of 19 or 20 when they attack a bloodied enemy with a melee or ranged attack.<br><b>HP</b> 56; <b>Bloodied</b> 28<br><b>AC</b> 18; <b>Fortitude</b> 13, <b>Reflex</b> 12, <b>Will</b> 11<br><b>Speed</b> 5</p><p class='flavor alt'>(⚔) <b>Halberd</b> (standard, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>Reach 2; +6 vs AC; 1d10+8 damage.</p><p class='flavor alt'>(⚔) <b>Wolf Pack Tactics</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +6 vs AC; 1d10+8 damage; prior to the attack, one can shift 1.</p><p class='flavor alt'>(⚔) <b>Hammer and Anvil</b> (standard, encounter) </p><p class=flavorIndent>Reach 2; +6 vs AC; 2d10+8 damage, and one ally adjacent to the target makes a melee basic attack against the target with a +2 bonus on the attack.</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> Common<br><b>Skills</b> Bluff +8, Diplomacy +8<br><b>Str</b> 18 (+5)      <b>Dex</b> 12 (+2)      <b>Wis</b> 10 (+1)<br><b>Con</b> 19 (+5)      <b>Int</b> 9 (0)      <b>Cha</b> 15 (+3)</p><p class='flavor alt'><b>Equipment</b>: chainmail, halberd .</p><br><p class=publishedIn>Published in FR1 Scepter Tower of Spellgard, page(s) 15.</p>"
+  }
+ },
+ "scarecrowGuardian": {
+  "id": "0a184e2f-87a7-453b-b219-de1d92437907",
+  "sourceHash": "549f3c42740c2a3960a1bbac533dce1f5383cda3faabef63641c5ea3c3fc1bff",
+  "source": {
+   "id": "0a184e2f-87a7-453b-b219-de1d92437907",
+   "internalId": "sheepy_monster_monster4984",
+   "name": "Scarecrow Guardian",
+   "level": 13,
+   "sourceBook": "MM3, Dun196",
+   "fields": {
+    "ID": "monster4984",
+    "Name": "Scarecrow Guardian",
+    "Size": "Medium",
+    "Level": "13",
+    "GroupRole": "Standard",
+    "CombatRole": "Soldier",
+    "SourceBook": "MM3, Dun196",
+    "CreatureType": "Animate, Construct, Fey"
+   },
+   "description": "<h1 class=monster>Scarecrow Guardian<br><span class=type>Medium fey animate (construct)</span><br><span class=level>Level 13 Soldier<span class=xp> XP 800</span></span></h1><table class=bodytable><tr><td><b>HP</b> 107; <b>Bloodied</b> 53<td class=rightalign><b>Initiative</b> +10<tr><td><b>AC</b> 29, <b>Fortitude</b> 25, <b>Reflex</b> 23, <b>Will</b> 24<td class=rightalign><b>Perception</b>+14<tr><td><b>Speed</b> 6<td class=rightalign>Low-light vision<tr><td colspan=2><b>Immune</b> disease, poison, sleep; <b>Vulnerable</b> 10 fire<tr><td colspan=2></table><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Claws</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +18 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d6 + 9 damage, and the target is marked until the end of the guardian's next turn.</p><p class='flavor alt'>➶ <b>Luring Gaze</b> (charm, psychic) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Ranged 10 (one creature); +16 vs. Will</p><p class=flavorIndent><i>Hit:</i> 1d6 + 5 psychic damage, and the guardian pulls the target 5 squares.</p><h2>Minor Actions</h2><p class='flavor alt'>ᗕ <b>Horrid Gaze</b> (fear) ✦ <b>Encounter</b></p><p class=flavorIndent><i>Attack:</i> Close blast 3 (enemies in the blast); +18 vs. Will</p><p class=flavorIndent><i>Hit:</i> The target is immobilized until the end of the guardian's next turn.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Malleable Straw</b> ✦ <b>At-Will</b></p><p class=flavorIndent><i>Trigger:</i> An attack damages the guardian.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> The guardian takes half damage from the triggering attack.</p><p class='flavor alt'><b>Skills</b> Acrobatics +13<br> <b>Str</b> 18 (+10)                <b>Dex</b> 14 (+8)                <b>Wis</b> 17 (+9)<br><b>Con</b> 15 (+8)                <b>Int</b> 11 (+6)                <b>Cha</b> 10 (+6)</p><p class=flavor><b>Alignment</b> unaligned       <b> Languages</b> Common</p><p class=publishedIn>Published in Monster Manual 3, page(s) 169, Dungeon Magazine 196.</p>"
+  }
+ },
+ "fool": {
+  "id": "f3f800b5-6bb0-4232-bfc1-9355573ad167",
+  "sourceHash": "086431909b464f38d847552c1ee2dde30de091071be40984fbbedd562ee82bcf",
+  "source": {
+   "id": "f3f800b5-6bb0-4232-bfc1-9355573ad167",
+   "internalId": "sheepy_monster_monster6004",
+   "name": "Fool",
+   "level": 8,
+   "sourceBook": "Dun192",
+   "fields": {
+    "ID": "monster6004",
+    "Name": "Fool",
+    "Size": "Large",
+    "Level": "8",
+    "GroupRole": "Standard",
+    "CombatRole": "Soldier",
+    "SourceBook": "Dun192",
+    "CreatureType": "Giant, Humanoid, Natural, Ogre"
+   },
+   "description": "<h1 class=monster>Fool<br><span class=type>Large natural humanoid (giant), ogre</span><br><span class=level>Level 8 Soldier<span class=xp> XP 350</span></span></h1><table class=bodytable><tr><td><b>HP</b> 93; <b>Bloodied</b> 46<td class=rightalign><b>Initiative</b> +8<tr><td><b>AC</b> 24, <b>Fortitude</b> 22, <b>Reflex</b> 19, <b>Will</b> 19<td class=rightalign><b>Perception</b>+6<tr><td><b>Speed</b> 8<td class=rightalign><tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Master of Escape</b> </p><p class=flavorIndent>Fool can make saving throws against immobilized, restrained, and slowed effects at the start as well as at the end of his turn, even if the effect doesn't normally end on a save.</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Morningstar</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +13 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d8 + 7 damage, and the target is slowed until the end of Fool's next turn.</p><p class='flavor alt'>⚔ <b>Handaxe</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 2 (one creature); +13 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d8 + 7 damage, and the target falls prone.</p><p class='flavor alt'>➶ <b>Handaxe</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Ranged 5 (one creature); +13 vs. AC</p><p class=flavorIndent><i>Hit:</i> 1d8 + 7 damage, and the target falls prone.</p><h2>Triggered Actions</h2><p class='flavor alt'> <b>Last One Standing</b> ✦ <b>Encounter</b></p><p class=flavorIndent><i>Trigger:</i> An attack damages Fool while he is bloodied.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> Fool gains 10 temporary hit points.</p><p class='flavor alt'><b>Skills</b> Thievery +11<br> <b>Str</b> 22 (+10)                <b>Dex</b> 15 (+6)                <b>Wis</b> 15 (+6)<br><b>Con</b> 21 (+9)                <b>Int</b> 20 (+9)                <b>Cha</b> 8 (+3)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> Common, Giant<br><b>Equipment</b>: potion of healing, handaxe x5, morningstar .</p><p class=publishedIn>Published in Dungeon Magazine 192.</p>"
+  }
+ },
+ "soraKatra": {
+  "id": "b1fc1891-3aa0-46c6-a2f2-b94a819a49c7",
+  "sourceHash": "4f71e1e1389cfaa5a4443cb50fc89143efdf47ad4f2fb2ba6ce965fcf1deaab1",
+  "source": {
+   "id": "b1fc1891-3aa0-46c6-a2f2-b94a819a49c7",
+   "internalId": "sheepy_monster_monster3263",
+   "name": "Sora Katra",
+   "level": 22,
+   "sourceBook": "ECS",
+   "fields": {
+    "ID": "monster3263",
+    "Name": "Sora Katra",
+    "Size": "Medium",
+    "Level": "22",
+    "GroupRole": "Elite",
+    "CombatRole": "Controller",
+    "SourceBook": "ECS",
+    "CreatureType": "Fey, Hag, Humanoid"
+   },
+   "description": "<h1 class=monster>Sora Katra<br><span class=type>Medium fey humanoid, hag</span><br><span class=level>Level 22 Elite Controller<span class=xp> XP 8300</span></span> </h1> <p class=flavor><b>Initiative</b> +16        <b>Senses</b> Perception +19; Darkvision, low-light vision<br><b>Distracting Visions</b> aura 3; each enemy within the aura takes a -5 penalty to Will.<br><b>HP</b> 416; <b>Bloodied</b> 208<br><b>AC</b> 38; <b>Fortitude</b> 35, <b>Reflex</b> 36, <b>Will</b> 38<br><b>Immune</b> charm, disease, fear; <b>Resist</b> 10 poison, 20 psychic<br><b>Saving Throws</b> +2<br><b>Speed</b> 8, teleport 6<br><b>Action Points</b> 1</p><p class='flavor alt'>(⚔) <b>Cunning Claw</b> (standard, at-will) </p><p class=flavorIndent>+27 vs AC; 3d8+5 damage, and Sora Katra slides the target 2 squares.</p><p class='flavor alt'>➶ <b>Curse of Misfortune</b> (standard, at-will) ✦ <b>Psychic</b></p><p class=flavorIndent>Ranged 10; +26 vs Will; 2d6+5 damage, and ongoing 5 psychic damage (save ends).</p><p class='flavor alt'>➶ <b>False Path</b> (minor, at-will) ✦ <b>Charm</b></p><p class=flavorIndent>Ranged 10; +26 vs Will; Sora Katra slides the target 6 squares.</p><p class='flavor alt'>➶ <b>Lost Within</b> (standard, recharge ⚄⚅) ✦ <b>Fear, Psychic</b></p><p class=flavorIndent>Ranged 5; +26 vs Will; 2d8+5 psychic damage, and the target takes ongoing 10 psychic damage and is stunned (save ends both).</p><p class='flavor alt'>ᗕ <b>Broken Curse</b> (immediate interrupt, when a creature within 10 squares of sora katra taking ongoing psychic damage makes an attack roll, at-will) </p><p class=flavorIndent>Close burst 10; targets the triggering creature; +26 vs Will; 2d10+8 damage, and the target must make a second attack roll and use the lower result.</p><p class='flavor alt'>ᗕ <b>Control Perceptions</b> (standard, encounter) ✦ <b>Charm</b></p><p class=flavorIndent>Close burst 3; targets enemies; +26 vs Will; the target is dominated (save ends). Aftereffect: The target is dazed until the end of its next turn.</p><p class='flavor alt'> <b>Change Shape</b> (minor; at-will) ✦ <b>Polymorph</b></p><p class=flavorIndent>Sora Katra can alter her physical form to appear as a female of any Medium humanoid race, including a unique individual.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Abyssal, Common, Draconic, Elven, Giant, Goblin<br><b>Skills</b> Arcana +24, Bluff +31, Diplomacy +31, History +24, Insight +24, Intimidate +26, Streetwise +26<br><b>Str</b> 18 (+15)      <b>Dex</b> 20 (+16)      <b>Wis</b> 26 (+19)<br><b>Con</b> 24 (+18)      <b>Int</b> 26 (+19)      <b>Cha</b> 30 (+21)</p><br><p class=publishedIn>Published in Eberron Campaign Setting, page(s) 127.</p>"
+  }
+ },
+ "tenebrousInfiltrator": {
+  "id": "af671b77-a459-4cdf-9747-1c239181b187",
+  "sourceHash": "4b80c003700cc3ee54f7b802d9acd258d252ef7a058b602d5362c761b295e587",
+  "source": {
+   "id": "af671b77-a459-4cdf-9747-1c239181b187",
+   "internalId": "sheepy_monster_monster5705",
+   "name": "Tenebrous Infiltrator",
+   "level": 15,
+   "sourceBook": "TS",
+   "fields": {
+    "ID": "monster5705",
+    "Name": "Tenebrous Infiltrator",
+    "Size": "Medium",
+    "Level": "15",
+    "GroupRole": "Standard",
+    "CombatRole": "Lurker",
+    "SourceBook": "TS",
+    "CreatureType": "Half-elf, Humanoid, Shadow"
+   },
+   "description": "<h1 class=monster>Tenebrous Infiltrator<br><span class=type>Medium shadow humanoid, half-elf</span><br><span class=level>Level 15 Lurker<span class=xp> XP 1200</span></span></h1><table class=bodytable><tr><td><b>HP</b> 116; <b>Bloodied</b> 58<td class=rightalign><b>Initiative</b> +17<tr><td><b>AC</b> 29, <b>Fortitude</b> 27, <b>Reflex</b> 28, <b>Will</b> 26<td class=rightalign><b>Perception</b>+16<tr><td><b>Speed</b> 6<td class=rightalign>Darkvision<tr><td colspan=2></table><h2>Traits</h2><p class='flavor alt'> <b>Shadow Walker</b> </p><p class=flavorIndent>While the infiltrator is more than 5 squares away from a source of bright light, it has a speed of climb 6 (spider climb).</p><h2>Standard Actions</h2><p class='flavor alt'>(⚔) <b>Sap</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Attack:</i> Melee 1 (one creature); +20 vs. AC</p><p class=flavorIndent><i>Hit:</i> 3d6 + 12 damage.</p><p class='flavor alt'> <b>Become Shadow</b> (polymorph) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Effect:</i> Melee 1 (one creature). The infiltrator slides 1 square, into the target's space, and melds with the target's shadow until the end of its next turn. While the infiltrator is melded with shadow, no creature has line of sight or line of effect to it. The infiltrator remains in the target's space as the target moves.</p><p class='flavor alt'>⚔ <b>Return from Shadow</b> (weapon) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Requirement:</i> The infiltrator must be melded with shadow.</p><p class=flavorIndent><i>Effect:</i> The infiltrator slides 1 square to a square adjacent to the creature whose shadow it has melded with. The infiltrator can then make the following attack twice against that creature.</p><p class=flavorIndent><i>Attack:</i> Melee 1 (the creature whose shadow the infiltrator left); +20 vs. AC</p><p class=flavorIndent><i>Hit:</i> 2d6 + 11 damage, and the target is dazed until the end of the infiltrator's next turn. If the target is already dazed by this attack, it is instead dazed (save ends).</p><p class=flavorIndent><i>Miss:</i> Half damage.</p><h2>Move Actions</h2><p class='flavor alt'> <b>Shadow Flight</b> (teleportation) ✦ <b>At-Will</b></p><p class=flavorIndent><i>Trigger:</i> A source of bright light comes within 5 squares of the infiltrator, or the infiltrator takes radiant damage.</p><p class=flavorIndent><i>Effect (Immediate Interrupt):</i> The infiltrator teleports up to 6 squares.</p><p class='flavor alt'><b>Skills</b> Acrobatics +18, Athletics +13, Stealth +18, Thievery +18<br> <b>Str</b> 12 (+8)                <b>Dex</b> 22 (+13)                <b>Wis</b> 18 (+11)<br><b>Con</b> 20 (+12)                <b>Int</b> 11 (+7)                <b>Cha</b> 12 (+8)</p><p class=flavor><b>Alignment</b> Unaligned       <b> Languages</b> Common<br><b>Equipment</b>: sap, leather armor .</p><p class=publishedIn>Published in The Shadowfell, page(s) 113.</p>"
+  }
+ },
+ "bonePicker": {
+  "id": "b2b81b51-5aa3-471f-8303-31b4c4d86ddc",
+  "sourceHash": "b4524f1bc0ce2d762b8d2773589f08dd188569c0ca80838122e5d85a48803481",
+  "source": {
+   "id": "b2b81b51-5aa3-471f-8303-31b4c4d86ddc",
+   "internalId": "sheepy_monster_monster4242",
+   "name": "Bone Picker",
+   "level": 7,
+   "sourceBook": "Dun171",
+   "fields": {
+    "ID": "monster4242",
+    "Name": "Bone Picker",
+    "Size": "Small",
+    "Level": "7",
+    "GroupRole": "Standard",
+    "CombatRole": "Skirmisher",
+    "SourceBook": "Dun171",
+    "CreatureType": "Halfling, Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Bone Picker<br><span class=type>Small natural humanoid halfling, halfling</span><br><span class=level>Level 7 Skirmisher<span class=xp> XP 300</span></span> </h1> <p class=flavor><b>Initiative</b> +10        <b>Senses</b> Perception +11<br><b>HP</b> 75; <b>Bloodied</b> 37<br><b>AC</b> 21 (23 against opportunity attacks); <b>Fortitude</b> 17, <b>Reflex</b> 21, <b>Will</b> 19<br><b>Saving Throws</b> +5 against fear<br><b>Speed</b> 6</p><p class='flavor alt'>(⚔) <b>Short Sword</b> (standard, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>+12 vs AC; 2d6+3 damage.</p><p class='flavor alt'>(➶) <b>Sling</b> (standard, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>Ranged 10/20; +12 vs AC; 2d6+3 damage.</p><p class='flavor alt'>⚔ <b>Truss Up</b> (standard, when adjacent to one or more ally, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>+12 vs AC; 2d6+5 damage, and the target is restrained (save ends). Aftereffect: The target is slowed (save ends).</p><p class='flavor alt'> <b>Once Over</b> (free, when the bone picker hits with a melee attack; at-will) </p><p class=flavorIndent>The creature the bone picker hit grants combat advantage until the end of the bone picker's next turn and the bone picker shifts 1 square.</p><p class='flavor alt'> <b>Combat Advantage</b></p><p class=flavorIndent>The bone picker's melee attacks deal 1d6 extra damage against any creature granting combat advantage to it.</p><p class='flavor alt'> <b>Second Chance</b> (immediate interrupt, when the bone picker is hit by an attack; encounter) </p><p class=flavorIndent>The bone picker forces the attacker to reroll the attack and take the new result.</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> Common<br><b>Skills</b> Acrobatics +13, Stealth +13, Thievery +13<br><b>Str</b> 9 (+2)      <b>Dex</b> 21 (+8)      <b>Wis</b> 16 (+6)<br><b>Con</b> 11 (+3)      <b>Int</b> 14 (+5)      <b>Cha</b> 12 (+4)</p><p class='flavor alt'><b>Equipment</b>: rope, leather armor, short sword, sling, sling bullets (20), thieves' tools .</p><p class=flavor><b>Description</b>: The bone pickers are furtive folk who are recruited to collect the dead. When not serving the temple, many work as thieves.</p><br><p class=publishedIn>Published in Dungeon Magazine 171, page(s) 85.</p>"
+  }
+ },
+ "bladebearerStrangler": {
+  "id": "728dc06e-b5f0-4ea5-9360-af5a4a4e667a",
+  "sourceHash": "5543c25182f113bd98012dad5ca99e261b76d46c255df22f2e9ee1a3187444a0",
+  "source": {
+   "id": "728dc06e-b5f0-4ea5-9360-af5a4a4e667a",
+   "internalId": "sheepy_monster_monster3460",
+   "name": "Bladebearer Strangler",
+   "level": 8,
+   "sourceBook": "Dun167, DunAnnual",
+   "fields": {
+    "ID": "monster3460",
+    "Name": "Bladebearer Strangler",
+    "Size": "Medium",
+    "Level": "8",
+    "GroupRole": "Standard",
+    "CombatRole": "Lurker",
+    "SourceBook": "Dun167, DunAnnual",
+    "CreatureType": "Bugbear, Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Bladebearer Strangler<br><span class=type>Medium natural humanoid, bugbear</span><br><span class=level>Level 8 Lurker<span class=xp> XP 350</span></span> </h1> <p class=flavor><b>Initiative</b> +12        <b>Senses</b> Perception +7; low-light vision<br><b>HP</b> 88; <b>Bloodied</b> 44<br><b>AC</b> 22; <b>Fortitude</b> 21, <b>Reflex</b> 20, <b>Will</b> 19<br><b>Speed</b> 7</p><p class='flavor alt'>(⚔) <b>Battleaxe</b> (standard, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>+13 vs AC; 1d12 + 6 Damage.</p><p class='flavor alt'>⚔ <b>Strangle</b> (standard; requires combat advantage and a garrote, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>+11 vs Reflex; 1d10 + 5 damage, and the target is grabbed (-4 penalty to escape). Sustain Standard: When it sustains this power, the bugbear deals the target 1d10 + 5 damage and sustains the grab. Can be used as part of a charge.</p><p class='flavor alt'> <b>Body Shield</b> (immediate interrupt, when targeted by a melee or a ranged attack; recharge ⚃⚄⚅) </p><p class=flavorIndent>The Bladebearer strangler makes the creature it is grabbing the triggering attack's target. The Bladebearer strangler can't use this power against an attack made by a creature it is grabbing.</p><p class='flavor alt'> <b>Strangler's Alacrity</b> (free, when a creature the bladebearer strangler has grabbed drops to 0 or fewer hit points) </p><p class=flavorIndent>The Bladebearer strangler can make a charge attack.</p><p class='flavor alt'> <b>Combat Advantage</b></p><p class=flavorIndent>The Bladebearer strangler deals 1d6 extra damage against any creature granting combat advantage to it.</p><p class='flavor alt'> <b>Strangler's Cover</b></p><p class=flavorIndent>While the Bladebearer strangler is grabbing a creature, that creature's allies consider the grabbed creature to be an enemy for determining cover.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> Common, Goblin<br><b>Skills</b> Acrobatics +13, Intimidate +11, Stealth +15<br><b>Str</b> 20 (+9)      <b>Dex</b> 18 (+8)      <b>Wis</b> 16 (+7)<br><b>Con</b> 16 (+7)      <b>Int</b> 10 (+4)      <b>Cha</b> 10 (+4)</p><p class='flavor alt'><b>Equipment</b>: battleaxe, garrote, leather armor .</p><br><p class=publishedIn>Published in Dungeon Magazine 167, page(s) 17, Dungeon Magazine Annual, page(s) 142.</p>"
+  }
+ },
+ "durudHealer": {
+  "id": "1b30c0d5-f139-40c8-a24c-275af2122197",
+  "sourceHash": "09898201b998e334eeed2934694df8430175270ccecf4aa28c03d89f3483d888",
+  "source": {
+   "id": "1b30c0d5-f139-40c8-a24c-275af2122197",
+   "internalId": "sheepy_monster_monster4587",
+   "name": "Durud Healer",
+   "level": 21,
+   "sourceBook": "TPA",
+   "fields": {
+    "ID": "monster4587",
+    "Name": "Durud Healer",
+    "Size": "Medium",
+    "Level": "21",
+    "GroupRole": "Standard",
+    "CombatRole": "Controller, Leader",
+    "SourceBook": "TPA",
+    "CreatureType": "Humanoid, Immortal"
+   },
+   "description": "<h1 class=monster>Durud Healer<br><span class=type>Medium immortal humanoid </span><br><span class=level>Level 21 Controller (Leader)<span class=xp> XP 3200</span></span> </h1> <p class=flavor><b>Initiative</b> +16        <b>Senses</b> Perception +20; all-around vision<br><b>HP</b> 196; <b>Bloodied</b> 98<br><b>AC</b> 35; <b>Fortitude</b> 33, <b>Reflex</b> 33, <b>Will</b> 35<br><b>Speed</b> 6, fly 3 (while within the Astral Sea)</p><p class='flavor alt'>(⚔) <b>Staff</b> (standard, at-will) ✦ <b>Weapon</b></p><p class=flavorIndent>+26 vs AC; 3d6+8 damage.</p><p class='flavor alt'>➶ <b>Lakal's Wrath</b> (standard, recharge ⚄⚅) ✦ <b>Healing, Radiant</b></p><p class=flavorIndent>Ranged 10; +25 vs Fortitude; 3d6+7 radiant damage, and the target grants combat advantage until the end of the durud healer's next turn. The first ally of the durud healer to hit the target while it is granting combat advantage in this way regains 20 hit points.</p><p class='flavor alt'>✻ <b>Binding Burst</b> (standard, at-will) ✦ <b>Radiant</b></p><p class=flavorIndent>Area burst 1 within 10; targets enemies; 2d10+8 radiant damage, and the target is immobilized until the end of the durud healer's next turn.</p><p class='flavor alt'> <b>Implacable Determination</b> (free, when an enemy within 5 squares of the durud healer scores a critical hit; encounter) </p><p class=flavorIndent>The durud healer can make a basic attack, shift 1 square, or move its speed.</p><p class='flavor alt'> <b>Surge Siphon</b> (immediate interrupt; when an enemy within 3 squares of the durud healer uses or is the target of a healing power; at-will) ✦ <b>Healing</b></p><p class=flavorIndent>The durud healer shifts 3 squares. If it ends this movement adjacent to the triggering enemy, the healing power grants only half its normal hit points, and each of the durud healer's allies within 5 squares of it regains 10 hit points.</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> Supernal<br><b>Skills</b> Heal +20, Insight +20<br><b>Str</b> 23 (+16)      <b>Dex</b> 23 (+16)      <b>Wis</b> 20 (+15)<br><b>Con</b> 20 (+15)      <b>Int</b> 20 (+15)      <b>Cha</b> 26 (+18)</p><p class='flavor alt'><b>Equipment</b>: staff, chainmail .</p><br><p class=publishedIn>Published in The Plane Above, page(s) 158.</p>"
+  }
+ },
+ "youngIronDragon": {
+  "id": "273ee27a-736b-4305-b357-dbfcddf100b5",
+  "sourceHash": "f6267fb9bd2c2f45ea89763527d2b2644c01e8700ac534625bfb327a880d111a",
+  "source": {
+   "id": "273ee27a-736b-4305-b357-dbfcddf100b5",
+   "internalId": "sheepy_monster_monster2904",
+   "name": "Young Iron Dragon",
+   "level": 5,
+   "sourceBook": "MM2",
+   "fields": {
+    "ID": "monster2904",
+    "Name": "Young Iron Dragon",
+    "Size": "Large",
+    "Level": "5",
+    "GroupRole": "Solo",
+    "CombatRole": "Lurker",
+    "SourceBook": "MM2",
+    "CreatureType": "Beast, Dragon, Magical, Natural"
+   },
+   "description": "<h1 class=monster>Young Iron Dragon<br><span class=type>Large natural magical beast (dragon)</span><br><span class=level>Level 5 Solo Lurker<span class=xp> XP 1000</span></span> </h1> <p class=flavor><b>Initiative</b> +8        <b>Senses</b> Perception +8; Darkvision<br><b>HP</b> 268; <b>Bloodied</b> 134<br><b>AC</b> 19; <b>Fortitude</b> 19, <b>Reflex</b> 17, <b>Will</b> 16<br><b>Resist</b> 15 lightning<br><b>Saving Throws</b> +5<br><b>Speed</b> 8, fly 8 (hover), overland flight 10<br><b>Action Points</b> 2</p><p class='flavor alt'>(⚔) <b>Bite</b> (standard, at-will) ✦ <b>Lightning</b></p><p class=flavorIndent>Reach 2; 2d8+4 damage plus 1d8 lightning damage.</p><p class='flavor alt'>(⚔) <b>Claw</b> (standard, at-will) </p><p class=flavorIndent>Reach 2; +10 vs AC; 1d10+4 damage.</p><p class='flavor alt'>⚔ <b>Double Attack</b> (standard, at-will) </p><p class=flavorIndent>The young iron dragon makes two claw attacks</p><p class='flavor alt'>⚔ <b>Wing Block</b> (immediate interrupt, when the young iron dragon is hit by an attack, at-will) </p><p class=flavorIndent>The dragon gains resist 5 to all damage of the triggering attack, and it makes an attack; +10 vs AC; 1d6+4 damage.</p><p class='flavor alt'>ᗕ <b>Breath Weapon</b> (standard, recharge ⚄⚅) ✦ <b>Lightning</b></p><p class=flavorIndent>Close blast 5; +6 vs Reflex; 2d6+4 lightning damage, and the young iron dragon pulls the target 3 squares. Miss: Half damage.</p><p class='flavor alt'>ᗕ <b>Bloodied</b> (free, when first bloodied, encounter) </p><p class=flavorIndent>Breath weapon recharges, and the young iron dragon uses it</p><p class='flavor alt'>ᗕ <b>Frightful Presence</b> (standard, encounter) ✦ <b>Fear</b></p><p class=flavorIndent>Close burst 5; targets enemies; +6 vs Will; the target is stunned until the end of the young iron dragon's next turn. Aftereffect: The target takes a -2 penalty to attack rolls (save ends).</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> Common, Draconic<br><b>Skills</b> Acrobatics +9, Athletics +8, Stealth +9<br><b>Str</b> 13 (+3)      <b>Dex</b> 14 (+4)      <b>Wis</b> 12 (+3)<br><b>Con</b> 19 (+6)      <b>Int</b> 12 (+3)      <b>Cha</b> 11 (+2)</p><br><p class=publishedIn>Published in Monster Manual 2, page(s) 84.</p>"
+  }
+ },
+ "mualTar": {
+  "id": "21f9da0d-38b2-49d0-917e-1567e89545bc",
+  "sourceHash": "bb7707e2bcb804e25ad86b7659f9db12edfa473c0af890ffa3c301567a43f1a5",
+  "source": {
+   "id": "21f9da0d-38b2-49d0-917e-1567e89545bc",
+   "internalId": "sheepy_monster_monster2057",
+   "name": "Mual-Tar",
+   "level": 35,
+   "sourceBook": "Dra370",
+   "fields": {
+    "ID": "monster2057",
+    "Name": "Mual-Tar",
+    "Size": "Gargantuan",
+    "Level": "35",
+    "GroupRole": "Solo",
+    "CombatRole": "Brute",
+    "SourceBook": "Dra370",
+    "CreatureType": "Beast, Elemental, Primordial"
+   },
+   "description": "<h1 class=monster>Mual-Tar<br><span class=type>Gargantuan elemental beast (primordial)</span><br><span class=level>Level 35 Solo Brute<span class=xp> XP 235000</span></span> </h1> <p class=flavor><b>Initiative</b> +28        <b>Senses</b> Perception +24; Darkvision<br><b>Storm Aura</b> (Thunder) aura 10; enemies within the aura lose resistance to lightning and thunder; each enemy that starts its turn within the aura takes 15 thunder damage, or 20 thunder damage if Mual-Tar is bloodied. The aura is difficult terrain for flying enemies.<br><b>HP</b> 1605; <b>Bloodied</b> 802<br><b>AC</b> 49; <b>Fortitude</b> 50, <b>Reflex</b> 50, <b>Will</b> 47<br><b>Immune</b> attacks by characters below level 20; <b>Resist</b> 30 lightning, 30 thunder<br><b>Saving Throws</b> +5+5; whenever an attack applies an effect to Mual-Tar that a save can end, it makes an immediate saving throw. If it succeeds, Mual-Tar is unaffected by the effect. Mual-Tar makes saving throws at the end of each of its turns as normal.<br><b>Speed</b> fly 10 (hover)<br><b>Action Points</b> 2</p><p class='flavor alt'>(⚔) <b>Thunder Bite</b> (standard, at-will) ✦ <b>Thunder</b></p><p class=flavorIndent>Reach4; +38 vs AC; 3d12+11 thunder damage and target is dazed until the end of Mual-Tar's next turn.</p><p class='flavor alt'>(⚔) <b>Vile Maw</b> (standard, recharge when first bloodied) ✦ <b>Thunder</b></p><p class=flavorIndent>Reach 4; +38 vs AC; 5d12+13 thunder damage.</p><p class='flavor alt'>⚔ <b>Rolling Thunder</b> (standard, recharge ⚃⚄⚅) ✦ <b>Thunder</b></p><p class=flavorIndent>Mual-Tar makes two thunder bite attacks</p><p class='flavor alt'>⚔ <b>Lightning Tail</b> (immediate interrupt, when an enemy within 4 squares makes an attack roll against mual-tar, at-will) ✦ <b>Lightning</b></p><p class=flavorIndent>Reach 4; +36 vs Reflex; 3d10+11 lightning damage and the target is weakened until the end of its turn.</p><p class='flavor alt'>ᗕ <b>Storm Strike</b> (standard, at-will) ✦ <b>Lightning, Thunder</b></p><p class=flavorIndent>Close burst 2; +34 vs Reflex; 3d8+11 thunder damage. After all attacks are resolved, Mual-Tar teleports 8 squares and makes a secondary attack.</p><p class=flavorIndent><i>Secondary Attack</i> Close burst 2; affects 1 target in burst; +36 vs Reflex; 3d8+11 lightning damage.</p><p class='flavor alt'>ᗕ <b>Wing Storm</b> (minor, at-will) ✦ <b>Lightning, Thunder</b></p><p class=flavorIndent>Close burst 2; +34 vs Fortitude; 2d12+11 lightning and thunder damage and slide the target 3 squares. Miss: Half damage and push the target 1 square.</p><p class='flavor alt'> <b>Primordial Frenzy</b></p><p class=flavorIndent>When Mual-Tar is bloodied, rolling thunder recharges at the start of every round.</p><p class='flavor alt'><b>Alignment</b> Unaligned       <b> Languages</b> Primordial<br><b>Str</b> 30 (+27)      <b>Dex</b> 32 (+28)      <b>Wis</b> 24 (+24)<br><b>Con</b> 33 (+28)      <b>Int</b> 4 (+14)      <b>Cha</b> 30 (+27)</p><br><p class=publishedIn>Published in Dragon Magazine 370, page(s) 26.</p>"
+  }
+ },
+ "chevesh": {
+  "id": "993ae70e-461d-42d2-8781-da07325d88e8",
+  "sourceHash": "01dea918133830edbc27d6a684eece20c34f245c0c3d34aecab54fa2efa90843",
+  "source": {
+   "id": "993ae70e-461d-42d2-8781-da07325d88e8",
+   "internalId": "sheepy_monster_monster3819",
+   "name": "Chevesh",
+   "level": 15,
+   "sourceBook": "Dra378",
+   "fields": {
+    "ID": "monster3819",
+    "Name": "Chevesh",
+    "Size": "Medium",
+    "Level": "15",
+    "GroupRole": "Elite",
+    "CombatRole": "Artillery",
+    "SourceBook": "Dra378",
+    "CreatureType": "Fire, Human, Humanoid, Natural"
+   },
+   "description": "<h1 class=monster>Chevesh<br><span class=type>Medium natural humanoid (fire), human</span><br><span class=level>Level 15 Elite Artillery<span class=xp> XP 2400</span></span> </h1> <p class=flavor><b>Initiative</b> +8        <b>Senses</b> Perception +10<br><b>HP</b> 228; <b>Bloodied</b> 114<br><b>AC</b> 27; <b>Fortitude</b> 25, <b>Reflex</b> 28, <b>Will</b> 28<br><b>Resist</b> 15 fire<br><b>Saving Throws</b> +2<br><b>Speed</b> 6<br><b>Action Points</b> 1</p><p class='flavor alt'>(⚔) <b>Flame Dagger</b> (standard, at-will) ✦ <b>Fire, Weapon</b></p><p class=flavorIndent>+20 vs AC; 1d4+4 damage plus 2d8 fire damage.</p><p class='flavor alt'>(➶) <b>Flame Missile</b> (standard, at-will) ✦ <b>Fire, Implement</b></p><p class=flavorIndent>Ranged 20; +20 vs Reflex; 3d4+7 fire damage.</p><p class='flavor alt'>➶ <b>Missile Flurry</b> (standard, at-will) </p><p class=flavorIndent>Chevesh makes two flame missile attacks</p><p class='flavor alt'>ᗕ <b>Lances of Flame</b> (standard, recharge ⚄⚅) </p><p class=flavorIndent>Close blast 5; targets enemies; +18 vs Reflex; 4d6+6 fire damage, and Chevesh pushes the target 4 squares.</p><p class='flavor alt'>➶ <b>Prismatic Beams</b> (standard, encounter) ✦ <b>Fire, Poison</b></p><p class=flavorIndent>Close burst 5; targets enemies; +18 vs Fortitude; 2d6+7 poison damage, and ongoing 5 poison damage (save ends). Effect: Chevesh makes a secondary attack. Secondary Attack: Close burst 5; targets enemies; +18 vs. Reflex; 2d6 + 7 fire damage, and ongoing 5 fire damage (save ends).</p><p class='flavor alt'> <b>Body of Flame </b> (free, when a creature hits chevesh with a melee attack; at-will) </p><p class=flavorIndent>The triggering creature takes 10 fire damage.</p><p class='flavor alt'> <b>Blur</b> (minor; encounter) ✦ <b>Illusion</b></p><p class=flavorIndent>Enemies 5 or more squares away from Chevesh cannot see him. Sustain Minor: The effect persists.</p><p class='flavor alt'> <b>Displacement</b> (immediate interrupt, when an attack hits chevesh; encounter) ✦ <b>Illusion</b></p><p class=flavorIndent>The attacker must reroll the attack.</p><p class='flavor alt'><b>Alignment</b> Chaotic Evil       <b> Languages</b> Abyssal, Common, Primordial<br><b>Skills</b> Arcana +18, Dungeoneering +15<br><b>Str</b> 14 (+9)      <b>Dex</b> 12 (+8)      <b>Wis</b> 16 (+10)<br><b>Con</b> 18 (+11)      <b>Int</b> 22 (+13)      <b>Cha</b> 13 (+8)</p><p class='flavor alt'><b>Equipment</b>: dagger, wand implement .</p><br><p class=publishedIn>Published in Dragon Magazine 378.</p>"
+  }
+ }
+}

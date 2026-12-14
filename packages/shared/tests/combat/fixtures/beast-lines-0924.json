@@ -1,0 +1,554 @@
+{
+ "source": "prod https://heroic4e.com/api/entries/<id>, read 2026-09-24 (ranger powers whose fields carry a Beast line)",
+ "cards": [
+  {
+   "id": "816b1bd9-0168-4d0d-9599-7ad45077ab84",
+   "internalId": "ID_FMP_POWER_4384",
+   "name": "Beast Latch",
+   "level": 3,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Beast": "If your companion is a bear, a cat, a raptor, a spider, or a snake, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Strength vs. AC",
+    "Effect": "If the target moves during its next turn, your beast companion can shift to any square adjacent to the target's new location as a free action. If the target is your quarry, it is slowed until the end of your next turn.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "90866c72-01ff-4ac2-a8bb-57e873b93e79",
+   "internalId": "ID_FMP_POWER_4401",
+   "name": "Beast Rush",
+   "level": 7,
+   "fields": {
+    "Hit": "1[B] + beast's Strength modifier damage.",
+    " Hit": "1[W] + Strength modifier damage.",
+    " Beast": "If your companion is a boar, a cat, a raptor, or a wolf, the primary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "Before the primary attack, your beast companion can shift a number of squares equal to your Wisdom modifier.",
+    "Target": "One creature",
+    " Effect": "You make a secondary attack against the target.",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Beast's attack bonus vs. AC",
+    " Secondary Attack": "Strength vs. AC"
+   }
+  },
+  {
+   "id": "d1856ada-5311-49bb-9df1-3a9c4aaa7af7",
+   "internalId": "ID_FMP_POWER_4458",
+   "name": "Beastly Vise",
+   "level": 27,
+   "fields": {
+    "Hit": "3[W] + Strength modifier damage. If you and your beast companion are both flanking the target, the target is immobilized until the start of your next turn.",
+    " Beast": "If your companion is a boar, a cat, a raptor, a spider, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Strength vs. AC",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "fcec76fa-930c-43b9-979c-fd46ac8bb288",
+   "internalId": "ID_FMP_POWER_4432",
+   "name": "Blade and Fang",
+   "level": 17,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Hit": "1[B] + beast's Strength modifier damage.",
+    " Beast": "If your companion is a bear, a boar, a lizard, or a snake, the secondary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "Your beast companion makes a secondary attack against the target.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Strength vs. AC",
+    " Secondary Attack": "Beast's attack bonus vs. AC"
+   }
+  },
+  {
+   "id": "a57efebe-c4c8-48c5-ab29-1b2bcf56b166",
+   "internalId": "ID_FMP_POWER_4423",
+   "name": "Blood Frenzy",
+   "level": 15,
+   "fields": {
+    "Hit": "3[W] + Strength modifier damage.",
+    "Miss": "Half damage.",
+    " Beast": "If your companion is a boar, a lizard, or a spider, it instead gains 20 temporary hit points.",
+    "Attack": "Strength vs. AC",
+    "Effect": "Until the end of the encounter, your beast companion gains a +2 power bonus to attack rolls and damage rolls. In addition, the beast gains 10 temporary hit points.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "eef9e4b4-d15a-4b9d-9f95-644f29ad2779",
+   "internalId": "ID_FMP_POWER_4459",
+   "name": "Catch and Drop",
+   "level": 27,
+   "fields": {
+    "Hit": "1[B] + beast's Strength modifier damage, and the target is knocked prone.",
+    " Hit": "2[W] + Strength modifier damage.",
+    " Beast": "If your companion is a bear, a lizard, or a snake, it slides the target 1 square.",
+    "Effect": "You make a secondary attack against the target.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Beast's attack bonus vs. Reflex",
+    " Secondary Attack": "Strength vs. AC"
+   }
+  },
+  {
+   "id": "55ad7596-0346-40c3-8bfe-325f5ee0fe8a",
+   "internalId": "ID_FMP_POWER_4448",
+   "name": "Chase Down",
+   "level": 23,
+   "fields": {
+    "Hit": "3[W] + Strength modifier damage, and you slide the target 2 squares. Your beast companion can shift 4 squares and must end adjacent to the target.",
+    " Beast": "If your companion is a bear, a cat, a raptor, a spider, or a wolf, it can instead shift its speed.",
+    "Attack": "Strength vs. AC",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "6fa570ff-d7d4-4df8-9247-14cc3a47fa1c",
+   "internalId": "ID_FMP_POWER_10621",
+   "name": "Clever Teamwork",
+   "level": 6,
+   "fields": {
+    " Beast": "If your beast companion is a target, add your Wisdom modifier to the number of squares it can shift.",
+    "Effect": "Each target shifts 1 square as a free action.",
+    "Target": "You and one ally in burst",
+    "Keywords": "Martial",
+    "Power Type": "Utility",
+    "Action Type": "Move Action",
+    "Attack Type": "Close burst 5",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "6348512b-c1f8-45a2-9d95-85a5d8433062",
+   "internalId": "ID_FMP_POWER_4411",
+   "name": "Companion Emplacement",
+   "level": 10,
+   "fields": {
+    " Beast": "If your companion is a raptor or a wolf, you can move 1 extra square, and it can shift 1 extra square.",
+    "Effect": "You can move your speed, and your beast companion can shift its speed.",
+    "Targets": "You and your beast companion in burst",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Minor Action",
+    "Attack Type": "Close burst 20",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "9d429a80-4dc4-4959-9e4c-86748a5b942a",
+   "internalId": "ID_FMP_POWER_4398",
+   "name": "Defensive Posture",
+   "level": 6,
+   "fields": {
+    "Beast": "If your companion is a bear, a spider, or a snake, the bonus lasts until the start of your next turn.",
+    "Effect": "The target gains a +4 power bonus to the defense targeted by the attack.",
+    "Target": "Your beast companion in burst",
+    "Trigger": "Your beast companion is hit by an attack within 20 squares of you",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Immediate Interrupt",
+    "Attack Type": "Close burst 20",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "e54f1d1b-9f3b-43ac-8990-48a6ed34f884",
+   "internalId": "ID_FMP_POWER_4375",
+   "name": "Driving the Quarry",
+   "level": 1,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    "Miss": "Half damage.",
+    " Beast": "If your companion is a cat, a raptor, a spider, or a wolf, you can slide it to any square adjacent to the target.",
+    "Attack": "Strength vs. AC",
+    "Effect": "If the target is your quarry, you slide it 2 squares and slide your beast companion 2 squares, ending its movement adjacent to the target. If the target is your quarry and is also bloodied, you instead slide the beast 4 squares.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "ae6d60a3-bc29-4ae2-a17e-026f136fa7a3",
+   "internalId": "ID_FMP_POWER_4370",
+   "name": "Enclose the Prey",
+   "level": 1,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Beast": "If your companion is a cat, a spider, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Strength vs. AC",
+    "Effect": "Before the attack, both you and your beast companion can shift 2 squares.",
+    "Target": "One creature designated as your quarry",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "276c57b1-a37e-456b-87e4-1fda5b90538f",
+   "internalId": "ID_FMP_POWER_10594",
+   "name": "Feral Ambush",
+   "level": 1,
+   "fields": {
+    "Hit": "1[B] + beast's Strength modifier damage. If you and your beast companion are flanking the target, the attack deals 1[B] extra damage.",
+    " Beast": "If your companion is a cat, a raptor, a serpent, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Beast's attack bonus vs. AC",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee beast 1",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "867b3a7e-c166-488a-b36b-78616c4ce967",
+   "internalId": "ID_FMP_POWER_4440",
+   "name": "Ferocious Roar",
+   "level": 19,
+   "fields": {
+    "Hit": "2d8 + Wisdom modifier psychic damage, and the target is pushed 1 square and dazed (save ends).",
+    "Miss": "Half damage, the target is pushed 1 square, and the target is not dazed.",
+    " Beast": "If your companion is a bear, a cat, a snake, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Beast's attack bonus vs. Will",
+    "Target": "Each enemy in burst",
+    "Keywords": "Beast, Fear, Martial, Psychic",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Close burst 2 (beast)",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "7de3954b-fd05-4610-8abb-f3498fd6b49f",
+   "internalId": "ID_FMP_POWER_4403",
+   "name": "Harried Quarry",
+   "level": 7,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Beast": "If your companion is a bear, a lizard, a spider, or a snake, your attacks against the target deal extra damage equal to your Wisdom modifier until the end of your next turn.",
+    "Attack": "Strength vs. AC",
+    "Effect": "If the target is your quarry, it grants combat advantage to you and your allies until the end of your next turn.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "e63f4719-41fe-45c8-86d3-6e8d9ab0cd89",
+   "internalId": "ID_FMP_POWER_4381",
+   "name": "Hearten the Beast",
+   "level": 2,
+   "fields": {
+    " Beast": "If the target is a bear or a boar, it gains a bonus to the saving throw equal to your Wisdom modifier.",
+    "Effect": "The target makes a saving throw.",
+    "Target": "Your beast companion in burst",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Standard action",
+    "Attack Type": "Close burst 20",
+    "Power Usage": "At-Will"
+   }
+  },
+  {
+   "id": "4f00125e-b9b7-4c2d-886a-a654708b9282",
+   "internalId": "ID_FMP_POWER_4418",
+   "name": "Herd the Prey",
+   "level": 13,
+   "fields": {
+    "Hit": "1[B] + beast's Strength modifier damage, and your beast companion can shift 2 squares toward you and then pull the target 2 squares. The target grants combat advantage to you until the end of your next turn.",
+    " Beast": "If your companion is a lizard, a snake, a spider, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Beast's attack bonus vs. Fortitude",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee beast 1",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "699be5cd-1c77-49ee-9e69-57dfde35c51b",
+   "internalId": "ID_FMP_POWER_4434",
+   "name": "Hounding Beast",
+   "level": 17,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage, and the target provokes opportunity attacks from you if it shifts or attacks on its next turn.",
+    " Beast": "If your companion is a cat, a raptor, a spider, or a wolf, it can shift 1 square both before and after the attack.",
+    "Attack": "Strength vs. AC",
+    "Effect": "Before or after the attack, your beast companion can shift 1 square. If the beast shifts, the target grants combat advantage to you for other attacks until the end of your next turn.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "5bcdffb6-0ab2-4cf9-929d-786ce2b53de5",
+   "internalId": "ID_FMP_POWER_4463",
+   "name": "Huntmaster's Mauling",
+   "level": 29,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Hit": "5[B] + beast's Strength modifier damage.",
+    "Miss": "Half damage.",
+    " Miss": "Half damage.",
+    " Beast": "If your companion is a bear, a snake, or a wolf, the secondary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "Your beast companion makes a secondary attack against the target. If the primary attack bloodied the target, the beast gains combat advantage for the secondary attack.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Daily",
+    "Primary Attack": "Strength vs. AC",
+    " Secondary Attack": "Beast's attack bonus vs. AC"
+   }
+  },
+  {
+   "id": "8950224d-7fdb-4f29-b097-30ce69b58f74",
+   "internalId": "ID_FMP_POWER_4399",
+   "name": "Invigorate the Beast",
+   "level": 6,
+   "fields": {
+    " Beast": "If your companion is a boar or a lizard, it regains additional hit points equal to your Wisdom modifier.",
+    "Effect": "The target regains hit points as if it had spent a healing surge.",
+    "Target": "Your beast companion",
+    "Keywords": "Beast, Healing, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Minor Action",
+    "Attack Type": "Melee 1",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "58f4d132-9669-4ffd-abcc-c5eb07d5468d",
+   "internalId": "ID_FMP_POWER_4419",
+   "name": "Knockdown Pounce",
+   "level": 13,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage, and you push the target 1 square and knock it prone.",
+    " Beast": "If your companion is a bear, a boar, a cat, or a raptor, you instead push the target 2 squares.",
+    "Attack": "Strength vs. AC",
+    "Effect": "Before the attack, your beast companion can shift its speed.",
+    "Target": "One creature designated as your quarry",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "6375e68a-9975-4a94-bff2-257ef3b3c610",
+   "internalId": "ID_FMP_POWER_4393",
+   "name": "Lacerating Maul",
+   "level": 5,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    "Miss": "Half damage.",
+    "Beast": "If your companion is a bear, a boar, or a lizard, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Strength vs. AC",
+    "Effect": "If the target is your quarry and your beast companion is adjacent to it, the target takes ongoing 5 damage (save ends). Until the ongoing damage ends, the target grants combat advantage to the beast.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "8daa4b1b-a5d8-4ebc-9792-96e20f7bc4ad",
+   "internalId": "ID_FMP_POWER_4408",
+   "name": "Menacing Cry",
+   "level": 9,
+   "fields": {
+    "Hit": "1d8 + beast's Wisdom modifier psychic damage, and the target is immobilized (save ends).",
+    "Miss": "Half damage, and the target is not immobilized.",
+    " Beast": "If your companion is a bear, a cat, a raptor, or a wolf, the attack deals extra damage equal to your Wisdom modifier.",
+    "Attack": "Beast's attack bonus vs. Will",
+    "Target": "Each enemy in burst",
+    "Keywords": "Beast, Fear, Martial, Psychic",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Close burst 2 (beast)",
+    "Power Usage": "Daily"
+   }
+  },
+  {
+   "id": "03bd2ec3-5df6-43b4-a9d8-1b65f3aac283",
+   "internalId": "ID_FMP_POWER_4452",
+   "name": "Overwhelming Fury",
+   "level": 23,
+   "fields": {
+    "Hit": "1[W] + Strength modifier damage, and the target grants combat advantage to your beast companion until the end of your next turn.",
+    " Hit": "3[B] + beast's Strength modifier damage.",
+    " Beast": "If your companion is a boar, a lizard, or a snake, the secondary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "Your beast companion makes a secondary attack against the target.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Strength vs. AC",
+    " Secondary Attack": "Beast's attack bonus vs. AC"
+   }
+  },
+  {
+   "id": "f854b6f1-260f-4ded-86fd-d4d247ab2013",
+   "internalId": "ID_FMP_POWER_4383",
+   "name": "Pack Alertness",
+   "level": 2,
+   "fields": {
+    " Beast": "If your companion is a cat, a raptor, or a wolf, the targets gain a +2 bonus to the Perception checks.",
+    "Effect": "The targets each make a Perception check and share the better result. Also, if your beast companion becomes aware of a target, you do as well, and vice versa.",
+    "Targets": "You and your beast companion in burst",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Minor Action",
+    "Attack Type": "Close burst 10",
+    "Power Usage": "At-Will"
+   }
+  },
+  {
+   "id": "62f47743-8117-49dd-b9f3-9f785f8e2892",
+   "internalId": "ID_FMP_POWER_4428",
+   "name": "Pack Stealth",
+   "level": 16,
+   "fields": {
+    " Beast": "If your companion is a cat, a spider, or a snake, it can be within 5 squares of you when you use this power.",
+    "Effect": "The targets become hidden from any enemy that they have cover or concealment against.",
+    "Targets": "You and your beast companion in burst",
+    "Keywords": "Beast, Martial",
+    "Power Type": "Utility",
+    "Action Type": "Minor Action",
+    "Attack Type": "Close burst 2",
+    "Power Usage": "Encounter",
+    "Requirement": "You and your beast companion must have cover or concealment.",
+    "Prerequisite": "You must be trained in Stealth."
+   }
+  },
+  {
+   "id": "b4726c85-1a96-4532-a1aa-4cc829c7bb3d",
+   "internalId": "ID_FMP_POWER_4386",
+   "name": "Paired Predators",
+   "level": 3,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Beast": "If your companion is a boar, a lizard, or a wolf, the attacks deal extra damage equal to your Wisdom modifier.",
+    "Attack": "Strength vs. AC",
+    "Effect": "Your beast companion can make a melee basic attack against a target within its reach as a free action.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon",
+    "Power Usage": "Encounter"
+   }
+  },
+  {
+   "id": "c697d4ca-ff7d-42fd-9e24-5c272b5e3887",
+   "internalId": "ID_FMP_POWER_4454",
+   "name": "Primal Rampage",
+   "level": 25,
+   "fields": {
+    "Hit": "2[B] damage, and the target is knocked prone.",
+    " Hit": "3[W] + Strength modifier damage, and the target is dazed (save ends).",
+    " Miss": "Half damage.",
+    " Beast": "If your companion is a boar, a cat, a raptor, a lizard, or a spider, the primary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "Your beast companion can shift 1 square, and you make a secondary attack against the target.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Daily",
+    "Requirement": "You and your beast companion must charge and use this power in place of a melee basic attack.",
+    "Primary Attack": "Beast's attack bonus vs. AC",
+    " Secondary Attack": "Strength vs. AC"
+   }
+  },
+  {
+   "id": "59345372-16b3-496f-a6d8-091ee65dc699",
+   "internalId": "ID_FMP_POWER_11577",
+   "name": "Swooping Raptor",
+   "level": 17,
+   "fields": {
+    "Hit": "2[W] + Strength modifier damage.",
+    " Hit": "1[B] + beast's Strength modifier damage.",
+    " Beast": "If your beast companion is a bear, a raptor, or a wolf, the beast can charge in place of the secondary attack.",
+    "Effect": "Make a secondary attack against the target that is a melee beast 1.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Ranged weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Dexterity vs. AC",
+    " Secondary Attack": "Beast's attack bonus vs. AC"
+   }
+  },
+  {
+   "id": "e478ccd8-1e42-4c1b-94db-3e6a78944103",
+   "internalId": "ID_FMP_POWER_4373",
+   "name": "Synchronized Strike",
+   "level": 1,
+   "fields": {
+    "Hit": "1[B] + beast's Strength modifier damage.",
+    " Hit": "1[W] + Strength modifier damage.",
+    " Beast": "If your companion is a bear, a boar, a lizard, a raptor, or a snake, the secondary attack deals extra damage equal to your Wisdom modifier.",
+    "Effect": "You make a secondary attack against the target.",
+    "Target": "One creature",
+    "Keywords": "Beast, Martial, Weapon",
+    "Power Type": "Attack",
+    "Action Type": "Standard action",
+    "Attack Type": "Melee weapon (beast 1)",
+    "Power Usage": "Encounter",
+    "Primary Attack": "Beast's attack bonus vs. AC",
+    " Secondary Attack": "Strength vs. Reflex"
+   }
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+  "entries": {
+    "ID_FMP_CLASS_FEATURE_286": {
+      "row": {
+        "elementType": "Class Feature",
+        "fields": {
+          "Level": "30",
+          "Short Description": "Choose daily spell; use as encounter spell"
+        },
+        "internalId": "ID_FMP_CLASS_FEATURE_286",
+        "level": 30,
+        "name": "Archspell",
+        "prereqs": "21st-level wizard",
+        "rules": [
+          {
+            "attrs": {
+              "Category": "Daily Usage,arcane",
+              "existing": "true",
+              "number": "1",
+              "type": "Power"
+            },
+            "tag": "select"
+          },
+          {
+            "attrs": {
+              "Field": "Power Usage",
+              "value": "Encounter"
+            },
+            "tag": "modify"
+          }
+        ],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Level": "30",
+          "Short Description": "Choose daily spell; use as encounter spell"
+        },
+        "text": "Your comprehension of the ultimate arcane formula and of the spells that constitute it reaches a new threshold. Choose one daily spell that you know. You can now cast that spell as an encounter spell (rather than as a daily spell)."
+      },
+      "sha256": "2c0d14318f3692319fb2ac7ebebe6ddf54b46bb6cf094c12b113a4dce9a974be"
+    },
+    "ID_FMP_CLASS_FEATURE_525": {
+      "row": {
+        "elementType": "Class Feature",
+        "fields": {
+          "Level": "24",
+          "Short Description": "Once per day at death, live on in spirit form, with various benefits and restrictions"
+        },
+        "internalId": "ID_FMP_CLASS_FEATURE_525",
+        "level": 24,
+        "name": "Arcane Spirit",
+        "prereqs": "21st-level wizard",
+        "rules": [],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Level": "24",
+          "Short Description": "Once per day at death, live on in spirit form, with various benefits and restrictions"
+        },
+        "text": "Once per day, when you die, you can detach your spirit from your body. In arcane spirit form, you heal to maximum hit points and gain the insubstantial and phasing qualities. You can cast encounter spells and at-will spells while in arcane spirit form, but you can't cast daily spells, activate magic items, or perform rituals. If you die in arcane spirit form, you're dead.\r\tAt the end of the encounter, after a short rest, your arcane spirit rejoins your body, if your body is still present. Your current hit point total is unchanged, but you no longer experience the other benefits and drawbacks of being in arcane spirit form.\r\tIf your body is missing, you will need other magic to return to life, but can continue adventuring in arcane spirit form if you like."
+      },
+      "sha256": "ea7f89239781f7959854e4435a53f91afedf415942636921f70aed514adea7c1"
+    },
+    "ID_FMP_FEAT_1032": {
+      "row": {
+        "elementType": "Feat",
+        "fields": {
+          "Container": "Weapon Expertise",
+          "Short Description": "+1 to attacks with weapon group",
+          "Special": "You can take this feat more than once. Each time you select this feat, choose another weapon group.",
+          "Tier": "Heroic"
+        },
+        "internalId": "ID_FMP_FEAT_1032",
+        "level": null,
+        "name": "Weapon Expertise",
+        "prereqs": null,
+        "rules": [],
+        "sourceBook": "Player's Handbook 2",
+        "specifics": {
+          "Associated Power Info": "",
+          "Associated Powers": "",
+          "Container": "Weapon Expertise",
+          "Short Description": "+1 to attacks with weapon group",
+          "Special": "You can take this feat more than once. Each time you select this feat, choose another weapon group.",
+          "Tier": "Heroic",
+          "type": ""
+        },
+        "text": "Choose a weapon group. You gain a +1 feat bonus to attack rolls with any weapon power you use with a weapon from that group. The bonus increases to +2 at 15th level and +3 at 25th level."
+      },
+      "sha256": "e37db481d22717b60e1e775f13ee9c643b1673f2007e6ed26dcbd1f8a24810e5"
+    },
+    "ID_FMP_FEAT_3124": {
+      "row": {
+        "elementType": "Feat",
+        "fields": {
+          "Short Description": "+1/+2/+3 (by tier) to weapon attacks with bows; +1/+2/+3 (by tier) to damage against isolated creatures with bow weapon attacks",
+          "Tier": "Heroic"
+        },
+        "internalId": "ID_FMP_FEAT_3124",
+        "level": null,
+        "name": "Bow Expertise",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "Bow Expertise",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Bow Expertise",
+              "requires": "Paragon Tier",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Bow Expertise",
+              "requires": "Epic Tier",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "weapon,bow group:attack",
+              "type": "Feat",
+              "value": "+Bow Expertise"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "condition": "against a single creature that is not adjacent to any other creature",
+              "name": "weapon,bow group:damage",
+              "value": "+Bow Expertise"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": "Player Essentials: Heroes of the Fallen Lands",
+        "specifics": {
+          "Short Description": "+1/+2/+3 (by tier) to weapon attacks with bows; +1/+2/+3 (by tier) to damage against isolated creatures with bow weapon attacks",
+          "Tier": "Heroic"
+        },
+        "text": "+1 Bow Expertise; +1 Bow Expertise; +1 Bow Expertise; +Bow Expertise weapon,bow group:attack; +Bow Expertise weapon,bow group:damage (against a single creature that is not adjacent to any other creature)"
+      },
+      "sha256": "e5e02fc6fe7577b1b13fcfd96e5b115d88ac3fb3309ae67805c8c4a75650ce7c"
+    },
+    "ID_FMP_FEAT_3151": {
+      "row": {
+        "elementType": "Feat",
+        "fields": {
+          "Short Description": "+1/+2/+3 (by tier) to staff attacks; ranged and area implement attacks with staff don't provoke OAs; +1 to reach with staff weapon attacks",
+          "Tier": "Heroic"
+        },
+        "internalId": "ID_FMP_FEAT_3151",
+        "level": null,
+        "name": "Staff Expertise",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "staff implement,implement:attack",
+              "type": "Feat",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "staff implement,implement:attack",
+              "requires": "11 level",
+              "type": "Feat",
+              "value": "+2"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "staff implement,implement:attack",
+              "requires": "21 level",
+              "type": "Feat",
+              "value": "+3"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "weapon,staff group:attack",
+              "type": "Feat",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "weapon,staff group:attack",
+              "requires": "11 level",
+              "type": "Feat",
+              "value": "+2"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "weapon,staff group:attack",
+              "requires": "21 level",
+              "type": "Feat",
+              "value": "+3"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": "Player Essentials: Heroes of the Fallen Lands",
+        "specifics": {
+          "Short Description": "+1/+2/+3 (by tier) to staff attacks; ranged and area implement attacks with staff don't provoke OAs; +1 to reach with staff weapon attacks",
+          "Tier": "Heroic"
+        },
+        "text": "+1 staff implement,implement:attack; +2 staff implement,implement:attack; +3 staff implement,implement:attack; +1 weapon,staff group:attack; +2 weapon,staff group:attack; +3 weapon,staff group:attack"
+      },
+      "sha256": "d2b09e2bd38d3cd3449a78767257f4502880dd9b466f4bfa73d04664dfb550d5"
+    },
+    "ID_FMP_FEAT_734": {
+      "row": {
+        "elementType": "Feat",
+        "fields": {
+          "Container": "Implement Expertise",
+          "Short Description": "+1/+2/+3 (by tier) to attacks with chosen implement type.",
+          "Special": "You can take this feat more than once. Each time you take this feat, choose a different type of implement.",
+          "Tier": "Heroic"
+        },
+        "internalId": "ID_FMP_FEAT_734",
+        "level": null,
+        "name": "Implement Expertise",
+        "prereqs": null,
+        "rules": [],
+        "sourceBook": "Player's Handbook 2",
+        "specifics": {
+          "Associated Power Info": "",
+          "Associated Powers": "",
+          "Container": "Implement Expertise",
+          "Short Description": "+1/+2/+3 (by tier) to attacks with chosen implement type.",
+          "Special": "You can take this feat more than once. Each time you take this feat, choose a different type of implement.",
+          "Tier": "Heroic",
+          "type": ""
+        },
+        "text": "Choose a type of implement. You gain a +1 feat bonus to attack rolls with any implement power you use through that type of implement. The bonus increases to +2 at 11th level and +3 at 21st level."
+      },
+      "sha256": "6963baee3709a8ba0bcc16c6975e5ca035c5306ce4f929e1b986d64c0e75506d"
+    },
+    "ID_FMP_MAGIC_ITEM_1136": {
+      "row": {
+        "elementType": "Magic Item",
+        "fields": {
+          "Gold": "25000",
+          "Level": "25",
+          "Magic Item Type": "Potion",
+          "Power": "Power (Consumable): Minor Action. Drink the potion and spend a healing surge. Instead of the hit points you would normally regain, you regain 50 hit points and make a saving throw against each effect on you that a save can end.",
+          "Rarity": "Common"
+        },
+        "internalId": "ID_FMP_MAGIC_ITEM_1136",
+        "level": 25,
+        "name": "Potion of Recovery (epic tier)",
+        "prereqs": null,
+        "rules": [],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Armor": "",
+          "Critical": "",
+          "Gold": "25000",
+          "Granted Powers": "",
+          "Item Slot": "",
+          "Level": "25",
+          "Magic Item Type": "Potion",
+          "Power": "Power (Consumable): Minor Action. Drink the potion and spend a healing surge. Instead of the hit points you would normally regain, you regain 50 hit points and make a saving throw against each effect on you that a save can end.",
+          "Rarity": "Common",
+          "Requirement": "",
+          "Special": "",
+          "Tier": "",
+          "Weapon": "",
+          "_Item_Set_ID": "",
+          "_Rarity": ""
+        },
+        "text": ""
+      },
+      "sha256": "3e7d615805b1871c9dbc128cea44624ac60d7ef073608e052e05552c66a9d7f8"
+    },
+    "ID_FMP_MAGIC_ITEM_1137": {
+      "row": {
+        "elementType": "Magic Item",
+        "fields": {
+          "Gold": "125000",
+          "Level": "30",
+          "Magic Item Type": "Potion",
+          "Power": "Power (Consumable • Healing): Standard Action. If this potion is administered to a character who died since the end of your last turn, that character is restored to life at 50 hit points.\r\tIf consumed by a living creature, this potion instead functions as a potion of recovery.",
+          "Rarity": "Common"
+        },
+        "internalId": "ID_FMP_MAGIC_ITEM_1137",
+        "level": 30,
+        "name": "Potion of Life (epic tier)",
+        "prereqs": null,
+        "rules": [],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Armor": "",
+          "Critical": "",
+          "Gold": "125000",
+          "Granted Powers": "",
+          "Item Slot": "",
+          "Level": "30",
+          "Magic Item Type": "Potion",
+          "Power": "Power (Consumable • Healing): Standard Action. If this potion is administered to a character who died since the end of your last turn, that character is restored to life at 50 hit points.\r\tIf consumed by a living creature, this potion instead functions as a potion of recovery.",
+          "Rarity": "Common",
+          "Requirement": "",
+          "Special": "",
+          "Tier": "",
+          "Weapon": "",
+          "_Item_Set_ID": "",
+          "_Rarity": ""
+        },
+        "text": ""
+      },
+      "sha256": "6f73592ad210a372beecda11f6392e6bcb5864c8fd0fbf5e9dce5d681f181e58"
+    },
+    "ID_FMP_MAGIC_ITEM_1192": {
+      "row": {
+        "elementType": "Magic Item",
+        "fields": {
+          "Gold": "525000",
+          "Item Slot": "Ring",
+          "Level": "24",
+          "Magic Item Type": "Ring",
+          "Power": "Power (Daily • Healing): Minor Action. Regain one healing surge you've already used today.\r\tIf you've reached at least one milestone today, you also gain regeneration 10 until the end of the encounter or until you spend a healing surge.",
+          "Property": "Gain a +3 item bonus to your healing surge value.",
+          "Rarity": "Rare"
+        },
+        "internalId": "ID_FMP_MAGIC_ITEM_1192",
+        "level": 24,
+        "name": "Ring of Regeneration (epic tier)",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "Ring of Regeneration (epic tier)",
+              "value": "+3"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Healing Surge Value",
+              "type": "item",
+              "value": "+Ring of Regeneration (epic tier)"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Armor": "",
+          "Critical": "",
+          "Gold": "525000",
+          "Granted Powers": "",
+          "Item Slot": "Ring",
+          "Level": "24",
+          "Magic Item Type": "Ring",
+          "Power": "Power (Daily • Healing): Minor Action. Regain one healing surge you've already used today.\r\tIf you've reached at least one milestone today, you also gain regeneration 10 until the end of the encounter or until you spend a healing surge.",
+          "Property": "Gain a +3 item bonus to your healing surge value.",
+          "Rarity": "Rare",
+          "Requirement": "",
+          "Special": "",
+          "Tier": "",
+          "Weapon": "",
+          "_Item_Set_ID": "",
+          "_Rarity": ""
+        },
+        "text": "+3 Ring of Regeneration (epic tier); +Ring of Regeneration (epic tier) Healing Surge Value"
+      },
+      "sha256": "69678577c3443c4dee6473c9d224ec0ba808ba83bb4a152c07e7b82151c77439"
+    },
+    "ID_FMP_MAGIC_ITEM_1903": {
+      "row": {
+        "elementType": "Magic Item",
+        "fields": {
+          "Armor": "Chain, Scale, Plate",
+          "Enhancement": "+6 AC",
+          "Gold": "2125000",
+          "Level": "28",
+          "Magic Item Type": "Armor",
+          "Power": "Power (Daily): Minor Action. Change the type of resist this armor grants to resist fire, resist lightning, or resist thunder until the end of the encounter.",
+          "Property": "Resist 15 radiant.",
+          "Rarity": "Uncommon"
+        },
+        "internalId": "ID_FMP_MAGIC_ITEM_1903",
+        "level": 28,
+        "name": "Whiteflame Armor +6",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "resist:radiant",
+              "type": "resist",
+              "value": "+15"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Armor Class",
+              "type": "Enhancement",
+              "value": "+6"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Armor Enhancement Bonus",
+              "value": "+6"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": "Adventurer's Vault",
+        "specifics": {
+          "Armor": "Chain, Scale, Plate",
+          "Critical": "",
+          "Enhancement": "+6 AC",
+          "Gold": "2125000",
+          "Granted Powers": "",
+          "Item Slot": "",
+          "Level": "28",
+          "Magic Item Type": "Armor",
+          "Power": "Power (Daily): Minor Action. Change the type of resist this armor grants to resist fire, resist lightning, or resist thunder until the end of the encounter.",
+          "Property": "Resist 15 radiant.",
+          "Rarity": "Uncommon",
+          "Requirement": "",
+          "Special": "",
+          "Tier": "",
+          "Weapon": "",
+          "_Item_Set_ID": "",
+          "_Rarity": ""
+        },
+        "text": "+15 resist:radiant; +6 Armor Class; +6 Armor Enhancement Bonus"
+      },
+      "sha256": "58d447b707c7ad08c96525ed8a3969671d42f2b1ca7abaa1bddc9386dcc91b28"
+    },
+    "ID_FMP_MAGIC_ITEM_786": {
+      "row": {
+        "elementType": "Magic Item",
+        "fields": {
+          "Critical": "+6d12 damage",
+          "Enhancement": "+6 attack rolls and damage rolls",
+          "Gold": "1625000",
+          "Level": "27",
+          "Magic Item Type": "Weapon",
+          "Rarity": "Uncommon",
+          "Weapon": "Any"
+        },
+        "internalId": "ID_FMP_MAGIC_ITEM_786",
+        "level": 27,
+        "name": "Vicious Weapon +6",
+        "prereqs": null,
+        "rules": [],
+        "sourceBook": "Player's Handbook",
+        "specifics": {
+          "Armor": "",
+          "Critical": "+6d12 damage",
+          "Enhancement": "+6 attack rolls and damage rolls",
+          "Gold": "1625000",
+          "Granted Powers": "",
+          "Item Slot": "",
+          "Level": "27",
+          "Magic Item Type": "Weapon",
+          "Power": "",
+          "Rarity": "Uncommon",
+          "Requirement": "",
+          "Special": "",
+          "Tier": "",
+          "Weapon": "Any",
+          "_Item_Set_ID": "",
+          "_Rarity": ""
+        },
+        "text": ""
+      },
+      "sha256": "00bed24e1424721686b1b8ce3c68a7912d91fa824f4a953973dddccb611a23b4"
+    },
+    "ID_INTERNAL_LEVEL_22": {
+      "row": {
+        "elementType": "Level",
+        "fields": {},
+        "internalId": "ID_INTERNAL_LEVEL_22",
+        "level": null,
+        "name": "22",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "Hit Points",
+              "value": "+_PER-LEVEL-HPS"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Level",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "HALF-LEVEL",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "number": "1",
+              "requires": "!Nonstandard Feats",
+              "type": "Feat"
+            },
+            "tag": "select"
+          },
+          {
+            "attrs": {
+              "Category": "$$CLASS,utility,22",
+              "name": "Power Utility 22",
+              "number": "1",
+              "requires": "!No Level 22 Utility Power",
+              "type": "Power"
+            },
+            "tag": "select"
+          },
+          {
+            "attrs": {
+              "optional": "true",
+              "retrain": "true"
+            },
+            "tag": "replace"
+          },
+          {
+            "attrs": {
+              "name": "XP Needed",
+              "value": "+45000"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": null,
+        "specifics": {
+          "XP Needed": "45000"
+        },
+        "text": ""
+      },
+      "sha256": "14042eec988ffb79def9a14c35c5e3164d4dcf118bb579420cb04b1025562580"
+    },
+    "ID_INTERNAL_LEVEL_26": {
+      "row": {
+        "elementType": "Level",
+        "fields": {},
+        "internalId": "ID_INTERNAL_LEVEL_26",
+        "level": null,
+        "name": "26",
+        "prereqs": null,
+        "rules": [
+          {
+            "attrs": {
+              "name": "Hit Points",
+              "value": "+_PER-LEVEL-HPS"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "Level",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "name": "HALF-LEVEL",
+              "value": "+1"
+            },
+            "tag": "statadd"
+          },
+          {
+            "attrs": {
+              "number": "1",
+              "requires": "!Nonstandard Feats",
+              "type": "Feat"
+            },
+            "tag": "select"
+          },
+          {
+            "attrs": {
+              "Category": "$$CLASS,utility,26",
+              "name": "Power Utility 26",
+              "number": "1",
+              "requires": "!No Level 26 Utility Power",
+              "type": "Power"
+            },
+            "tag": "select"
+          },
+          {
+            "attrs": {
+              "optional": "true",
+              "retrain": "true"
+            },
+            "tag": "replace"
+          },
+          {
+            "attrs": {
+              "name": "XP Needed",
+              "value": "+100000"
+            },
+            "tag": "statadd"
+          }
+        ],
+        "sourceBook": null,
+        "specifics": {
+          "XP Needed": "100000"
+        },
+        "text": ""
+      },
+      "sha256": "0b61778ce67f6a4caf3e4c33f46a785fbbe21fbabb05016b4ac86273fa40b39e"
+    }
+  },
+  "note": "Retained compendium rows behind the pass69 epic-delve gap tests; content hashes are asserted by the tests. ID_INTERNAL_LEVEL_26 is re-cut from the local snapshot after scripts/repair-level26-utility.sql was applied to it (pass69 GAP-4); every other row is as retained.",
+  "snapshot": "local-data/production-20260908/snapshot"
+}

@@ -1,0 +1,42 @@
+name: announce
+
+# Post the newest changelog entry to Discord #update-log whenever the app
+# version bumps on main (version lives in vite.config.ts and every release
+# bump touches it exactly once).
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to announce (blank = newest)"
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - 'packages/client/vite.config.ts'
+
+# Reads the repository; the only thing it can reach beyond that is the one webhook below.
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    name: discord update-log
+    # Site-only. Runs where the repository variable SITE_AUTOMATIONS is "on" (Settings > Secrets and variables >
+    # Actions > Variables) and the DISCORD_UPDATE_WEBHOOK secret is set. A fork inherits neither, so this job is
+    # skipped there; to announce your own releases, set both in your own repository, and the variable SITE_ORIGIN
+    # (the site the post links to).
+    if: vars.SITE_AUTOMATIONS == 'on'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22.x'
+      # No npm ci — the script is dependency-free (node stdlib + fetch).
+      # The typed version reaches the script through the environment, never as part of the command line.
+      - run: node scripts/announce-release.mjs ${VERSION:+--version "$VERSION"}
+        shell: bash
+        env:
+          VERSION: ${{ inputs.version }}
+          DISCORD_UPDATE_WEBHOOK: ${{ secrets.DISCORD_UPDATE_WEBHOOK }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}

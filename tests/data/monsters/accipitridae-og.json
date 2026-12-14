@@ -1,0 +1,43 @@
+{
+ "id": "cdb76dd9-a013-4142-af11-e28b4f764017",
+ "internalId": "sheepy_monster_monster2002",
+ "category": "monster",
+ "name": "Accipitridae",
+ "level": 5,
+ "tier": "heroic",
+ "combatRole": null,
+ "groupRole": null,
+ "sourceBook": "Open Grave",
+ "keywords": [
+  "undead"
+ ],
+ "actionType": null,
+ "powerUsage": null,
+ "powerType": null,
+ "attackType": null,
+ "className": null,
+ "displayText": null,
+ "magicItemType": null,
+ "rarity": null,
+ "itemSlot": null,
+ "goldCost": null,
+ "shortDescription": null,
+ "printPrereqs": null,
+ "flavor": null,
+ "isHomebrew": false,
+ "homebrewSource": null,
+ "attackTypeDetail": null,
+ "prereqs": null,
+ "fields": {
+  "ID": "monster2002",
+  "Name": "Accipitridae",
+  "Size": "Medium",
+  "Level": "5",
+  "GroupRole": "Standard",
+  "CombatRole": "Skirmisher",
+  "SourceBook": "Open Grave",
+  "CreatureType": "Beast, Natural, Undead"
+ },
+ "description": "<h1 class=monster>Accipitridae<br><span class=type>Medium natural beast (undead)</span><br><span class=level>Level 5 Skirmisher<span class=xp> XP 200</span></span> </h1> <p class=flavor><b>Initiative</b> +7        <b>Senses</b> Perception +2; Darkvision<br><b>HP</b> 63; <b>Bloodied</b> 31<br><b>AC</b> 19; <b>Fortitude</b> 16, <b>Reflex</b> 17, <b>Will</b> 14<br><b>Immune</b> disease, poison<br><b>Speed</b> fly 7 (hover)</p><p class='flavor alt'>(⚔) <b>Rake</b> (standard, at-will) ✦ <b>Necrotic</b></p><p class=flavorIndent>1d6+2 necrotic damage, and the target is blinded until the end of the accipitridae's next turn.</p><p class='flavor alt'>⚔ <b>Bite</b> (minor 1/round, at-will) ✦ <b>Necrotic</b></p><p class=flavorIndent>Targets a bloodied enemy; +8 vs Reflex; 1d8+4 necrotic damage, and ongoing 5 necrotic damage (save ends).</p><p class='flavor alt'>ᗕ <b>Screeching Retreat</b> (minor, recharge ⚅</p><p class=flavorIndent>Close burst 5; +6 vs Fortitude; 2d6+5 thunder damage, and the target is dazed (save ends). Hit or Miss: The accipitridae shifts up to 3 squares.</p><p class='flavor alt'><b>Alignment</b> Evil       <b> Languages</b> -<br><b>Str</b> 14 (+4)      <b>Dex</b> 16 (+5)      <b>Wis</b> 11 (+2)<br><b>Con</b> 15 (+4)      <b>Int</b> 3 (-2)      <b>Cha</b> 3 (-2)</p><br><p class=publishedIn>Published in Open Grave, page(s) 184.</p>",
+ "rulesText": null
+}

@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "race": "Human",
+    "class": "Monk",
+    "hybridClassName": null,
+    "level": 1
+  },
+  "abilities": {
+    "Str": 10,
+    "Con": 10,
+    "Dex": 10,
+    "Int": 10,
+    "Wis": 10,
+    "Cha": 10
+  },
+  "vitals": {
+    "hpBase": 12,
+    "hpPerLevel": 5,
+    "surges": 7,
+    "speed": 6
+  },
+  "defenses": {
+    "ac": 12,
+    "fortitude": 12,
+    "reflex": 12,
+    "will": 12
+  },
+  "pendingSelectionCount": 21,
+  "pendingSelections": [
+    {
+      "type": "Alignment",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background",
+      "category": null,
+      "count": 5,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION1"
+    },
+    {
+      "type": "Background Choice",
+      "category": "Background Benefit",
+      "count": 1,
+      "source": "ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT"
+    },
+    {
+      "type": "Build",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_CLASS_362"
+    },
+    {
+      "type": "Class",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Class Feature",
+      "category": "ID_FMP_CLASS_FEATURE_1543",
+      "count": 1,
+      "source": "ID_FMP_CLASS_FEATURE_1543"
+    },
+    {
+      "type": "Deity",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_29"
+    },
+    {
+      "type": "Feat",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Gender",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_DETAILSRULES"
+    },
+    {
+      "type": "Language",
+      "category": "Starting",
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,at-will,1",
+      "count": 2,
+      "source": "ID_FMP_CLASS_362"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,daily,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Power",
+      "category": "$$CLASS,encounter,1",
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL_1"
+    },
+    {
+      "type": "Race Ability Bonus",
+      "category": null,
+      "count": 1,
+      "source": "ID_FMP_RACE_7"
+    },
+    {
+      "type": "Racial Trait",
+      "category": "Human Power Selection",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_2966"
+    },
+    {
+      "type": "Skill Training",
+      "category": "ID_FMP_CLASS_362",
+      "count": 4,
+      "source": "ID_FMP_CLASS_362"
+    },
+    {
+      "type": "Skill Training",
+      "category": "$$CLASS",
+      "count": 1,
+      "source": "ID_FMP_RACIAL_TRAIT_34"
+    },
+    {
+      "type": "Theme",
+      "category": null,
+      "count": 1,
+      "source": "ID_INTERNAL_LEVEL1RULES_EXPANSION2"
+    }
+  ],
+  "powerSlots": [
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Monk",
+      "filters": []
+    },
+    {
+      "usage": "At-Will",
+      "slotLevel": 1,
+      "source": "Monk",
+      "filters": []
+    },
+    {
+      "usage": "Daily",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    },
+    {
+      "usage": "Encounter",
+      "slotLevel": 1,
+      "source": "1",
+      "filters": []
+    }
+  ],
+  "powerReplacements": [],
+  "grantedIdsCount": 66,
+  "grantedNames": [
+    "1",
+    "Acrobatics",
+    "Arcana",
+    "Armor Proficiency (Cloth)",
+    "Athletics",
+    "Background Benefit",
+    "Bluff",
+    "Bonus Feat",
+    "Bonus Skill",
+    "Bull Rush Attack",
+    "Common",
+    "DetailsRules",
+    "Diplomacy",
+    "Dungeoneering",
+    "Endurance",
+    "Expansion1",
+    "Expansion2",
+    "Expansion3",
+    "Expansion4",
+    "Expansion5",
+    "Grab Attack",
+    "Heal",
+    "Heroic",
+    "History",
+    "Human",
+    "Human Defense Bonuses",
+    "Human Power Selection",
+    "Implement Proficiency (Club)",
+    "Implement Proficiency (Dagger)",
+    "Implement Proficiency (Ki Focuses)",
+    "Implement Proficiency (Monk Unarmed Strike)",
+    "Implement Proficiency (Proficient Weapons)",
+    "Implement Proficiency (Shuriken)",
+    "Implement Proficiency (Sling)",
+    "Implement Proficiency (Spear)",
+    "Implement Proficiency (Staff)",
+    "Insight",
+    "Intimidate",
+    "Ki Focus User",
+    "Level1Rules",
+    "Medium",
+    "Melee Basic Attack",
+    "Monastic Tradition",
+    "Monk",
+    "Monk Implements",
+    "Nature",
+    "Normal",
+    "Opportunity Attack",
+    "Perception",
+    "Psionic",
+    "Ranged Basic Attack",
+    "Religion",
+    "Second Wind",
+    "SkillRules",
+    "Stealth",
+    "Streetwise",
+    "Striker",
+    "Thievery",
+    "Unarmed Combatant",
+    "Unarmored Defense",
+    "Weapon Proficiency (Club)",
+    "Weapon Proficiency (Dagger)",
+    "Weapon Proficiency (Monk Unarmed Strike)",
+    "Weapon Proficiency (Quarterstaff)",
+    "Weapon Proficiency (Shuriken)",
+    "Weapon Proficiency (Sling)",
+    "Weapon Proficiency (Spear)"
+  ]
+}

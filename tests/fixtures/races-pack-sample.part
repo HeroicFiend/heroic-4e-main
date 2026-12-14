@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<D20Rules game-system="D&amp;D4E">
+
+  <!-- A made-up races pack, shaped like a user's, written the way a CBLoader author writes one:
+       a race with an ability select and separate RacialTrait elements, a
+       racial utility power those traits grant, feats whose <Prereqs> name the
+       race, and a feat that adds a line to one of the race's powers. -->
+
+  <RulesElement name="Upland Quillfolk" type="Race" internal-id="ID_SAMPLE_RACE_1" source="Sample Races">
+    <specific name="Average Height">5' 4&quot; - 6' 4&quot;</specific>
+    <specific name="Average Weight">140 - 210 lb.</specific>
+    <specific name="Ability Scores">+2 Strength, +2 Intelligence or Wisdom</specific>
+    <specific name="Size">Medium</specific>
+    <specific name="Speed">6 squares</specific>
+    <specific name="Vision">Low-light</specific>
+    <specific name="Languages">Common, Draconic</specific>
+    <specific name="Skill Bonuses">+2 Diplomacy, +2 Religion</specific>
+    <flavor>Patient hill folk with a crest of soft quills.</flavor>
+    Quillfolk are tall, unhurried hill dwellers who wear their quills like a cloak.
+    <rules>
+      <statadd name="Strength" value="2" />
+      <select type="Race Ability Bonus" number="1" Category="Intelligence|Wisdom" />
+      <statadd name="Diplomacy Misc" value="2" />
+      <statadd name="Religion Misc" value="2" />
+      <statadd name="Speed" value="6" />
+      <grant name="ID_SAMPLE_TRAIT_1" type="Racial Trait" />
+      <grant name="ID_SAMPLE_TRAIT_2" type="Racial Trait" />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Quill Mending" type="Racial Trait" internal-id="ID_SAMPLE_TRAIT_1" source="Sample Races">
+    <specific name="Short Description">A brush of your quills helps an ally recover.</specific>
+    You have the Quill Mending power.
+    <rules>
+      <grant name="ID_SAMPLE_POWER_1" type="Racial Power" />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Quillfolk Poise" type="Racial Trait" internal-id="ID_SAMPLE_TRAIT_2" source="Sample Races">
+    <specific name="Short Description">A +1 bonus to saves against fear.</specific>
+    <rules>
+      <statadd name="Saving Throws" value="1" type="Racial" />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Quill Mending" type="Power" internal-id="ID_SAMPLE_POWER_1" source="Sample Races">
+    <specific name="Power Usage">Encounter</specific>
+    <specific name="Power Type">Utility</specific>
+    <specific name="Action Type">Minor Action</specific>
+    <specific name="Attack Type">Ranged 5</specific>
+    <specific name="Keywords">Healing, Radiant</specific>
+    <specific name="Target">One ally</specific>
+    <specific name="Effect">The target can spend a healing surge.</specific>
+    <specific name="Level">1</specific>
+    <specific name="Display">Quillfolk Racial Utility</specific>
+    <flavor>A soft quill eases the hurt.</flavor>
+    <rules>
+      <grant name="ID_SAMPLE_POWER_1" type="Power" />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Mending Stride" type="Feat" internal-id="ID_SAMPLE_FEAT_1" source="Sample Races">
+    <specific name="Short Description">Your Quill Mending also lets the target shift.</specific>
+    <Prereqs>ID_SAMPLE_RACE_1</Prereqs>
+    <print-prereqs>Upland Quillfolk</print-prereqs>
+    <rules>
+      <modify type="Power" name="ID_SAMPLE_POWER_1" Field="Added Text"
+              value="The target can also shift 1 square as a free action." />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Quillfolk Toughness" type="Feat" internal-id="ID_SAMPLE_FEAT_2" source="Sample Races">
+    <specific name="Short Description">+3 hit points.</specific>
+    <Prereqs>ID_SAMPLE_RACE_1</Prereqs>
+    <print-prereqs>Upland Quillfolk, Con 13</print-prereqs>
+    <rules>
+      <statadd name="Hit Points" value="3" />
+    </rules>
+  </RulesElement>
+
+  <RulesElement name="Upland Endurance" type="Feat" internal-id="ID_SAMPLE_FEAT_3" source="Sample Races">
+    <specific name="Short Description">Paragon-tier Quillfolk hardiness.</specific>
+    <print-prereqs>Upland Quillfolk; 11th level; Trained in Endurance</print-prereqs>
+    <rules>
+      <statadd name="Endurance Misc" value="2" type="Feat" />
+    </rules>
+  </RulesElement>
+
+</D20Rules>

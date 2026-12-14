@@ -1,0 +1,97 @@
+{
+ "entries": [
+  {
+   "internalId": "ID_FMP_CLASS_FEATURE_1829",
+   "name": "Fighter Armor Proficiency",
+   "elementType": "Class Feature",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(SCALE)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(LIGHT)",
+      "type": "Proficiency"
+     }
+    },
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(HEAVY)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(CHAINMAIL)",
+   "name": "Armor Proficiency (Chainmail)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(HIDE)",
+   "name": "Armor Proficiency (Hide)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(LEATHER)",
+   "name": "Armor Proficiency (Leather)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_ARMOR_PROFICIENCY_(SCALE)",
+   "name": "Armor Proficiency (Scale)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(HEAVY)",
+   "name": "Shield Proficiency (Heavy)",
+   "elementType": "Proficiency",
+   "rules": []
+  },
+  {
+   "internalId": "ID_INTERNAL_PROFICIENCY_SHIELD_PROFICIENCY_(LIGHT)",
+   "name": "Shield Proficiency (Light)",
+   "elementType": "Proficiency",
+   "rules": [
+    {
+     "tag": "grant",
+     "attrs": {
+      "name": "Shield Proficiency (Spiked)",
+      "type": "Proficiency"
+     }
+    }
+   ]
+  }
+ ]
+}

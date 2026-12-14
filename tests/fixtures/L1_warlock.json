@@ -1,0 +1,9 @@
+{
+  "description": "Level 1 Human Warlock — Eldritch Blast/Pact choice + Warlock's Curse + Shadow Walk grants; pact pending selection must surface.",
+  "level": 1,
+  "raceId": "ID_FMP_RACE_7",
+  "classId": "ID_FMP_CLASS_7",
+  "choiceBundleIds": [],
+  "featIds": [],
+  "abilities": {}
+}

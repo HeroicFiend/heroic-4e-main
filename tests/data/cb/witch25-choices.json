@@ -1,0 +1,245 @@
+{
+ "level": 25,
+ "className": "Witch",
+ "raceName": "Human",
+ "classInternalId": "ID_FMP_CLASS_908",
+ "raceInternalId": "ID_FMP_RACE_7",
+ "paragonPathInternalId": "ID_FMP_PARAGON_PATH_351",
+ "epicDestinyInternalId": "ID_FMP_EPIC_DESTINY_336",
+ "themeName": "",
+ "backgroundName": "",
+ "resolvedChoices": {
+  "Ability Increase (Level 18):ID_INTERNAL_LEVEL_18:0": {
+   "v": "Int",
+   "name": null
+  },
+  "Race Ability Bonus:ID_FMP_RACE_7": {
+   "v": "Int",
+   "name": null
+  },
+  "Ability Increase (Level 24):ID_INTERNAL_LEVEL_24:0": {
+   "v": "Int",
+   "name": null
+  },
+  "Ability Increase (Level 4):ID_INTERNAL_LEVEL_4:1": {
+   "v": "Con",
+   "name": null
+  },
+  "Background Choice:ID_INTERNAL_INTERNAL_BACKGROUND_BENEFIT": {
+   "v": "ID_INTERNAL_BACKGROUND_CHOICE_+2_TO_ACROBATICS",
+   "name": "+2 to Acrobatics"
+  },
+  "Ability Increase (Level 4):ID_INTERNAL_LEVEL_4:0": {
+   "v": "Int",
+   "name": null
+  },
+  "Ability Increase (Level 8):ID_INTERNAL_LEVEL_8:0": {
+   "v": "Int",
+   "name": null
+  },
+  "Ability Increase (Level 14):ID_INTERNAL_LEVEL_14:0": {
+   "v": "Int",
+   "name": null
+  },
+  "Class Feature:ID_FMP_CLASS_FEATURE_4148": {
+   "v": "ID_FMP_CLASS_FEATURE_4149",
+   "name": "Dark Moon Coven"
+  },
+  "Ability Increase (Level 24):ID_INTERNAL_LEVEL_24:1": {
+   "v": "Con",
+   "name": null
+  },
+  "Ability Increase (Level 14):ID_INTERNAL_LEVEL_14:1": {
+   "v": "Con",
+   "name": null
+  },
+  "Ability Increase (Level 8):ID_INTERNAL_LEVEL_8:1": {
+   "v": "Con",
+   "name": null
+  },
+  "Ability Increase (Level 18):ID_INTERNAL_LEVEL_18:1": {
+   "v": "Con",
+   "name": null
+  },
+  "Racial Trait:ID_FMP_RACIAL_TRAIT_2966": {
+   "v": "ID_FMP_RACIAL_TRAIT_356",
+   "name": "Bonus At-Will Power"
+  }
+ },
+ "activePowerSelectionKeys": [
+  [
+   "Encounter:0",
+   "Arcane Arrows"
+  ],
+  [
+   "Encounter:1",
+   "Charm of False Glory"
+  ],
+  [
+   "Encounter:2",
+   "Acid Storm"
+  ],
+  [
+   "At-Will:0",
+   "Arc Lightning"
+  ],
+  [
+   "At-Will:1",
+   "Beast Switch"
+  ],
+  [
+   "At-Will:2",
+   "Beguiling Strands"
+  ],
+  [
+   "Utility:0",
+   "Arcane Insight"
+  ],
+  [
+   "Utility:1",
+   "Able Companion"
+  ],
+  [
+   "Utility:2",
+   "Arcane Gate"
+  ],
+  [
+   "Utility:3",
+   "Alter Self"
+  ],
+  [
+   "Utility:4",
+   "Acererak's Apotheosis"
+  ],
+  [
+   "Daily:0",
+   "Ball Lightning"
+  ],
+  [
+   "Daily:1",
+   "Acid Wave"
+  ],
+  [
+   "Daily:2",
+   "Bewitching Gaze"
+  ]
+ ],
+ "selectedFeats": [
+  [
+   "Aberrant Mark of Contagion",
+   "ID_FMP_FEAT_1367"
+  ],
+  [
+   "Aberrant Mark of Madness",
+   "ID_FMP_FEAT_1368"
+  ],
+  [
+   "Aberrant Mark of Terror",
+   "ID_FMP_FEAT_1369"
+  ],
+  [
+   "Aberrant Sight",
+   "ID_FMP_FEAT_3406"
+  ],
+  [
+   "Academy Prodigy",
+   "ID_FMP_FEAT_3438"
+  ],
+  [
+   "Accidental Tells",
+   "ID_FMP_FEAT_2577"
+  ],
+  [
+   "Accurate Magic Weapon",
+   "ID_FMP_FEAT_1370"
+  ],
+  [
+   "Accursed Challenge",
+   "ID_FMP_FEAT_2749"
+  ],
+  [
+   "Accursed Coordination",
+   "ID_FMP_FEAT_1112"
+  ],
+  [
+   "Accursed Isolation",
+   "ID_FMP_FEAT_3002"
+  ],
+  [
+   "Accursed Revelation",
+   "ID_FMP_FEAT_3407"
+  ],
+  [
+   "Acid Splash",
+   "ID_FMP_FEAT_1998"
+  ],
+  [
+   "Acid Wash",
+   "ID_FMP_FEAT_3488"
+  ],
+  [
+   "Acolyte of Divine Secrets",
+   "ID_FMP_FEAT_667"
+  ],
+  [
+   "Acolyte of the Veil",
+   "ID_FMP_FEAT_2241"
+  ],
+  [
+   "Acolyte Power",
+   "ID_FMP_FEAT_340"
+  ]
+ ],
+ "grantedIdsSample": [
+  "ID_FMP_RACIAL_TRAIT_29",
+  "ID_FMP_RACIAL_TRAIT_34",
+  "ID_FMP_RACIAL_TRAIT_646",
+  "ID_FMP_RACIAL_TRAIT_2966",
+  "ID_FMP_CLASS_FEATURE_4151",
+  "ID_FMP_CLASS_FEATURE_4148",
+  "ID_FMP_CLASS_FEATURE_4147",
+  "ID_FMP_CLASS_FEATURE_4145",
+  "ID_FMP_CLASS_FEATURE_WITCH-13",
+  "ID_FMP_RACIAL_TRAIT_356",
+  "ID_FMP_CLASS_FEATURE_1519",
+  "ID_FMP_CLASS_FEATURE_1520",
+  "ID_FMP_CLASS_FEATURE_1521",
+  "ID_FMP_CLASS_FEATURE_1456",
+  "ID_FMP_CLASS_FEATURE_1454",
+  "ID_FMP_CLASS_FEATURE_1455",
+  "ID_FMP_CLASS_FEATURE_1457",
+  "ID_FMP_CLASS_FEATURE_1458"
+ ],
+ "skillSelections": [
+  {
+   "selectionType": "Skill Training",
+   "count": 1,
+   "category": "$$CLASS",
+   "optional": false,
+   "sourceEntryId": "ID_FMP_RACIAL_TRAIT_34",
+   "sourceEntryName": "Bonus Skill"
+  },
+  {
+   "selectionType": "Skill Training",
+   "count": 3,
+   "category": "ID_FMP_CLASS_9",
+   "optional": false,
+   "sourceEntryId": "ID_FMP_CLASS_908",
+   "sourceEntryName": "Witch"
+  },
+  {
+   "selectionType": "Skill Training",
+   "count": 1,
+   "category": "ID_FMP_SKILL_1|ID_FMP_SKILL_20",
+   "optional": false,
+   "sourceEntryId": "ID_FMP_FEAT_2241",
+   "sourceEntryName": "Acolyte of the Veil"
+  }
+ ],
+ "trainedSkillNames": [
+  "Arcana",
+  "Nature",
+  "Insight",
+  "Bluff"
+ ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /sheet
+Disallow: /characters
+Disallow: /my-content
+
+Sitemap: %VITE_SITE_ORIGIN%/sitemap.xml
