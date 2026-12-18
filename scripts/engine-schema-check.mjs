@@ -36,14 +36,13 @@ const FILES = [
   'packages/shared/src/combat/modifiers.ts',
   'packages/shared/src/combat/companions.ts',
   'packages/shared/src/combat/durations.ts',
-  'packages/shared/src/combat/dice.ts',
   // 0.8.359: what the engine asks of a card at run time (basicKindOf: is it a basic attack to a rule that names one).
   'packages/shared/src/combat/keywordRules.ts',
 ];
 
 function listFiles(rel) {
   const abs = join(ROOT, rel);
-  if (!existsSync(abs)) return [];
+  if (!existsSync(abs)) throw new Error(`listed engine source missing: ${rel}`);
   if (statSync(abs).isFile()) return [abs];
   return readdirSync(abs).filter(f => f.endsWith('.ts')).sort().map(f => join(abs, f));
 }
@@ -84,7 +83,13 @@ function writePin(schema, fp) {
 
 const argv = process.argv.slice(2);
 const schema = currentSchema();
-const fp = fingerprint();
+let fp;
+try {
+  fp = fingerprint();
+} catch (error) {
+  console.error(`[engine-schema] FAIL — ${error.message}`);
+  process.exit(1);
+}
 const pin = readPin();
 
 if (argv.includes('--selftest')) {
