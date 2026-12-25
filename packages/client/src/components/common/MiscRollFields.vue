@@ -49,7 +49,7 @@ const fields = computed<Array<'attack' | 'damage'>>(() => (props.noDamage ? ['at
           @click="step(which, -1)"
         >−</button>
         <input
-          class="mrf-input" type="number" inputmode="numeric" step="1" :min="-MISC_LIMIT" :max="MISC_LIMIT"
+          class="mrf-input ns-off" type="number" inputmode="numeric" step="1" :min="-MISC_LIMIT" :max="MISC_LIMIT"
           :value="which === 'attack' ? attack : damage"
           :disabled="disabled"
           :aria-label="`${which === 'attack' ? 'Attack' : 'Damage'} misc modifier for the next roll`"

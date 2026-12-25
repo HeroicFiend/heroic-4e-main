@@ -42,7 +42,7 @@ function clearAll(): void { emit('save', { ac: 0, fort: 0, ref: 0, will: 0 }); }
           <span class="mdd-label">{{ LABEL[k] }}</span>
           <button type="button" class="mdd-btn" :disabled="busy || draft[k] <= -MISC_LIMIT" :aria-label="`${LABEL[k]} minus 1`" @click="step(k, -1)">−</button>
           <input
-            class="mdd-input" type="number" inputmode="numeric" step="1" :min="-MISC_LIMIT" :max="MISC_LIMIT"
+            class="mdd-input ns-off" type="number" inputmode="numeric" step="1" :min="-MISC_LIMIT" :max="MISC_LIMIT"
             :value="draft[k]" :aria-label="`${LABEL[k]} misc`" :data-testid="`misc-def-${k}`" :disabled="busy"
             @change="typed(k, $event)"
           />

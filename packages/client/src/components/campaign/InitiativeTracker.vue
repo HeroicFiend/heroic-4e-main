@@ -1119,7 +1119,8 @@ onMounted(() => { void showCurrentRow(); });
 .combatant-init { width: 32px; flex-shrink: 0; text-align: center; }
 .init-val { font-size: var(--text-sm); font-weight: 700; color: var(--text-primary, #e8e8e8); cursor: pointer; }
 .init-input {
-  width: 32px; padding: 2px; background: var(--bg-surface, #1a1d24); border: 1px solid var(--accent, #7b5ea7);
+  /* Room for the number and the stepper column (styles/main.css). */
+  width: calc(32px + var(--ns-width)); padding: 2px; background: var(--bg-surface, #1a1d24); border: 1px solid var(--accent, #7b5ea7);
   border-radius: var(--border-radius-sm); color: var(--text-primary, #e8e8e8); font-size: var(--text-sm); font-weight: 700; text-align: center;
 }
 

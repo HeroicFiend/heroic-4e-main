@@ -217,7 +217,7 @@ const SORTS: Array<{ id: InventorySort; label: string }> = [
               <span class="inv-qty" role="group" :aria-label="`How many ${r.name}`">
                 <button type="button" class="inv-mini" :disabled="r.quantity <= 1" :aria-label="`One fewer ${r.name}`" @click="stepQuantity(r, -1)">−</button>
                 <input
-                  class="inv-qty-in" type="number" min="1" max="9999" :value="r.quantity"
+                  class="inv-qty-in ns-off" type="number" min="1" max="9999" :value="r.quantity"
                   :title="r.custom ? 'How many' : 'How many — the gold spent follows the count'"
                   :aria-label="`Count of ${r.name}`" @change="typeQuantity(r, $event)"
                 />
