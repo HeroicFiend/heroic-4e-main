@@ -2,6 +2,7 @@
 import { ref, shallowRef } from 'vue';
 import { useMonsterBuilderStore } from '../../stores/monsterBuilder.js';
 import PortraitFramer from '../PortraitFramer.vue';
+import UiCountStepper from '../ui/UiCountStepper.vue';
 import {
   MONSTER_PORTRAIT_LIMITS, MONSTER_PORTRAIT_ACCEPT, monsterPortraitLimitsText,
   monsterPortraitPickError, monsterPortraitUploadError,
@@ -134,9 +135,10 @@ async function onPortraitFramed(result: { blob: Blob }): Promise<void> {
     <div class="field">
       <label>Level (1-40)</label>
       <div class="level-row">
-        <button class="level-btn" @click="store.monster.level = Math.max(1, (store.monster.level ?? 1) - 1)">−</button>
-        <input v-model.number="store.monster.level" type="number" min="1" max="40" class="field-input field-input--level ns-off" />
-        <button class="level-btn" @click="store.monster.level = Math.min(40, (store.monster.level ?? 1) + 1)">+</button>
+        <UiCountStepper
+          class="level-count" :model-value="store.monster.level ?? 1" :min="1" :max="40" label="Monster level"
+          @update:model-value="store.monster.level = $event"
+        />
         <span class="tier-badge">
           {{ (store.monster.level ?? 1) <= 10 ? 'Heroic' : (store.monster.level ?? 1) <= 20 ? 'Paragon' : 'Epic' }}
         </span>
@@ -321,14 +323,7 @@ async function onPortraitFramed(result: { blob: Blob }): Promise<void> {
 
 /* Level stepper */
 .level-row { display: flex; align-items: center; gap: 6px; }
-.level-btn {
-  width: 32px; height: 32px; border-radius: var(--border-radius); border: 1px solid var(--border-color, #444);
-  background: var(--bg-surface, #191c22); color: var(--text-primary, #e8e8e8);
-  font-size: var(--text-lg2); font-weight: 700; cursor: pointer; line-height: 1;
-  display: flex; align-items: center; justify-content: center;
-}
-.level-btn:hover { border-color: var(--accent, #7b5ea7); color: var(--accent-light, #9e7fcb); }
-.field-input--level { width: 58px; text-align: center; }
+.level-count { --cs-btn: 32px; --cs-input: 58px; --cs-gap: 6px; --cs-font: var(--text-base); --cs-btn-font: var(--text-lg2); }
 .tier-badge {
   padding: 2px 8px; border-radius: var(--border-radius-sm); font-size: var(--text-2xs); font-weight: 700;
   background: var(--bg-surface, #191c22); border: 1px solid var(--border-color, #444);

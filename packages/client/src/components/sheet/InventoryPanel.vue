@@ -20,6 +20,7 @@ import { ref, computed, watch } from 'vue';
 import { useBuilderV3Store } from '../../stores/builder-v3.js';
 import { baseEntryId } from '../../utils/entryId.js';
 import { formatCoins } from '../../utils/coinLedger.js';
+import UiCountStepper from '../ui/UiCountStepper.vue';
 import {
   buildInventory, inventoryRows, parseWeight, purseWeight, carryingCapacity,
   formatPounds, SECTION_LABELS, SECTION_ORDER, readInventoryPrefs, writeInventoryPrefs,
@@ -82,13 +83,6 @@ const overLoad = computed(() => view.value.carried > load.value.normal);
 /** The ids as drawn, top to bottom — what "move up/down" moves among. */
 const drawnIds = computed(() => view.value.groups.flatMap(g => g.entries.map(e => e.row.id)));
 
-function stepQuantity(r: InventoryRow, d: number) {
-  store.setItemQuantity(r.id, r.quantity + d);
-}
-function typeQuantity(r: InventoryRow, ev: Event) {
-  const n = Number((ev.target as HTMLInputElement).value);
-  if (Number.isFinite(n) && n >= 1) store.setItemQuantity(r.id, n);
-}
 function place(r: InventoryRow, ev: Event) {
   store.placeInventoryItem(r.id, (ev.target as HTMLSelectElement).value || null);
 }
@@ -214,15 +208,13 @@ const SORTS: Array<{ id: InventorySort; label: string }> = [
               <span v-if="!r.custom && foundNote(r.id)" class="inv-custom-note" data-testid="inv-found-note">{{ foundNote(r.id) }}</span>
             </div>
             <div class="inv-ctl">
-              <span class="inv-qty" role="group" :aria-label="`How many ${r.name}`">
-                <button type="button" class="inv-mini" :disabled="r.quantity <= 1" :aria-label="`One fewer ${r.name}`" @click="stepQuantity(r, -1)">−</button>
-                <input
-                  class="inv-qty-in ns-off" type="number" min="1" max="9999" :value="r.quantity"
-                  :title="r.custom ? 'How many' : 'How many — the gold spent follows the count'"
-                  :aria-label="`Count of ${r.name}`" @change="typeQuantity(r, $event)"
-                />
-                <button type="button" class="inv-mini" :aria-label="`One more ${r.name}`" @click="stepQuantity(r, 1)">+</button>
-              </span>
+              <UiCountStepper
+                class="inv-qty" :aria-label="`How many ${r.name}`"
+                :model-value="r.quantity" :min="1" :max="9999"
+                :label="`Count of ${r.name}`" :decrement-label="`One fewer ${r.name}`" :increment-label="`One more ${r.name}`"
+                :input-title="r.custom ? 'How many' : 'How many — the gold spent follows the count'"
+                @update:model-value="store.setItemQuantity(r.id, $event)"
+              />
               <span class="inv-w" :title="r.unitWeight == null ? 'No weight printed for this item' : `${formatPounds(r.unitWeight)} each`">
                 {{ r.unitWeight == null ? '—' : formatPounds(r.unitWeight * r.quantity) }}
               </span>
@@ -293,9 +285,7 @@ const SORTS: Array<{ id: InventorySort; label: string }> = [
 .inv-row--child { margin-left: 18px; }
 .inv-body { flex: 1 1 240px; min-width: 0; }
 .inv-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; flex: 0 1 auto; }
-.inv-qty { display: inline-flex; align-items: center; gap: 2px; }
-.inv-qty-in { width: 52px; text-align: center; background: var(--bg-primary); color: var(--text-primary);
-  border: 1px solid var(--border-subtle); border-radius: var(--border-radius-sm); font-size: var(--text-xs); padding: 2px; }
+.inv-qty { --cs-btn: 24px; --cs-input: 52px; --cs-font: var(--text-xs); --cs-btn-font: var(--text-xs); }
 .inv-mini { min-width: 24px; height: 24px; padding: 0 4px; background: none; color: var(--text-muted);
   border: 1px solid var(--border-subtle); border-radius: var(--border-radius-sm); font-size: var(--text-xs); cursor: pointer; }
 .inv-mini:hover:not(:disabled) { color: var(--accent-gold); border-color: var(--accent-gold); }
@@ -320,7 +310,7 @@ const SORTS: Array<{ id: InventorySort; label: string }> = [
 .inv--compact .inv-sort select, .inv--compact .inv-place select { max-width: 110px; font-size: var(--text-3xs); padding: 0 2px; }
 .inv--compact .inv-group-title { margin-top: 4px; font-size: var(--text-3xs); }
 .inv--compact .inv-mini { min-width: 18px; height: 18px; padding: 0 3px; font-size: var(--text-3xs); }
-.inv--compact .inv-qty-in { width: 36px; padding: 0 2px; font-size: var(--text-3xs); }
+.inv--compact .inv-qty { --cs-btn: 18px; --cs-input: 36px; --cs-font: var(--text-3xs); --cs-btn-font: var(--text-3xs); }
 .inv--compact .inv-w { min-width: 34px; font-size: var(--text-3xs); }
 .inv--compact .inv-row--child, .inv--compact .inv-empty-box { margin-left: 12px; }
 .inv--compact .inv-custom { padding: 2px 6px; }
@@ -328,6 +318,6 @@ const SORTS: Array<{ id: InventorySort; label: string }> = [
 .inv--compact .inv-custom-note, .inv--compact .inv-empty-box { font-size: var(--text-3xs); }
 @media (pointer: coarse) {
   .inv-mini, .inv--compact .inv-mini { min-width: 34px; height: 34px; }
-  .inv-qty-in, .inv--compact .inv-qty-in { height: 34px; }
+  .inv-qty, .inv--compact .inv-qty { --cs-btn: 34px; }
 }
 </style>

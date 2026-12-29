@@ -7,6 +7,7 @@ import type { RecommendedItem } from '../../../composables/useEquipmentRecommend
 import { useBuilderV3Store } from '../../../stores/builder-v3.js';
 import { useEquipmentSlots } from '../../../composables/useEquipmentSlots.js';
 import { composeItemDisplayName } from '../../../utils/itemName.js';
+import UiCountStepper from '../../ui/UiCountStepper.vue';
 
 const props = defineProps<{
   recommendations: RecommendedItem[];
@@ -133,14 +134,15 @@ function canEquip(item: any): boolean {
         <!-- The count (DPmiPArptqCjRY7UO1xg): "+" was the only
              way to change it, and × took the whole stack. − and a typed
              number now set it; the gold follows. -->
-        <span class="gear-stepper" role="group" :aria-label="`How many ${item.name}`">
-          <button class="qty-btn" :disabled="(item.quantity ?? 1) <= 1" @click="store.setItemQuantity(item.id, (item.quantity ?? 1) - 1)"
-            :aria-label="`One fewer ${item.name}`" title="One fewer">−</button>
-          <input class="gear-qty-in ns-off" type="number" min="1" max="9999" :value="item.quantity ?? 1"
-            :aria-label="`Count of ${item.name}`" title="How many — the gold spent follows the count"
-            @change="store.setItemQuantity(item.id, Number(($event.target as HTMLInputElement).value) || 1)" />
-          <button class="qty-btn" @click="emit('addOne', item)" :aria-label="`Buy another ${item.name}`" title="Buy another">+</button>
-        </span>
+        <UiCountStepper
+          class="gear-stepper" :aria-label="`How many ${item.name}`"
+          :model-value="item.quantity ?? 1" :min="1" :max="9999"
+          :label="`Count of ${item.name}`" input-title="How many — the gold spent follows the count"
+          :decrement-label="`One fewer ${item.name}`" decrement-title="One fewer"
+          :increment-label="`Buy another ${item.name}`" increment-title="Buy another"
+          @update:model-value="store.setItemQuantity(item.id, $event)"
+          @increment="emit('addOne', item)"
+        />
         <button class="remove-btn" @click="emit('remove', item)" aria-label="Remove">&times;</button>
       </div>
     </template>
@@ -302,12 +304,8 @@ function canEquip(item: any): boolean {
 }
 .qty-btn:hover:not(:disabled) { color: var(--accent-gold); border-color: var(--accent-gold); }
 .qty-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-.gear-stepper { display: inline-flex; align-items: center; gap: 2px; flex-shrink: 0; }
-.gear-qty-in {
-  width: 48px; height: 28px; text-align: center; flex-shrink: 0;
-  background: var(--bg-primary); color: var(--accent-gold); font-weight: 700;
-  border: 1px solid var(--border-subtle); border-radius: var(--border-radius-sm); font-size: var(--text-xs);
-}
+.gear-stepper { --cs-btn: 28px; --cs-input: 48px; --cs-font: var(--text-xs); }
+.gear-stepper :deep(.ui-count-input) { color: var(--accent-gold); font-weight: 700; }
 
 .remove-btn {
   display: flex;

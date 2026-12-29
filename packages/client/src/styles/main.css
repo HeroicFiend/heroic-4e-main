@@ -212,7 +212,8 @@ input, select, button, textarea {
  * them is handled once for the whole app in utils/numberStepper.ts, which also sets `data-ns` ("up" / "down") on the
  * input while the pointer is over an arrow, for the hover look. The background longhands carry !important because
  * many screens give their inputs a `background:` shorthand, which would otherwise wipe the arrows out.
- * Opt out with `.ns-off` on an input whose screen already flanks it with its own −/+ buttons. An input styled to read
+ * A number between its own −/+ buttons is a `UiCountStepper` (components/ui), which keeps its input bare with
+ * `.ns-off`; that class is the component's, not for screens to use. An input styled to read
  * as plain text until pointed at (an inline edit) takes `.ns-reveal`: its arrows show only while hovered or focused. */
 :root {
   --ns-width: 14px;
