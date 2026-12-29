@@ -136,7 +136,7 @@ function canEquip(item: any): boolean {
         <span class="gear-stepper" role="group" :aria-label="`How many ${item.name}`">
           <button class="qty-btn" :disabled="(item.quantity ?? 1) <= 1" @click="store.setItemQuantity(item.id, (item.quantity ?? 1) - 1)"
             :aria-label="`One fewer ${item.name}`" title="One fewer">−</button>
-          <input class="gear-qty-in" type="number" min="1" max="9999" :value="item.quantity ?? 1"
+          <input class="gear-qty-in ns-off" type="number" min="1" max="9999" :value="item.quantity ?? 1"
             :aria-label="`Count of ${item.name}`" title="How many — the gold spent follows the count"
             @change="store.setItemQuantity(item.id, Number(($event.target as HTMLInputElement).value) || 1)" />
           <button class="qty-btn" @click="emit('addOne', item)" :aria-label="`Buy another ${item.name}`" title="Buy another">+</button>

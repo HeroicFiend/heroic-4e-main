@@ -611,7 +611,7 @@ async function setRule(rule: SaleRule) {
 }
 .loot-input { min-width: 14rem; }
 .loot-input--gp { min-width: 0; width: 6rem; }
-.loot-input--n { min-width: 0; width: 4.5rem; }
+.loot-input--n { min-width: 0; width: calc(4.5rem + var(--ns-width)); }
 .loot-results { list-style: none; margin: 0; padding: 0; flex-basis: 100%; display: flex; flex-direction: column; gap: 2px; }
 .small-btn { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border: 1px solid var(--border-primary); border-radius: var(--border-radius-sm); background: none; color: var(--text-muted); font-size: var(--text-xs); cursor: pointer; }
 .small-btn:hover, .small-btn.on { background: var(--bg-hover); color: var(--text-primary); }

@@ -2289,7 +2289,8 @@ async function applyGridSize(): Promise<void> {
 .bg-opacity-slider { width: 70px; accent-color: var(--accent, #7b5ea7); }
 .bg-place { display: flex; gap: 2px; }
 .bg-place-input {
-  width: 40px; background: var(--bg-primary, #131315); color: var(--text-primary, #e8e6e1);
+  /* Room for "100" or "12.5" beside the stepper column. */
+  width: 44px; background: var(--bg-primary, #131315); color: var(--text-primary, #e8e6e1);
   border: 1px solid var(--border-primary, #333); border-radius: var(--border-radius-sm); padding: 2px 4px;
   font-size: var(--text-2xs);
 }

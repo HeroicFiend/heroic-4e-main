@@ -135,7 +135,7 @@ async function onPortraitFramed(result: { blob: Blob }): Promise<void> {
       <label>Level (1-40)</label>
       <div class="level-row">
         <button class="level-btn" @click="store.monster.level = Math.max(1, (store.monster.level ?? 1) - 1)">−</button>
-        <input v-model.number="store.monster.level" type="number" min="1" max="40" class="field-input field-input--level" />
+        <input v-model.number="store.monster.level" type="number" min="1" max="40" class="field-input field-input--level ns-off" />
         <button class="level-btn" @click="store.monster.level = Math.min(40, (store.monster.level ?? 1) + 1)">+</button>
         <span class="tier-badge">
           {{ (store.monster.level ?? 1) <= 10 ? 'Heroic' : (store.monster.level ?? 1) <= 20 ? 'Paragon' : 'Epic' }}

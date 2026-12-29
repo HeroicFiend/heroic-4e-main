@@ -212,7 +212,8 @@ input, select, button, textarea {
  * them is handled once for the whole app in utils/numberStepper.ts, which also sets `data-ns` ("up" / "down") on the
  * input while the pointer is over an arrow, for the hover look. The background longhands carry !important because
  * many screens give their inputs a `background:` shorthand, which would otherwise wipe the arrows out.
- * Opt out with `.ns-off` on an input whose screen already flanks it with its own −/+ buttons. */
+ * Opt out with `.ns-off` on an input whose screen already flanks it with its own −/+ buttons. An input styled to read
+ * as plain text until pointed at (an inline edit) takes `.ns-reveal`: its arrows show only while hovered or focused. */
 :root {
   --ns-width: 14px;
   --ns-arrow-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 12'%3E%3Cpath d='M5 9.5 8 6.5l3 3' fill='none' stroke='%238a8a89' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -235,28 +236,32 @@ input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
-input[type="number"]:not(.ns-off) {
-  --ns-up: var(--ns-arrow-up);
-  --ns-down: var(--ns-arrow-down);
-  --ns-hl: transparent;
-  --ns-hl-y: top;
-  padding-right: calc(var(--ns-width) + 2px) !important;
-  /* Up arrow, down arrow, the hovered half's tint, the hairline that sets the column off from the number. */
-  background-image:
-    var(--ns-up),
-    var(--ns-down),
-    linear-gradient(var(--ns-hl), var(--ns-hl)),
-    linear-gradient(var(--border-primary), var(--border-primary)) !important;
-  background-position: right top, right bottom, right var(--ns-hl-y), right var(--ns-width) top 0 !important;
-  background-size: var(--ns-width) 50%, var(--ns-width) 50%, var(--ns-width) 50%, 1px 100% !important;
-  background-repeat: no-repeat !important;
-  background-origin: padding-box !important;
+/* Screen only: on paper an input keeps its own padding and shows no arrows. */
+@media screen {
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus)) {
+    --ns-up: var(--ns-arrow-up);
+    --ns-down: var(--ns-arrow-down);
+    --ns-hl: transparent;
+    --ns-hl-y: top;
+    padding-right: calc(var(--ns-width) + 2px) !important;
+    /* Up arrow, down arrow, the hovered half's tint, the hairline that sets the column off from the number. */
+    background-image:
+      var(--ns-up),
+      var(--ns-down),
+      linear-gradient(var(--ns-hl), var(--ns-hl)),
+      linear-gradient(var(--border-primary), var(--border-primary)) !important;
+    background-position: right top, right bottom, right var(--ns-hl-y), right var(--ns-width) top 0 !important;
+    background-size: var(--ns-width) 50%, var(--ns-width) 50%, var(--ns-width) 50%, 1px 100% !important;
+    background-repeat: no-repeat !important;
+    background-origin: padding-box !important;
+  }
+  /* The tint is a wash of the text colour, so it shows on whatever background the input has. */
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus))[data-ns] { cursor: default; }
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus))[data-ns="up"] { --ns-up: var(--ns-arrow-up-hot); --ns-hl: color-mix(in srgb, var(--text-primary) 9%, transparent); }
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus))[data-ns="down"] { --ns-down: var(--ns-arrow-down-hot); --ns-hl: color-mix(in srgb, var(--text-primary) 9%, transparent); --ns-hl-y: bottom; }
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus))[data-ns][data-ns-pressed] { --ns-hl: color-mix(in srgb, var(--text-primary) 16%, transparent); }
+  input[type="number"]:not(.ns-off, .ns-reveal:not(:hover, :focus)):is(:disabled, [readonly]) { --ns-up: var(--ns-arrow-up); --ns-down: var(--ns-arrow-down); --ns-hl: transparent; }
 }
-input[type="number"]:not(.ns-off)[data-ns] { cursor: default; }
-input[type="number"]:not(.ns-off)[data-ns="up"] { --ns-up: var(--ns-arrow-up-hot); --ns-hl: var(--bg-hover); }
-input[type="number"]:not(.ns-off)[data-ns="down"] { --ns-down: var(--ns-arrow-down-hot); --ns-hl: var(--bg-hover); --ns-hl-y: bottom; }
-input[type="number"]:not(.ns-off)[data-ns][data-ns-pressed] { --ns-hl: var(--bg-active); }
-input[type="number"]:not(.ns-off):is(:disabled, [readonly]) { --ns-up: var(--ns-arrow-up); --ns-down: var(--ns-arrow-down); --ns-hl: transparent; }
 
 /* Every button, whatever chrome its screen gives it (0.8.357): the same answer to a press, the same "not now" look,
    no grey tap flash on a phone, no double-tap zoom. Zero specificity (`:where`), so a screen's own rules always win;

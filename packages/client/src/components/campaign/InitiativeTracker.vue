@@ -718,7 +718,7 @@ onMounted(() => { void showCurrentRow(); });
         </div>
 
         <!-- Initiative -->
-        <div class="combatant-init" @click="isDm && startEditInitiative(c)">
+        <div class="combatant-init" @click="isDm && editingId !== c.id && startEditInitiative(c)">
           <template v-if="editingId === c.id">
             <input
               v-model.number="editInitiative"
@@ -1116,7 +1116,8 @@ onMounted(() => { void showCurrentRow(); });
 .combatant-arrow { color: var(--accent, #7b5ea7); font-size: var(--text-sm); }
 .combatant-pos { font-size: var(--text-2xs); color: var(--text-muted, #888); }
 
-.combatant-init { width: 32px; flex-shrink: 0; text-align: center; }
+/* As wide as the initiative input it holds while editing, number plus stepper column (styles/main.css). */
+.combatant-init { width: calc(32px + var(--ns-width)); flex-shrink: 0; text-align: center; }
 .init-val { font-size: var(--text-sm); font-weight: 700; color: var(--text-primary, #e8e8e8); cursor: pointer; }
 .init-input {
   /* Room for the number and the stepper column (styles/main.css). */

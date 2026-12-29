@@ -9,8 +9,6 @@
  * - holding it repeats after a short pause, like the native buttons.
  */
 
-/** Must match `--ns-width` in styles/main.css. */
-const COLUMN_PX = 14;
 const REPEAT_DELAY_MS = 400;
 const REPEAT_EVERY_MS = 60;
 
@@ -26,10 +24,10 @@ function stepperInput(target: EventTarget | null): HTMLInputElement | null {
 export function zoneAt(
   x: number, y: number,
   rect: { left: number; right: number; top: number; bottom: number },
-  borderRight: number, borderTop: number, borderBottom: number,
+  borderRight: number, borderTop: number, borderBottom: number, column: number,
 ): Zone | null {
   const inner = rect.right - borderRight;
-  if (x > inner || x < inner - COLUMN_PX) return null;
+  if (x > inner || x < inner - column) return null;
   const top = rect.top + borderTop;
   const bottom = rect.bottom - borderBottom;
   if (y < top || y > bottom) return null;
@@ -38,9 +36,14 @@ export function zoneAt(
 
 function zoneOf(input: HTMLInputElement, e: { clientX: number; clientY: number }): Zone | null {
   const cs = getComputedStyle(input);
+  // `--ns-up` is set only where the stepper rule applies, so this also covers `.ns-reveal` while it's hidden.
+  if (!cs.getPropertyValue('--ns-up').trim()) return null;
+  const column = parseFloat(cs.getPropertyValue('--ns-width'));
+  if (!(column > 0)) return null;
   return zoneAt(
     e.clientX, e.clientY, input.getBoundingClientRect(),
     parseFloat(cs.borderRightWidth) || 0, parseFloat(cs.borderTopWidth) || 0, parseFloat(cs.borderBottomWidth) || 0,
+    column,
   );
 }
 
@@ -89,7 +92,9 @@ export function installNumberStepper(doc: Document = document): void {
     else delete input.dataset.ns;
   };
 
-  const release = () => {
+  const release = (e?: Event) => {
+    // No pointermove follows a finger lifting, so a tap's hover look is cleared here or it would stay lit.
+    if (e instanceof PointerEvent && e.pointerType !== 'mouse') setHover(null, null);
     if (!held) return;
     window.clearTimeout(held.timer);
     delete held.input.dataset.nsPressed;
@@ -118,6 +123,8 @@ export function installNumberStepper(doc: Document = document): void {
     step(input, zone);
     const repeat = () => {
       if (!held) return;
+      // The field may have been disabled (a save under way) or taken away while the arrow is held.
+      if (!held.input.isConnected || !canStep(held.input)) { release(); return; }
       step(held.input, held.zone);
       held.timer = window.setTimeout(repeat, REPEAT_EVERY_MS);
     };
