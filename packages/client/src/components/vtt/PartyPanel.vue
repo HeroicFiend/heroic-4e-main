@@ -365,8 +365,8 @@ function hpColor(v: LiveVitals): string {
 
     <!-- Award XP / gold to the whole party -->
     <div v-if="showDmTools !== false" class="pp-request">
-      <input v-model.number="awardXp" type="number" min="0" class="pp-req-dc" placeholder="XP" aria-label="XP to award" />
-      <input v-model.number="awardGold" type="number" min="0" class="pp-req-dc" placeholder="gp" aria-label="Gold to award" />
+      <input v-model.number="awardXp" type="number" min="0" class="pp-req-dc pp-award" placeholder="XP" aria-label="XP to award" />
+      <input v-model.number="awardGold" type="number" min="0" class="pp-req-dc pp-award" placeholder="gp" aria-label="Gold to award" />
       <button class="pp-btn pp-btn--req" title="Split evenly among the party and log it" @click="distributeAwards">Award</button>
     </div>
 
@@ -528,6 +528,8 @@ function hpColor(v: LiveVitals): string {
   flex: 1; background: var(--bg-primary, #111); color: var(--text-primary, #e8e6e1);
   border: 1px solid var(--border-color, #2e2e2e); border-radius: var(--border-radius-sm); font-size: var(--text-xs);
 }
+/* XP and gold awards run to 4–5 digits: room for them beside the stepper column. */
+.pp-req-dc.pp-award { width: calc(50px + var(--ns-width)); }
 .pp-req-dc {
   width: 46px; background: var(--bg-primary, #111); color: var(--text-primary, #e8e6e1);
   border: 1px solid var(--border-color, #2e2e2e); border-radius: var(--border-radius-sm); padding: 3px 5px;

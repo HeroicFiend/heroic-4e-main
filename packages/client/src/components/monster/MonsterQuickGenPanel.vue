@@ -49,7 +49,7 @@ function generate(): void {
 }
 .quick-fields { display: flex; gap: 4px; margin-bottom: 6px; }
 .quick-field { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
-.quick-field:first-child { flex: 0 0 34px; }
+.quick-field:first-child { flex: 0 0 calc(34px + var(--ns-width)); }
 .quick-field label { font-size: var(--text-3xs); color: var(--text-muted, #666); }
 .quick-input, .quick-select {
   background: var(--bg-surface, #191c22); border: 1px solid var(--border-color, #444);

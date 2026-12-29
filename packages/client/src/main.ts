@@ -26,6 +26,7 @@ import { initFirebaseClient, onBeforeSignOut } from './firebase.js';
 import { forgetPushOnSignOut } from './firebasePush.js';
 import { isSafeInAppLink } from './utils/pushNotifications.js';
 import { cspViolationReport, MAX_CSP_REPORTS_PER_PAGE } from './utils/cspReports.js';
+import { installNumberStepper } from './utils/numberStepper.js';
 
 // Init Firebase before app mount (non-blocking if not configured)
 initFirebaseClient();
@@ -351,6 +352,7 @@ document.addEventListener('securitypolicyviolation', (event) => {
   void reportError(r.message, r.source, r.stack ?? undefined, undefined, 'SecurityPolicyViolation');
 });
 
+installNumberStepper();
 app.mount('#app');
 
 // Service worker v2 (0.8.0): the v1 SW (0.3.025) was removed in 0.3.027

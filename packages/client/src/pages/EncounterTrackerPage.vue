@@ -1524,7 +1524,7 @@ function printSheet(): void {
           <button class="etr-d20" :title="`Roll d20 + ${c.initiativeBonus}`" @click="rollOne(c)">d20</button>
           <label class="etr-bonus" title="Initiative modifier">
             +<input
-              class="etr-bonus-input" type="number" inputmode="numeric"
+              class="etr-bonus-input ns-reveal" type="number" inputmode="numeric"
               :value="c.initiativeBonus"
               @input="typeInto(c, 'initBonus', 'initiative bonus', { initiativeBonus: Number(($event.target as HTMLInputElement).value) || 0 })"
               @blur="endTyping"
@@ -1583,13 +1583,13 @@ function printSheet(): void {
             </div>
             <div class="etr-hpnums">
               <input
-                class="etr-hpcur" type="number" inputmode="numeric" :value="c.hp"
+                class="etr-hpcur ns-reveal" type="number" inputmode="numeric" :value="c.hp"
                 @input="setHp(c, ($event.target as HTMLInputElement).value)"
                 @blur="endTyping"
               />
               <span class="etr-hpsep">/</span>
               <input
-                class="etr-hpmax" type="number" inputmode="numeric" :value="c.maxHp" title="Maximum hit points"
+                class="etr-hpmax ns-reveal" type="number" inputmode="numeric" :value="c.maxHp" title="Maximum hit points"
                 @input="typeInto(c, 'maxHp', 'maximum hit points', { maxHp: Number(($event.target as HTMLInputElement).value) || 0 })"
                 @blur="endTyping"
               />

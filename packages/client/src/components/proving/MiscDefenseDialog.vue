@@ -7,6 +7,7 @@
 import { ref, watch } from 'vue';
 import type { DefenseKey } from '@heroic4e/shared/combat/types.js';
 import { DEFENSE_KEYS, MISC_LIMIT, clampMisc } from '@heroic4e/shared/combat/miscModifiers.js';
+import UiCountStepper from '../ui/UiCountStepper.vue';
 
 const props = defineProps<{
   name: string;
@@ -24,8 +25,7 @@ const LABEL: Record<DefenseKey, string> = { ac: 'AC', fort: 'Fortitude', ref: 'R
 const draft = ref<Record<DefenseKey, number>>({ ...props.values });
 watch(() => props.values, v => { draft.value = { ...v }; });
 
-function step(k: DefenseKey, by: number): void { draft.value = { ...draft.value, [k]: clampMisc(draft.value[k] + by) }; }
-function typed(k: DefenseKey, ev: Event): void { draft.value = { ...draft.value, [k]: clampMisc((ev.target as HTMLInputElement).value) }; }
+function set(k: DefenseKey, n: number): void { draft.value = { ...draft.value, [k]: clampMisc(n) }; }
 function clearAll(): void { emit('save', { ac: 0, fort: 0, ref: 0, will: 0 }); }
 </script>
 
@@ -40,13 +40,12 @@ function clearAll(): void { emit('save', { ac: 0, fort: 0, ref: 0, will: 0 }); }
       <div class="mdd-rows">
         <div v-for="k in DEFENSE_KEYS" :key="k" class="mdd-row" :class="{ 'mdd-row--on': draft[k] !== 0 }">
           <span class="mdd-label">{{ LABEL[k] }}</span>
-          <button type="button" class="mdd-btn" :disabled="busy || draft[k] <= -MISC_LIMIT" :aria-label="`${LABEL[k]} minus 1`" @click="step(k, -1)">−</button>
-          <input
-            class="mdd-input" type="number" inputmode="numeric" step="1" :min="-MISC_LIMIT" :max="MISC_LIMIT"
-            :value="draft[k]" :aria-label="`${LABEL[k]} misc`" :data-testid="`misc-def-${k}`" :disabled="busy"
-            @change="typed(k, $event)"
+          <UiCountStepper
+            class="mdd-count" :model-value="draft[k]" :min="-MISC_LIMIT" :max="MISC_LIMIT" :disabled="busy"
+            :label="`${LABEL[k]} misc`" :decrement-label="`${LABEL[k]} minus 1`" :increment-label="`${LABEL[k]} plus 1`"
+            :input-testid="`misc-def-${k}`"
+            @update:model-value="set(k, $event)"
           />
-          <button type="button" class="mdd-btn" :disabled="busy || draft[k] >= MISC_LIMIT" :aria-label="`${LABEL[k]} plus 1`" @click="step(k, 1)">+</button>
         </div>
       </div>
       <div class="mdd-foot">
@@ -73,10 +72,7 @@ function clearAll(): void { emit('save', { ac: 0, fort: 0, ref: 0, will: 0 }); }
 .mdd-row { display: flex; align-items: center; gap: 6px; }
 .mdd-label { flex: 1; }
 .mdd-row--on .mdd-label { font-weight: 700; color: #e0c27a; }
-.mdd-btn { width: 30px; height: 30px; border-radius: var(--border-radius); border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(255, 255, 255, 0.06); color: inherit; cursor: pointer; font-size: var(--text-lg); }
-.mdd-btn:disabled { opacity: 0.4; cursor: default; }
-.mdd-input { width: 3.6em; height: 30px; text-align: center; border-radius: var(--border-radius); border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(255, 255, 255, 0.05); color: inherit; font: inherit; -moz-appearance: textfield; appearance: textfield; }
-.mdd-input::-webkit-outer-spin-button, .mdd-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.mdd-count { --cs-btn: 30px; --cs-input: 3.6em; --cs-gap: 6px; --cs-font: var(--text-base); --cs-btn-font: var(--text-lg); }
 .mdd-foot { display: flex; gap: 8px; margin-top: 12px; }
 .mdd-act { flex: 1; padding: 7px 10px; border-radius: var(--border-radius); border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.08); color: inherit; cursor: pointer; font-weight: 600; min-height: 36px; }
 .mdd-act:disabled { opacity: 0.45; cursor: default; }
