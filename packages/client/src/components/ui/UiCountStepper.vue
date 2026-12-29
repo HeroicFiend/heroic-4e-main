@@ -6,12 +6,6 @@
  * The buttons are the stepper, so the input doesn't also get the themed arrow column every other number input has
  * (styles/main.css, "Number inputs: themed stepper"); this component is the one place that opts out of it.
  *
- * `v-model` is the number. − and + step it by one within `min` / `max`; a typed value is taken on change, rounded and
- * clamped, and a blank or unreadable entry goes back to the current value. Pass `on-increment` when + means more than
- * "one higher" (the shop's "buy another"). Sized and coloured through custom properties on the root, so a screen
- * keeps its own proportions: --cs-btn (button size), --cs-btn-h (button height, if not square), --cs-input (input
- * width), --cs-height (input height), --cs-gap,
- * --cs-font (input text), --cs-btn-font. Colours follow `currentColor`, so it sits on any panel.
  */
 import { nextTick, ref } from 'vue';
 
