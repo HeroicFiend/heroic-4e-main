@@ -21,7 +21,7 @@ function stepperInput(target: EventTarget | null): HTMLInputElement | null {
 }
 
 /** Which arrow, if any, is under the point. The column sits inside the border, at the padding box's right edge. */
-export function zoneAt(
+function zoneAt(
   x: number, y: number,
   rect: { left: number; right: number; top: number; bottom: number },
   borderRight: number, borderTop: number, borderBottom: number, column: number,
@@ -48,7 +48,7 @@ function zoneOf(input: HTMLInputElement, e: { clientX: number; clientY: number }
 }
 
 /** Next value by hand, for `step="any"` (where stepUp/stepDown throw) and for a value the browser can't step. */
-export function manualStep(value: string, dir: 1 | -1, min: string, max: string): string {
+function manualStep(value: string, dir: 1 | -1, min: string, max: string): string {
   const n = parseFloat(value);
   let next = (Number.isFinite(n) ? n : 0) + dir;
   const lo = parseFloat(min);
